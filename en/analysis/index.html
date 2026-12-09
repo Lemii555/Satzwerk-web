@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What Satzwerk analyzes: training, muscles, body</title>
-<meta name="description" content="How Satzwerk calculates: rep target per exercise, sets per muscle group, intensity from RIR, weight, body fat from skinfolds and circumferences.">
+<title>How Satzwerk calculates: every rule, every threshold, every source</title>
+<meta name="description" content="How Satzwerk calculates progression, sets per muscle, intensity, weight, body fat, calorie goal and nutrition, and which studies it relies on.">
 <link rel="canonical" href="https://satzwerk.app/en/analysis/">
 <link rel="alternate" hreflang="de" href="https://satzwerk.app/auswertung/">
 <link rel="alternate" hreflang="en" href="https://satzwerk.app/en/analysis/">
 <link rel="alternate" hreflang="x-default" href="https://satzwerk.app/en/analysis/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Satzwerk">
-<meta property="og:title" content="What Satzwerk analyzes: training, muscles, body">
-<meta property="og:description" content="How Satzwerk calculates: rep target per exercise, sets per muscle group, intensity from RIR, weight, body fat from skinfolds and circumferences.">
+<meta property="og:title" content="How Satzwerk calculates: every rule, every threshold, every source">
+<meta property="og:description" content="How Satzwerk calculates progression, sets per muscle, intensity, weight, body fat, calorie goal and nutrition, and which studies it relies on.">
 <meta property="og:url" content="https://satzwerk.app/en/analysis/">
 <meta property="og:image" content="https://satzwerk.app/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,160 +20,618 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6786720640">
 <link rel="icon" href="/img/symbol-s.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon-s.png">
-<meta name="theme-color" content="#F2F2F7">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
 <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stil.css">
-<script src="/einwilligung.js" defer></script>
+<link rel="stylesheet" href="/stil40.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
- "headline": "What Satzwerk analyzes",
+ "headline": "How Satzwerk calculates",
  "inLanguage": "en",
+ "dateModified": "2026-12-08",
  "url": "https://satzwerk.app/en/analysis/",
- "dateModified": "2026-11-06",
- "author": {
-  "@type": "Organization",
-  "name": "Satzwerk",
-  "url": "https://satzwerk.app/"
- },
  "about": {
   "@type": "MobileApplication",
-  "name": "Satzwerk",
-  "url": "https://apps.apple.com/app/id6786720640"
+  "name": "Satzwerk"
  }
 }
 </script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Skip to content</a>
-<header class="kopf">
-<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-dunkel.svg" alt="Satzwerk" width="130" height="22"></a>
-<nav class="nav" aria-label="Main navigation">
+<header class="kopf"><div class="rand kopf-innen">
+<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="130" height="22"></a>
+<nav class="nav" aria-label="Pages">
 <a href="/en/">Home</a>
 <a href="/en/analysis/" aria-current="page">Analysis</a>
+<a href="/wissen/" hreflang="de">Good to know (in German)</a>
 <a href="/en/about/">About</a>
 <a href="/en/whats-new/">What's new</a>
 </nav>
 <a class="sprache" href="/auswertung/" lang="de" hreflang="de">Deutsch</a>
-</header>
-<main id="inhalt" class="unterseite">
-<article class="text">
-<h1>What Satzwerk analyzes</h1>
-<p class="stand">As of November 6, 2026, version 3.0</p>
-<div class="kurz"><p>Satzwerk is a training log for the iPhone. It records strength training set by set and analyzes it: per exercise, per muscle group and per week. There is also a body section with weight, body fat and circumferences.</p> <p>The app shows findings. It gives no instructions and no weight recommendations. The plan library offers templates as a starting point, not as a recommendation.</p></div>
-<nav class="karte seitennav" aria-labelledby="h-seite">
-<p class="gruppe" id="h-seite">On this page</p>
-<ul>
-<li><a href="#what-you-log">What you log</a></li>
-<li><a href="#training">Training</a></li>
-<li><a href="#body">Body</a></li>
-<li><a href="#not-calculated">What Satzwerk deliberately does not calculate</a></li>
-<li><a href="#questions">Common questions</a></li>
-<li><a href="#sources">Sources</a></li>
+</div></header>
+<main id="inhalt">
+<div class="rand">
+<div class="oben"><h1>How Satzwerk calculates</h1>
+<p class="stand">As of: version 4.0, 8 December 2026</p>
+<p class="einleitung">Every number in Satzwerk, where it comes from and on what basis. Where there is a study, it is named. Where there is none, it says “own setting”.</p></div>
+<section class="abschnitt">
+<div class="karte methode"><div class="text"><p><b>About the sources:</b> Every calculation and every template says where it comes from. There are three kinds of origin:</p>
+<ul class="punkte">
+<li><b>Study:</b> The number or rule comes from a published paper. The details are at the end under “Sources”, with the number in square brackets, for example [<a class="verweis" href="#q-3">3</a>].</li>
+<li><b>Convention:</b> The value is common in the literature, but no original paper backs it.</li>
+<li><b>Own setting:</b> Satzwerk set the limit itself. The reason is given each time.</li>
 </ul>
+</div></div>
+<nav class="karte toc" aria-label="On this page"><p class="gruppe-kopf">On this page</p>
+<a href="#grundlagen">Basics<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#erster-start-uebersicht-entdecken">First launch, Summary, Browse<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#training">Plans and templates<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#startseite-heute">Start page “Today”<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#uebungsbibliothek">Exercise library<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#im-training">In a workout<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#auswertung">Analysis<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#koerper">Body<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#ernaehrung">Nutrition<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#ki">Ask your AI<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#wissenswertes">Good to know<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#daten-und-system">Data and system<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#wie-die-app-redet">How the app talks<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#was-die-app-bewusst-nicht-tut">What the app deliberately does not do<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#fragen">Frequently asked questions<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a href="#quellen">Sources<svg style="color:#5A5A5E;flex:none" width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </nav>
-<h2 id="what-you-log">What you log</h2>
-<p>Weight and reps per set, or the duration for timed exercises. Every exercise has a rep target, for example 8 to 12, and a muscle group. Warm-up sets are their own rows and never count in any analysis. A workout counts in the analysis once it is finished.</p>
-<p>With Pro you enter the RIR, the reps in reserve, on the last set of an exercise. And every session belongs to a gym, because the same exercise on a different machine has different numbers.</p>
-<h2 id="training">Training</h2>
-<h3 id="rep-target" class="mit-pille"><span>Rep target finding</span> <span class="pille pille-pro">Pro</span></h3>
-<p>For each exercise, Satzwerk checks whether the reps of the last session are within the rep target. Only working sets count. The finding is: on target, at the top end, too light, too heavy, or above and below.</p>
-<h3 id="progression" class="mit-pille"><span>Progression per exercise</span> <span class="pille pille-pro">Pro</span></h3>
-<p>Each exercise gets one verdict: stronger, same or weaker. Each training week's highest value is compared: from four training weeks on, the last two against the two before; in the first weeks, the latest against the one before, each Monday to Sunday. A verdict is possible from the second training week.</p>
-<p>The verdict uses the strength of the exercise, estimated with the Epley formula extended by the measured RIR:</p>
-<p class="karte formel">weight × (1 + (reps + RIR) / 30)</p>
-<p>Per session, the highest value of the checked working sets counts. Less than one rep of difference counts as the same. Unless both sets carry a logged RIR, a fixed order comes first: a heavier load with as many or more reps is stronger, fewer reps with the same or a lighter load is weaker. A heavier set with fewer reps then only shows stronger or same, otherwise no verdict.</p>
-<p>Above 12 reps including RIR and for pure bodyweight the formula does not apply. There Satzwerk compares the sets directly: more load or more reps, without less of the other, is stronger, the mirror image is weaker, both equal is the same. If each set is better in one of the two, there is no verdict. Plus a curve across the last 35 training weeks, for the selected gym.</p>
-<h3 id="sets" class="mit-pille"><span>Sets per muscle group</span> <span class="pille pille-pro">Pro</span></h3>
-<p>Satzwerk counts the working sets of the week per muscle group, without warm-up sets, and shows last week next to it. Eight groups: chest, back, shoulders, biceps, triceps, quadriceps, hamstrings and glutes, calves.</p>
-<p>A line marks the range of 10 to 20 sets per muscle per week, from the meta-analysis by Schoenfeld, Ogborn and Krieger (2017). The app shows whether a week is below, within or above it. It does not tell you how many sets to do.</p>
-<h3 id="intensity" class="mit-pille"><span>Intensity</span> <span class="pille pille-pro">Pro</span></h3>
-<p>Intensity is the share of hard sets among all working sets of a week, compared with the four weeks before. Hard means RIR 0 to 2 in Satzwerk. For the sets before the last one, Satzwerk estimates the RIR, one more rep in reserve per set.</p>
-<p>Why 0 to 2: this is a choice made by Satzwerk, not a rule from the literature. Reported RIR is on average about one rep too low (Halperin and others, 2022). Someone who reports 0 to 2 usually had more like 1 to 3 in reserve.</p>
-<h3 id="archive" class="mit-pille"><span>Week grid and archive</span> <span class="pille pille-frei">Free</span></h3>
-<p>The week grid shows about half a year on one screen, one dot per day. The archive keeps every session with all sets, with no time limit. Deleting or renaming a plan does not change the archive.</p>
-<h2 id="body">Body</h2>
-<h3 id="weight" class="mit-pille"><span>Weight</span> <span class="pille pille-frei">Free</span></h3>
-<p>The weekly average against last week, the measured pace per week and the trend as a chart. If you want, the weight from a scale comes in through Apple Health; an entry in Satzwerk takes precedence.</p>
-<h3 id="goal" class="mit-pille"><span>Goal per phase</span> <span class="pille pille-pro">Pro</span></h3>
-<p>A phase is a bulk, maintenance or cut, with a planned pace and a target weight. Satzwerk puts planned and measured pace side by side and calculates daily calories from the basal rate of lean mass (Katch-McArdle). A cut faster than 1 % of body weight per week cannot be set up (Helms, Aragon and Fitschen 2014). The calculation is not medical advice.</p>
-<p>To convert between body weight and calories, Satzwerk uses 7700 kcal per kilo. This is Wishnofsky's rule (1958), 3500 kcal per pound, converted to kilos. As a prediction it overestimates weight loss, because energy expenditure drops during a diet (Hall and Chow 2013). Satzwerk only uses it to work out how many calories the planned pace takes, and shows the measured pace next to it.</p>
-<h3 id="body-fat" class="mit-pille"><span>Body fat</span> <span class="pille pille-pro">Pro</span></h3>
-<p>Three methods: 3 skinfolds after Jackson and Pollock, 4 skinfolds after Durnin and Womersley, or the value of a bioimpedance scale. From skinfolds, Satzwerk calculates body fat with the Siri formula. For the scale, the app asks for time of day and last workout, because both shift the value a lot.</p>
-<p>Changing the method is a break. The curve stops, nothing is converted. From weight and body fat, Satzwerk shows whether a change came from fat or from lean mass. Under 17, the app does not calculate a body fat value.</p>
-<h3 id="circumferences" class="mit-pille"><span>Circumferences</span> <span class="pille pille-pro">Pro</span></h3>
-<p>Waist, chest, hips, arm and leg. The waist comes first and is the only one with a chart. The others fluctuate more than they change.</p>
-<h2 id="not-calculated">What Satzwerk deliberately does not calculate</h2>
-<ul class="karte liste">
-<li><strong>No tonnage as a finding.</strong> Total weight moved grows with body weight, number of sets and exercise choice and says nothing about any of them. Satzwerk therefore never compares it week against week. Only the total since the first workout is shown as one number.</li>
-<li><strong>No recommendations.</strong> No weight target, no number of kilograms.</li>
-<li><strong>No plan recommendation.</strong> The plan library offers templates to copy. Which one suits you, the app does not say.</li>
-<li><strong>No food logging.</strong> Satzwerk calculates a daily requirement but does not log meals.</li>
-<li><strong>No feed.</strong> No followers, no likes.</li>
+</section>
+<section class="abschnitt" id="grundlagen">
+<h2>Basics</h2>
+<article class="karte methode"><div class="text"><ul class="punkte">
+<li>iPhone only, from iOS 17. No app for iPad or Apple Watch.</li>
+<li>Three tabs: Summary, Training (containing Today, Plans, Explore and Exercises) and Browse (containing Analysis, Body, Nutrition, “Ask your AI” and Good to know). The app opens in Training. Nutrition can be switched off in the profile; then it is missing in Browse, and its tiles are missing in Summary. There are still three tabs.</li>
+<li>German and English, including the whole exercise library.</li>
+<li>Units are kg or lb, cm or in, as you choose.</li>
+<li>Entirely free to use, with nothing locked. In version 4.0 there is no subscription and no in-app purchases.</li>
+<li>No account, no login, no server of its own.</li>
+<li>There is a connection to an outside service only in Nutrition: a barcode scan and the product search query Open Food Facts (see Nutrition, “What leaves the iPhone”).</li>
+<li>The data is on the iPhone. There is also a backup in your own iCloud and an export as a file.</li>
+<li>No usage statistics in the app, no ads.</li>
+<li>No social features, no feed, no friends, no leaderboards.</li>
+<li>Designed to Apple's guidelines, in the dark appearance.</li>
+<li>The week runs from Monday to Sunday everywhere, never as a rolling window of the last 7 days. The exception is the pace of your weight over 28 days (see Body) and the “Maintenance from your entries”, which builds on it (see Nutrition).</li>
 </ul>
-<p>What is free and what is Pro is listed on the home page under <a href="/en/#pro">Free and Pro</a>.</p>
-<h2 id="questions">Common questions about the analysis</h2>
-<h3>Does Satzwerk count warm-up sets?</h3>
-<p>No. Warm-up sets are their own rows and never count in any analysis.</p>
-<h3>How far back does the analysis go?</h3>
-<p>The data has no time limit. Every workout stays in the archive, also without Pro.</p>
-<h3>Does Satzwerk recommend weights?</h3>
-<p>No. Satzwerk tells you whether your reps were on target, for example “too light”. Which weight you pick next is your decision.</p>
-<h3>Can I import my data from Hevy or Strong?</h3>
-<p>No. Satzwerk does not read exports from other apps. Your own plans can be shared as text and read back in.</p>
-<p class="mehr"><a href="https://apps.apple.com/app/id6786720640">On the App Store ›</a></p>
-<h2 id="sources">Sources</h2>
-<ul class="quellen">
-<li>Schoenfeld, Ogborn, Krieger (2017), Journal of Sports Sciences: sets per muscle per week</li>
-<li>Jackson and Pollock (1978); Jackson, Pollock and Ward (1980): 3 skinfolds</li>
-<li>Durnin and Womersley (1974): 4 skinfolds</li>
-<li>Siri (1961): body density to body fat</li>
-<li>Katch-McArdle: basal rate from lean mass</li>
-<li>Helms, Aragon, Fitschen (2014): pace in a cut</li>
-<li>Halperin and others (2022): accuracy of reported RIR</li>
-<li>Wishnofsky (1958): 3500 kcal per pound, 7700 kcal per kilo</li>
-<li>Hall and Chow (2013): why the rule overestimates weight loss</li>
+</div></article>
+</section>
+<section class="abschnitt" id="erster-start-uebersicht-entdecken">
+<h2>First launch, Summary, Browse</h2>
+<article class="karte methode" id="erster-start"><div class="text"><h3>First launch</h3>
+<ul class="punkte">
+<li>Page 1 is a full screen: photo, “Welcome to”, the wordmark, one sentence, “Continue”.</li>
+<li>After that comes a card over the app that can be swiped away: personal details (name, height, date of birth, sex), all optional. Then “Do you have a plan?”: paste it as text, take a template or create it yourself; plus “Bring your data” from Hevy or from a backup.</li>
+<li>On the first visit to Analysis, Body, Nutrition and “Ask your AI”, a card appears that says what you can do there.</li>
 </ul>
-</article>
+</div></article>
+<article class="karte methode" id="uebersicht"><div class="text"><h3>Summary</h3>
+<ul class="punkte">
+<li>The pinned tiles one below the other, full width. A tap opens the page of the tile.</li>
+<li>“Edit” opens the list as in Apple Health: at the top the pinned tiles with a minus and a handle for sorting, below that, per area, what else can be pinned.</li>
+<li>16 tiles: Analysis (Progression, Sets per muscle, Intensity, Personal bests, Overall, Month grid), Body (Weight, Goal and phase, Body fat, Measurements, Photos, Weigh-in grid), Nutrition (Calories, Meals, Macros, Logged).</li>
+<li><b>By default:</b> Calories, Meals, Intensity, Progression, Personal bests, Weight. Origin: own setting: Summary holds what you look at, touch and judge every day.</li>
+<li>If Nutrition is off, its tiles are missing; the list stays saved and applies again when Nutrition is on.</li>
+<li>The Meals tile shows today's four meals with their share of the calorie goal as a ring, or the symbol of the meal if there is no calorie goal. A tap opens a menu; the choice opens logging for that meal.</li>
+<li>When a value changes, the number and the graphic (rings, bars, columns) run from the old value to the new one. Not on opening and not after a restart, and never with “Reduce Motion”.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="entdecken"><div class="text"><h3>Browse</h3>
+<ul class="punkte">
+<li>Five large tiles, each with one sentence: Analysis, Body, Nutrition, Ask your AI, Good to know. Four without Nutrition.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="training">
+<span id="plaene-und-vorlagen"></span><h2>Plans and templates</h2>
+<article class="karte methode" id="eigene-plaene"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Your own plans</h3>
+<ul class="punkte">
+<li>Several plans are possible, one is active.</li>
+<li>A workout is set on one or more weekdays or has no fixed day.</li>
+<li>A tap on a workout opens its page with all exercises. “Edit” is at the top right. The same page opens from Today and from Plans.</li>
+<li>While editing, every exercise can be swapped for one from the library (“Replace Exercise”). Sets, warm-up sets and the note stay. The old exercise keeps its history, the new one starts fresh. Finished workouts are not rewritten.</li>
+<li>The page of a plan shows the planned sets per muscle and week.</li>
+<li>A plan can be pasted as text from the clipboard. This works with plans shared from the app, or with a text from a trainer in the same pattern.</li>
+<li>The app does not read plan exports from other apps such as Hevy or Strong. Workouts, weigh-ins and measurements from Hevy can be brought along from the CSV export via “Import from Hevy” (see “Data and system”).</li>
+<li>What is changed during a running workout does not change the plan.</li>
+<li>Every plan and every workout can get its own photo. The photo appears on the start page, in the list of plans and at the top of the workout.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="fokus-eines-trainings"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Focus of a workout</h3>
+<ul class="punkte">
+<li>Below each workout is its focus, for example “Chest · Shoulders” or “Legs · Biceps”.</li>
+<li>You do not type the focus. The app works it out from the exercises: for each muscle group it counts the planned working sets without warm-up sets. The two groups with the most sets are the focus.</li>
+<li>Only the main muscle of each exercise is counted.</li>
+<li>Quads, hamstrings, glutes and calves count together as “Legs”.</li>
+<li>If the workout changes, the focus changes with it.</li>
+<li>Origin: own setting. It is a count, not a rating.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="startseite-heute">
+<h2>Start page “Today”</h2>
+<article class="karte methode"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<ul class="punkte">
+<li>Today's workout is in front. The button “Start workout” starts it, a tap on the card opens its page.</li>
+<li>A swipe to the left or right takes you to the other workouts of the plan.</li>
+<li>When a workout is done, the date is at the top of the card. In place of “Start workout” there is then a grey button “Train again”, on the same day “Continue training” (it opens today's workout again).</li>
+<li>A workout with two weekdays only counts as done once it has been trained twice. Until then the card shows “1 of 2”.</li>
+<li>A forgotten workout can be added later, for every past day of the week. On Mondays this also works for the last week.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="uebungsbibliothek">
+<h2>Exercise library</h2>
+<article class="karte methode"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<ul class="punkte">
+<li>408 exercises, each in German and English.</li>
+<li>For 77 exercises there are 125 further names in total, so that the search also finds other common names. A name that an exercise used to have stays as a further name, for example “Lateral Raise (Dumbbell)” for “Standing Lateral Raise (Dumbbell)”.</li>
+<li>Equipment: 142 exercises with bodyweight, 58 with a barbell, 53 with dumbbells, 39 on a machine, 37 on a cable, 13 with a kettlebell, 10 with a band, 7 each on rings, suspension trainer and Smith machine. Plus EZ bar, trap bar, weight plate, medicine ball, exercise ball, sled and cardio machines.</li>
+<li>52 exercises are measured by time.</li>
+<li>Every exercise has a main muscle. 226 exercises also have muscles that assist. In the bench press the main muscle is the chest, shoulders and triceps assist.</li>
+<li>For 29 exercises a second muscle counts in full, not half: for squats and leg press the glutes count in full next to the quads (reasons under “Sets per muscle”).</li>
+<li><b>Origin of the assignment:</b> The page of every exercise that counts for a muscle says how well its assignment is backed. Of these 292 exercises, 123 are “measured in studies” (a study on muscle growth with this movement), 107 “estimated” (from a published classification or a related measured exercise) and 62 “not studied” (own setting based on the movement). The remaining 116 exercises (Core, Cardio, Other) count for no muscle. The word applies to the main muscle.</li>
+<li>Variants of the same movement have the same muscles. A check in development holds this, exceptions are listed there with a reason.</li>
+<li>Adductor exercises count for no muscle group.</li>
+<li>For exercises from the library, the type (weight or time) and the muscle group are fixed.</li>
+<li>Your own exercises get a type and muscle group you choose. They only count for their main muscle.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="im-training">
+<h2>In a workout</h2>
+<article class="karte methode" id="aufbau"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Layout</h3>
+<ul class="punkte">
+<li>One page, two views. A symbol at the bottom right switches between them, the choice stays when the exercise changes.</li>
+<li><b>View 1:</b> the name of the exercise in large type, what comes now and the status, below that four buttons and the note.</li>
+<li><b>View 2:</b> the list. The running set is always at the top, below it the open sets, “+ Add set”, “Up next” and what is done. The list does not scroll by itself. Each exercise is its own card with the legend “Set · kg · Reps”, the finished ones under “Done”, each collapsible to one row (“3 sets ›”).</li>
+<li><b>Progress:</b> a third view with all exercises of the workout.</li>
+<li><b>The same at the bottom of both views:</b> weight, reps and the check mark.</li>
+<li><b>At the top:</b> in the middle the time of the running rest, without a rest the duration of the workout, next to it the status of the sets as a ring. On the right “Finish”.</li>
+<li>The workout closes by pulling the bar at the top and keeps running in a strip above the tab bar.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="eintragen"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Logging</h3>
+<ul class="punkte">
+<li>An empty set shows a suggestion in grey: the values from last time in the same gym or those of the set before. The check mark accepts it.</li>
+<li><b>Set types:</b> working set and warm-up set. Warm-up sets count in no analysis.</li>
+<li><b>Exercise types:</b> with weight, with bodyweight and added load, with assistance (for example assisted pull-ups), timed, cardio.</li>
+<li><b>RIR (reps in reserve):</b> optional, off by default. When it is on, it can be entered on every working set: Failure, 1, 2 or 3 and more. Only what is entered is counted; nothing is estimated.</li>
+<li><b>On the exercise:</b> note, target, replace exercise, remove exercise, change order, add exercise. For your own exercises also type and muscle group.</li>
+<li><b>Choosing another exercise:</b> If you choose an exercise with open sets, it moves to the place of the running one in the order of the running workout. Lock Screen, “Up next” and the strip show it afterwards. The plan does not change.</li>
+<li>What is changed during a running workout does not change the plan.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="dropsaetze"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Drop sets</h3>
+<ul class="punkte">
+<li>On every working set with weight, also several in a row. Not on a warm-up set, not for timed exercises, not for pure bodyweight (there is nothing to take off). With added weight and for assisted exercises with weight, yes.</li>
+<li>On the set before, Failure is preselected and can be deselected.</li>
+<li><b>Drop sets count in no calculation:</b> not in strength, personal bests, the verdict, the rep target, sets per muscle or intensity. They are a list on the set, not sets of their own. They are only counted in the row “Drop sets” under Sets per muscle. Origin: own setting.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="satzpause-sperrbildschirm-studios"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>Rest, Lock Screen, gyms</h3>
+<ul class="punkte">
+<li><b>Rest:</b> adjustable per exercise, or off. Sound and vibration at the end.</li>
+<li><b>Lock Screen and Dynamic Island (Live Activity):</b> exercise, set, weight and reps, the running rest. From there you can check off a set, change its values, enter the reserve and add a drop set.</li>
+<li><b>Gyms:</b> The app compares machines and cables only within one gym, because they do not weigh the same everywhere. Free weights and bodyweight count in every gym.</li>
+<li><b>Personal bests:</b> A new personal best gets a star in place of the check mark when it is checked off.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="nach-dem-training"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
+<h3>After the workout</h3>
+<ul class="punkte">
+<li>A summary: duration, sets, exercises, new personal bests, the sets per exercise.</li>
+<li>Every finished workout is written to Apple Health as strength training (workouts from Hevy are not).</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="auswertung">
+<h2>Analysis</h2>
+<article class="karte breit methode" id="progression"><div class="paar"><div class="text"><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>Progression</h3>
+<ul class="punkte">
+<li>Each exercise gets a verdict: stronger, same or weaker.</li>
+<li><b>Period:</b> The best working set of the last two weeks in which the exercise was trained is compared with that of the two weeks before. That is why a verdict only exists from the fourth week with the exercise. Before that the app shows the facts: the sets, the est. 1RM and the change as a number. Origin: own setting. Too much varies from week to week to say anything about strength.</li>
+<li><b>Same weight:</b> Stronger means at least two more reps, weaker at least two fewer. One rep of difference counts as the same.</li>
+<li><b>In all other cases the app calculates the est. 1RM:</b> <span class="formel">weight × (1 + (reps + RIR) / 30)</span>. This is the Epley formula [<a class="verweis" href="#q-7">7</a>], extended by the reps in reserve. The reserve only counts if it is entered. That it counts is an assumption by Satzwerk. Without an entered reserve the value tends to be too low; then “at least” stands before the strength in the header of the exercise.</li>
+<li><b>“Same” in the calculation</b> means: less than two reps of difference, converted to one fifteenth of the weight. 100 kg × 10 and later 102.5 kg × 10 are the same, 107.5 kg × 10 is stronger. 100 kg × 10 and later 97.5 kg × 9 are also the same.</li>
+<li><b>Why two reps:</b> In trained people the measurement error for reps to failure was about 0.7 to 1.1 reps [<a class="verweis" href="#q-19">19</a>]. The maximum itself varied from test to test by a median of 4.2% [<a class="verweis" href="#q-20">20</a>]. The threshold of two is an own setting derived from these measurement errors.</li>
+<li><b>Reserve only on the newer set:</b> If the calculation gives same or stronger, that applies instead of weaker. 67 kg × 12 and later 67 kg × 10 with 2 in reserve are therefore the same.</li>
+<li><b>More weight with fewer reps:</b> If the calculation gives “weaker”, no verdict is shown. Without a reserve it is open whether you only stopped earlier.</li>
+<li><b>Limit of the formula:</b> up to 15 reps including reserve. Above that and for pure bodyweight the app only compares the sets directly, and with the same load again only from two reps. If a set there has more weight and fewer reps or the other way round, it gets no verdict. Origin: own setting. Estimation formulas of this kind become imprecise with many reps. The limit is 15 because the beginner templates work with up to 15 reps.</li>
+<li>Weeks without the exercise do not count. A holiday is not a standstill.</li>
+<li>If the last session with the exercise is more than four weeks ago, it is shown without a verdict.</li>
+<li>With added weight the app adds the latest bodyweight. Without a weigh-in there is no value.</li>
+<li>For timed exercises the longest set counts instead of strength.</li>
+<li>In the chart of the est. 1RM each point is the highest value of a week. If there are more than 35 points, a point stands for a month, a quarter or a year.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/leichte-oder-schwere-gewichte/" hreflang="de">More on this (in German): Leichte oder schwere Gewichte? ›</a></p>
+</div>
+<figure class="app"><img src="/img/app/progression.jpg" alt="Progression page: list per exercise with Same, Stronger, Weaker (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte methode" id="wiederholungsziel"><div class="text"><span id="rep-target"></span><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>Rep target</h3>
+<ul class="punkte">
+<li>For each exercise the app checks whether the reps are within the target from the plan.</li>
+<li>Findings: “too light” (all sets above it), “too heavy” (all below it), “at the top of the range”, “on target” or mixed.</li>
+<li>The app never says “more weight” and names no number of kilos.</li>
+<li>Origin: You set the threshold yourself, with the rep target in your plan. The app only reports where the sets are.</li>
+</ul>
+</div></article>
+<article class="karte breit methode" id="saetze-je-muskel"><div class="paar"><div class="text"><span id="sets"></span><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>Sets per muscle</h3>
+<ul class="punkte">
+<li>Working sets per week for nine muscle groups: chest, back, shoulders, biceps, triceps, quads, hamstrings, glutes, calves. Warm-up sets and unchecked sets do not count.</li>
+<li>The main muscle of an exercise counts a whole set, every assisting muscle half a set. One set of bench press counts 1 for the chest and 0.5 each for shoulders and triceps.</li>
+<li><b>Counting half:</b> Counting sets for assisting muscles as half fit muscle growth best on average in a large analysis [<a class="verweis" href="#q-8">8</a>]. The value has not been measured for single exercises.</li>
+<li><b>Hamstrings and glutes count separately.</b> In studies, squat, leg press and hip thrust grew the glutes, not the hamstrings [<a class="verweis" href="#q-21">21</a>, <a class="verweis" href="#q-22">22</a>, <a class="verweis" href="#q-23">23</a>]. For squat and leg press the glutes therefore count in full, next to the quads. Romanian deadlift and leg curl count for the hamstrings, the deadlift half for the glutes.</li>
+<li><b>10 and 20 sets per week are marked.</b> Below 10 a column is grey. For the 10 there is evidence with a limitation: more sets per week brought more muscle growth. The group with 10 or more sets grew the most, but the difference between the three groups (under 5, 5 to 9, 10 or more) was only a statistical trend [<a class="verweis" href="#q-9">9</a>]. The 20 is not an upper limit. In the analysis on counting half, each further set brought less, and no limit showed [<a class="verweis" href="#q-8">8</a>].</li>
+<li>The study behind the mark of 10 counted hard sets close to muscle failure, the app counts every working set. The number in the app therefore tends to be higher. The app says so too.</li>
+<li>Timed exercises count every checked round as a set. Timed cardio never counts.</li>
+<li>Exercises for Core and Other do not count. If muscles assist in them, these count half.</li>
+<li>The current week shows the sets so far, coloured like any other week, with the previous week next to it.</li>
+<li>With a plan with weekdays, each muscle shows how many sets the plan has for the week.</li>
+<li>Exercises without a muscle group can be assigned from there.</li>
+<li>If there were drop sets in the week, their number is in a row of its own, “Drop sets”. They count for no muscle.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/wie-viele-saetze-je-muskel/" hreflang="de">More on this (in German): Wie viele Sätze je Muskel? ›</a></p>
+</div>
+<figure class="app"><img src="/img/app/muskeln.jpg" alt="Sets per muscle page with nine columns (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte breit methode" id="intensitaet"><div class="paar"><div class="text"><span id="intensity"></span><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>Intensity</h3>
+<ul class="punkte">
+<li>The share of hard sets among all checked working sets of the week, Monday to Sunday. Hard means: reserve 0 to 2 (Failure, 1, 2), entered by you.</li>
+<li>The app estimates no reserve. A set without an entry is unknown. Because it is in the denominator but never counts as hard, the number is labelled “at least”.</li>
+<li>Drop sets and warm-up sets do not count.</li>
+<li><b>Why RIR 0 to 2 counts as hard:</b> own setting, not a level from the literature. An analysis shows a steady course: muscle growth increases the closer to failure a set ends, and there is no fixed line [<a class="verweis" href="#q-10">10</a>]. In addition, people rate their reserve too low by just under one rep on average [<a class="verweis" href="#q-11">11</a>]. On average, a reported 0 to 2 therefore means more like 1 to 3. For single people and exercises it can be different.</li>
+<li>There is a number from 20 working sets in the week, and a comparison with the four weeks before (added together, not an average) from two workouts. Origin: own setting, so that a few sets do not cause large swings.</li>
+<li>Eight weeks as columns: the column is all working sets, the filled part the hard ones. Plus the average RIR.</li>
+<li>No rating as a “good range”, because a lighter week can be on purpose.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/wie-nah-ans-muskelversagen/" hreflang="de">More on this (in German): Wie nah ans Muskelversagen? ›</a></p>
+</div>
+<figure class="app"><img src="/img/app/intensitaet.jpg" alt="Intensity page with eight weeks as columns (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte breit methode" id="bestwerte"><div class="paar"><div class="text"><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>Personal bests</h3>
+<ul class="punkte">
+<li>A personal best is the heaviest real weight of an exercise, nothing estimated. With added load the added weight counts, with pure bodyweight the most reps, with timed exercises the longest time.</li>
+<li>A new personal best has to be above everything before it. A tie is not one. There is only a star once the exercise has been trained before.</li>
+<li>One row per personal best, for example “72.5 kg × 12” or with added load “+10 kg × 12”.</li>
+<li>At the top it says how many new ones there are this week.</li>
+<li><b>Gym:</b> Machines and cables only in the selected gym, free weights and bodyweight from all. A switch at the top selects the gym. On opening it is always set to the gym of the last finished workout; if that had none, to “No gym”. The choice only applies while the page is open and does not change the progression. With only one gym there is no switch.</li>
+</ul>
+</div>
+<figure class="app"><img src="/img/app/bestwerte.jpg" alt="Personal bests page with one row per exercise (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte methode" id="weiteres"><div class="text"><span id="archive"></span><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
+<h3>More</h3>
+<ul class="punkte">
+<li><b>Week grid:</b> 25 weeks, Monday to Sunday, each training day one cell.</li>
+<li><b>All workouts:</b> an archive of every session with all sets. A finished session can be edited there, and the plan stays unchanged.</li>
+<li>Tonnage is not a main number. It grows with bodyweight, the number of sets and the choice of exercises and says nothing about any of them.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="koerper">
+<h2>Body</h2>
+<article class="karte breit methode" id="gewicht"><div class="paar"><div class="text"><span id="weight"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Weight</h3>
+<ul class="punkte">
+<li>Entered by hand or automatically from Apple Health. An entry in the app takes precedence over the value from Health.</li>
+<li>A chart with the average of the week, Monday to Sunday, over the selected range: week, month, 6 months, year or the current phase.</li>
+<li><b>Pace:</b> the slope of a line through the weigh-ins of the last 28 days. Origin: own setting, based on [<a class="verweis" href="#q-24">24</a>]: there the estimate of energy balance from daily weigh-ins took about a month. If there are fewer than 28 days between the first and the last weigh-in, it says “preliminary”. In a new phase only weigh-ins since its start count. The pace and the “Maintenance from your entries” in Nutrition are the only places with a rolling period instead of the week Monday to Sunday. Apple also calculates trends in the Fitness app over rolling periods.</li>
+<li>From Apple Health the app takes the first weigh-in of the day. Your own entry on the same day takes precedence. The app does not bring back a deleted weigh-in that came from Health.</li>
+<li>A pace is only shown once there are enough measurements. Until then it says, for example, “5 of 7 measurements”.</li>
+</ul>
+</div>
+<figure class="app"><img src="/img/app/gewicht.jpg" alt="Weight page with weekly average and trend (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte breit methode" id="koerperfett"><div class="paar"><div class="text"><span id="body-fat"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Body fat</h3>
+<p>Three methods:</p>
+<ul class="punkte">
+<li><b>3 folds</b> after Jackson &amp; Pollock. Men measure chest, abdomen and thigh [<a class="verweis" href="#q-12">12</a>], women triceps, above the iliac crest (suprailiac; in the app “Hip”, described as a diagonal fold directly above the hip bone, below the front edge of the armpit) and thigh [<a class="verweis" href="#q-13">13</a>]. This can be done alone.</li>
+<li><b>4 folds</b> after Durnin &amp; Womersley: biceps, triceps, below the shoulder blade, above the iliac crest [<a class="verweis" href="#q-14">14</a>]. This usually needs a second person. The formula works with age bands.</li>
+<li>From body density the app calculates the fat percentage after Siri [<a class="verweis" href="#q-15">15</a>].</li>
+<li><b>Scale</b> with bioimpedance: the scale supplies the percentage. Plus three details: time of day, last workout, device (foot to foot or with handles). The app only uses a scale value if it was measured in the morning and the last workout was more than twelve hours ago. Otherwise it is saved but does not count for the trend. Origin: own setting. A scale measures via body water, and that varies more over a day than fat changes in a month.</li>
+</ul>
+<p>In addition:</p>
+<ul class="punkte">
+<li><b>Age limits:</b> Jackson &amp; Pollock calculates from 18 years, Durnin &amp; Womersley from 17. Below that there is no value, and the reason stands in its place. The formulas come from samples up to 55 (women, 3 folds), 61 (men, 3 folds) and 72 years (4 folds). Above that the app keeps calculating, and “About body fat” names the limit.</li>
+<li>The percentage is an estimate. The formulas can be off by 3 to 4 percentage points, more likely too high with a lot of muscle mass. The app says so too.</li>
+<li>A fold over 80 mm counts as a typing error. Origin: own setting, a common skinfold caliper does not open that far.</li>
+<li>Every measuring site is described with its position.</li>
+<li><b>Comparison:</b> The app compares the sum of the skinfolds, not the percentage. The average of the last three measurements is set against that of the three before. A difference under 3 mm counts as “unchanged”. For this the last six measurements have to be caliper measurements with the same method. Origin: own setting.</li>
+<li>A change of method, of scale type or of the age band of the formula breaks the curve instead of drawing a false course. Nothing is converted.</li>
+<li>From weight and body fat on the same day the app shows what a change consisted of: fat-free mass and fat mass.</li>
+</ul>
+</div>
+<figure class="app"><img src="/img/app/kfa.jpg" alt="Body fat page with trend (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte breit methode" id="umfaenge"><div class="paar"><div class="text"><span id="circumferences"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Measurements</h3>
+<ul class="punkte">
+<li>Waist, arm, thigh, chest and hips are measured.</li>
+<li>Only the waist gets a chart. The app compares the waist with the measurement before, and for arm and thigh it shows the change within the range.</li>
+<li><b>“Unchanged” per site:</b> under 1.6 cm at the waist, under 1.0 cm at arm and thigh (in inches 0.6 and 0.4). That is the limit for practised measuring, calculated from the measurement error of practised measurers for two single measurements [<a class="verweis" href="#q-25">25</a>]. There is no measured value of its own for the thigh, it takes the value of the arm (assumption). Without practice the measurement error can be larger, and the app says so too.</li>
+</ul>
+</div>
+<figure class="app"><img src="/img/app/umfang.jpg" alt="Measurements page (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte methode" id="fotos"><div class="text"><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Photos</h3>
+<ul class="punkte">
+<li>Body photos in three views: front, side, back. One capture per day, with up to three photos.</li>
+<li>The page always shows two captures of the same view side by side, the newest pair first. A swipe shows the pair before. Plus a menu: “In Order”, “First and Last”, “Choose Two Days …”.</li>
+<li>Below the photos are the date and the gap in days, plus weight, body fat and measurements, but only values from the day of the photo. Body fat only with the same method. If a value is missing, the reason is shown there with the way to enter it.</li>
+<li>A photo can also be saved without values.</li>
+<li><b>Help while taking a photo:</b> In Apple's camera the last photo of the same view lies half transparent over the image, so that distance and posture match. A button switches it on and off.</li>
+<li><b>Protection:</b> The photos are locked with Face ID by default (without Face ID with the iPhone passcode), like Apple's “Hidden” album. No body photos are visible in the App Switcher.</li>
+<li>The photos are in a folder of their own in the app. With iCloud backup turned on they go to your own iCloud, but not to a folder that is visible in the Files app. They never go to the Photos app or into the export. Without a backup it says “Only on this iPhone”.</li>
+<li>Deleting a capture asks for confirmation. Weight, body fat and measurements stay.</li>
+</ul>
+</div></article>
+<article class="karte breit methode" id="ziel-phasen-und-kalorien"><div class="paar"><div class="text"><span id="goal"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Goal, phases and calories</h3>
+<ul class="punkte">
+<li>A phase has a direction (bulk, maintain or cut), a goal weight, optionally a goal body fat, a pace and a start.</li>
+<li>Upcoming and past phases are in a list.</li>
+<li><b>Basal metabolic rate:</b> from fat-free mass, 370 + 21.6 × fat-free mass in kg, after Cunningham [<a class="verweis" href="#q-16">16</a>]. Strictly speaking the formula estimates the resting metabolic rate, the app calls it basal metabolic rate. It calculates with the current weight and the last body fat value that can be calculated. Without body fat the app calculates no calories.</li>
+<li><b>Everyday activity:</b> The basal metabolic rate is multiplied by a factor per activity level. Each level is described with examples from everyday life. Origin: convention, the factors have no original paper. The result is an estimate. Actual expenditure can differ and often drops during a cut, and the app says so too.</li>
+<li><b>From pace to calories:</b> 7700 kcal per kilogram of body weight [<a class="verweis" href="#q-17">17</a>]. Origin: convention. The number goes back to Wishnofsky, but is regarded as a rough approximation.</li>
+<li><b>Without a planned pace</b> the app calculates with 0.5% of the weight per week in a cut and 0.25% in a bulk [<a class="verweis" href="#q-26">26</a>].</li>
+<li><b>A bulk above 0.5% per week</b> can be saved. Then the finding is shown with it: above 0.5% per week, a faster bulk mainly added more fat in studies [<a class="verweis" href="#q-27">27</a>].</li>
+<li><b>Limit for a cut:</b> at most 1% of body weight per week [<a class="verweis" href="#q-18">18</a>].</li>
+<li><b>Calorie floor:</b> the higher of 1300 kcal and 105% of the basal metabolic rate. Origin: own setting, not a medical guideline, and the app says so too. If the goal is at this limit, the app says so and shows a health notice.</li>
+<li>A goal that contradicts the direction cannot be saved, for example a cut with a goal weight above the current weight.</li>
+<li><b>Your own calorie goal:</b> For each phase you can set your own number instead of the calculated one (page “Calorie goal”: “Calculated by Satzwerk” or your own number). A new phase starts with the calculated one. Your own number below the floor also applies; then the notice is shown with it. For comparison, the maintenance by formula and from your entries are shown next to it.</li>
+<li><b>The offer after 28 days:</b> If the “Maintenance from your entries” exists (see Nutrition), the Goal page offers a calorie goal: its midpoint, rounded to 10 kcal, minus the planned pace of the phase (plus in a bulk, nothing in maintain), converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>]. The goal only changes if you accept it. After “Not now” the offer only comes back when the midpoint changes by more than 100 kcal or a new phase starts. Origin: own setting.</li>
+<li>The change in weight and body fat is green or red, depending on whether it fits the goal of the current phase. Without a goal it has no colour.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/wie-schnell-im-aufbau-zunehmen/" hreflang="de">More on this (in German): Wie schnell im Aufbau zunehmen? ›</a></p>
+<p class="mehr-zeile"><a href="/wissen/wie-genau-kalorienzaehlen-ist/" hreflang="de">More on this (in German): Wie genau Kalorienzählen ist ›</a></p>
+</div>
+<figure class="app"><img src="/img/app/ziel.jpg" alt="Goal page with phase and calories (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+</section>
+<section class="abschnitt" id="ernaehrung">
+<h2>Nutrition</h2>
+<div class="karte methode"><div class="text"><p>New in 4.0. This area records what was eaten and sets it next to the goal from Body. It can be switched off in the profile; the data stays.</p>
+</div></div>
+<article class="karte methode" id="ernaehrung-eintragen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Logging</h3>
+<ul class="punkte">
+<li>Four fixed meals: Breakfast, Lunch, Dinner, Snacks. The amount is entered in grams or in servings (for example one piece), and you can create your own servings.</li>
+<li>Several foods can be collected for a meal and saved with one check mark. One entry per food is saved.</li>
+<li><b>The nutrition values are fixed when you log.</b> Each entry carries the values per 100 g as they were at that moment. If a source changes a value later, no past day changes. Origin: own setting.</li>
+<li>A food can only be saved if calories, protein, carbohydrates and fat are known. If a product lacks one of these values, that is shown there, and it can be filled in. A missing value is never calculated as 0.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="woher-die-naehrwerte-kommen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Where the nutrition values come from</h3>
+<ul class="punkte">
+<li><b>General foods:</b> Bundeslebensmittelschlüssel 4.0 of the Max Rubner-Institut [<a class="verweis" href="#q-31">31</a>], 7,140 foods. The table is in the app, and searching it needs no internet. Satzwerk uses an extract: calories, protein, fat, carbohydrates, fibre, salt, sugar and saturated fatty acids. Where the table gives “traces” or “below the detection limit” instead of a number (124 cells), the app shows “Missing in the Bundeslebensmittelschlüssel”.</li>
+<li><b>Products with a barcode:</b> Open Food Facts [<a class="verweis" href="#q-32">32</a>], an open database maintained by volunteers. The values can be incomplete or wrong. The app does not check them.</li>
+<li><b>Your own foods:</b> created by hand.</li>
+<li>The sources are named at the end of the Nutrition page, on the search results and on the product, and in detail in the profile under Licenses.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="suchen-und-scannen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Searching and scanning</h3>
+<ul class="punkte">
+<li><b>While you type</b> the app only searches on the iPhone: in the recently used foods, your own and the Bundeslebensmittelschlüssel.</li>
+<li><b>Order of the results:</b> first names that begin with the search word as a whole word, then names that begin with it, then the rest; within a level “roh” (raw) first, then the shorter name. Origin: own setting. The names in the Bundeslebensmittelschlüssel are official and are not rewritten. “Haferflocken” finds “Hafer Flocken”.</li>
+<li><b>The “Search” key</b> adds products from Open Food Facts with exactly one request. Products sold in the country of the iPhone's region come first.</li>
+<li><b>The scanner</b> is Apple's own component. It reads EAN-13, EAN-8 and UPC-E; American codes with 12 digits arrive as EAN-13 with a leading 0. There is one request per scan. If the product has been logged before, there is none.</li>
+<li>If a barcode is not found, “New food” opens with this barcode.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="was-das-iphone-verlaesst"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>What leaves the iPhone</h3>
+<ul class="punkte">
+<li>Per scan the barcode, per search the search text. Plus the identifier “Satzwerk/4.0” with the contact address and, as with every request on the network, the IP address.</li>
+<li>Nothing else: no account, no device identifier, nothing while typing, nothing in the background. Satzwerk writes nothing back to Open Food Facts and loads no product images.</li>
+</ul>
+</div></article>
+<article class="karte breit methode" id="ziele"><div class="paar"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Targets</h3>
+<ul class="punkte">
+<li><b>Calories:</b> the same goal as in Body, calculated or set by you (see “Goal, phases and calories”). There is no second calculation. Without a goal in Body, Nutrition shows the calories eaten without a bar, and the way to the goal.</li>
+<li><b>Protein:</b> grams per kg of body weight times the weight that Body also calculates with. Default 2.0 g per kg. Origin: convention within the evidence. In an analysis of 49 studies, more protein brought more fat-free mass up to about 1.6 g per kg, and the range of the estimate runs from 1.0 to 2.2 [<a class="verweis" href="#q-28">28</a>].</li>
+<li><b>Fat:</b> a fixed number of grams, default 80 g. Origin: own setting. There is no evidence-based number of grams.</li>
+<li><b>Carbohydrates:</b> the rest: calorie goal minus 4 kcal per g of protein and 9 kcal per g of fat, divided by 4. Origin of the factors: convention (Atwater). If protein and fat together are above the calorie goal, that is shown there, and there is no negative number.</li>
+<li><b>Split across the meals:</b> four shares in whole percent, together exactly 100. Default 30, 40, 25 and 5% for Breakfast, Lunch, Dinner and Snacks. Origin: own setting, not backed by evidence. Only the calories are split, not the macros. A share of 0 is allowed, then the meal has no target. Each of the four numbers is rounded on its own; together they can differ from the daily goal by 1 to 2 kcal.</li>
+<li>Above the target no colour changes. The ring runs a second lap, and the number next to it says the value.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/wie-viel-eiweiss-am-tag/" hreflang="de">More on this (in German): Wie viel Eiweiß am Tag? ›</a></p>
+<p class="mehr-zeile"><a href="/wissen/proteinpulver/" hreflang="de">More on this (in German): Proteinpulver ›</a></p>
+</div>
+<figure class="app"><img src="/img/app/makros.jpg" alt="Macros page with three rings (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte methode" id="wann-ein-tag-zaehlt"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>When a day counts</h3>
+<ul class="punkte">
+<li><b>A day counts as logged</b> from 800 kcal and two meals with an entry. Origin: study. Both thresholds come from studies with nutrition apps in adults with overweight: 800 kcal as the limit for a fully recorded day [<a class="verweis" href="#q-29">29</a>], two meals as the best marker of who really keeps logging [<a class="verweis" href="#q-30">30</a>]. They have not been tested in strength athletes.</li>
+<li><b>A week counts as accurate</b> from 6 of 7 logged days, Monday to Sunday. Origin: own setting.</li>
+<li><b>The “Logged” grid</b> shows 25 weeks: solid for a logged day, pale for a day with entries below the threshold, empty for nothing.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="befunde"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Findings</h3>
+<ul class="punkte">
+<li><b>Average of the week</b> for calories and protein: the mean over the logged days of the last finished week, only if the week is accurate. Days without an entry are gaps and do not count as 0. The number of logged days is shown with it.</li>
+<li><b>If the phase changes during the week,</b> there are two partial averages and none for the whole week. Each day counts towards the phase that applies on it.</li>
+<li><b>If you log with gaps,</b> you see the calculated goal instead of the averages, and the sentence that meaningful averages only exist with exact, daily logging. Today and the rings stay.</li>
+<li><b>Before the first finished week</b> the fact that exists is shown, for example “Logged on 2 days”.</li>
+<li>The app gives no verdict on whether too little was logged. The usual check for that assumes stable weight and does not fit a cut.</li>
+</ul>
+<p class="mehr-zeile"><a href="/wissen/wie-genau-kalorienzaehlen-ist/" hreflang="de">More on this (in German): Wie genau Kalorienzählen ist ›</a></p>
+</div></article>
+<article class="karte methode" id="erhaltung-laut-deinen-eintraegen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Maintenance from your entries</h3>
+<ul class="punkte">
+<li><b>Calculation:</b> the average of what was logged on the last 28 finished days, minus the energy from the weight change in that time. The weight change is the same line as the pace in Body, converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>] (convention).</li>
+<li><b>Conditions:</b> at least 28 days in the current phase, and in the last 28 days at least 24 logged and 24 weighed days. The 28 days follow [<a class="verweis" href="#q-24">24</a>], the 24 are an own setting. Without a phase the first condition counts as met. If a condition is not met, the reason stands in place of the value, for example “Weighed on 20 of 28 days”.</li>
+<li><b>The value only appears as a range.</b> It comes from your own data: how much the weigh-ins scatter around the line and how much the logged days vary, both added together, times 1.96, rounded to 10 kcal. Origin: own setting. <b>The range is an own estimate of the uncertainty, not a statistically confirmed 95% confidence interval.</b> The factor 1.96 assumes independent values; but weigh-ins on consecutive days depend on each other (water, salt, digestion), and so do the entries. The real uncertainty is therefore more likely larger than the range. Missing days and food that was logged too low are not included in it (see below). [<a class="verweis" href="#q-24">24</a>] only supports that about 28 daily weigh-ins are needed, not this calculation of the range. For comparison: for 28 daily weigh-ins, [<a class="verweis" href="#q-24">24</a>] gives about ±350 kcal per day for the weight part alone.</li>
+<li><b>What the range does not include:</b> what was logged too low. If you log less than you eat, you see a maintenance that is too low. The app says so too.</li>
+<li>Next to it is the value that Body estimates from basal metabolic rate and activity. The two are not combined.</li>
+</ul>
+</div></article>
+<article class="karte methode" id="apple-health"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
+<h3>Apple Health</h3>
+<ul class="punkte">
+<li>With the switch turned on, Satzwerk writes one food per entry to Health, with calories, protein, carbohydrates and fat, plus sugar, saturated fatty acids, fibre and sodium where the entry has the value. If one is missing, nothing is written, never 0. Salt goes as sodium: <span class="formel">sodium = salt ÷ 2.5</span> (Food Information Regulation (EU) No 1169/2011, Annex I). Changing and deleting in Satzwerk also changes and deletes there.</li>
+<li>Satzwerk reads no nutrition from Health.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="ki">
+<span id="frag-deine-ki"></span><h2>Ask your AI</h2>
+<article class="karte breit methode"><div class="paar"><div class="text"><div class="bereich-kopf weiss"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg><span>Ask your AI</span></div>
+<p>New in 4.0. Satzwerk has no built-in AI. It prepares your numbers so that the AI you already use can work with them.</p>
+<ul class="punkte">
+<li>You choose a question, for example “How is my phase going?” or “Where am I stuck?”, or write your own.</li>
+<li>You choose what goes along: Training, Body, Nutrition, and from when.</li>
+<li>Satzwerk writes a text from that: your numbers already worked out, the rules for rating them and the form of the answer.</li>
+<li>You share the text with your AI. Satzwerk sends nothing itself and calls no AI.</li>
+<li>A note holds what else the AI should know about you. It goes along with every text.</li>
+<li>If your AI suggests a changed plan, you paste it. Satzwerk shows what changes and applies it with a check mark. This can be undone.</li>
+<li>The rating comes from your AI, not from Satzwerk.</li>
+</ul>
+</div>
+<figure class="app"><img src="/img/app/ki-text.jpg" alt="Ask your AI: the finished text before sharing (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+</section>
+<section class="abschnitt" id="wissenswertes">
+<h2>Good to know</h2>
+<article class="karte methode"><div class="text"><div class="bereich-kopf weiss"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Good to know</span></div>
+<p>28 articles in the app sum up what studies show about training, nutrition and supplements. They calculate nothing and change no number in the analysis. Where an article touches a rule of the app (for example: assisting muscles count half), it names it.</p>
+<p><b>The levels of evidence</b> (own setting, one suggestion per article):</p>
+<ul class="punkte">
+<li><b>solid:</b> well established. Several large analyses reach the same result.</li>
+<li><b>mixed:</b> partly established. The studies contradict each other or cover only a part.</li>
+<li><b>thin:</b> little established. Few or small studies.</li>
+</ul>
+<p><b>The structure:</b> “Key points”, “What the evidence shows”, “What the evidence does not show”, “Limits of the studies”, sources. Supplements are also split into “With exercise” and “Without exercise” and have “Risks and upper limits” (official upper limits as a warning value). No recommendation on the amount.</p>
+<p class="mehr-zeile"><a href="/wissen/" hreflang="de">All 28 articles (in German) ›</a></p>
+</div></article>
+</section>
+<section class="abschnitt" id="daten-und-system">
+<h2>Data and system</h2>
+<article class="karte methode"><div class="text"><ul class="punkte">
+<li><b>Apple Health:</b> one switch. The app writes workouts, weight, body fat and, from Nutrition, calories, protein, carbohydrates, fat, sugar, saturated fatty acids, fibre and sodium. It reads weight. Which of these types are shared is chosen in Apple's own sheet and later in the iPhone's Settings. If you already used Health, you are asked once for the new types as soon as you open the Apple Health page or save the first entry.</li>
+<li><b>Backup:</b> in your own iCloud. With a notice when a backup is due.</li>
+<li><b>Export:</b> as a file, also for restoring, with Nutrition. Body photos are not in it.</li>
+<li><b>Notifications:</b> Satzwerk sends a notification when the rest or a timed set has ended and the app is not open. No others. The profile says whether notifications are allowed, with the way to the iPhone's Settings.</li>
+<li><b>Widgets:</b> “Today” (small and medium: today's workout) and “Training days” (medium; a tap opens Analysis). Plus a <b>Live Activity</b> during a running workout (see “In a workout”).</li>
+<li><b>Moving from Hevy:</b> In the profile “Import from Hevy”, with the CSV files from Hevy's export. A preview shows the period and the numbers, exercises without a match for assigning and what is dropped, before anything is imported. The import adds and never replaces; a workout that is already there is skipped. An exercise without a match becomes an exercise of your own, nothing is guessed. Workouts, weigh-ins and measurements are imported, no plans. Imported workouts do not go to Apple Health.</li>
+<li><b>Profile:</b> name (the initial in the circle, no profile picture), date of birth, sex and height. The body fat calculation needs date of birth, sex and height. Plus the switch for Health, the photo lock, units, gyms, rest and RIR, the switch for the Nutrition area and its targets, “What's New”, “Show start cards again”, Acknowledgements (photography, gym, the photographers from Pexels for Good to know) and Legal.</li>
+<li><b>Accessibility:</b> VoiceOver labels, “Reduce Motion” and “Increase Contrast” are respected.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="wie-die-app-redet">
+<h2>How the app talks</h2>
+<article class="karte methode"><div class="text"><ul class="punkte">
+<li>It shows findings, such as “Chest: 22 hard sets, last week 14”.</li>
+<li>It rates when the data supports it: “too light”, “at the top of the range”.</li>
+<li>It gives no instruction, so no “more weight”, no “deload recommended”, no number of kilos.</li>
+<li>If it cannot calculate a number, the reason and the way there stand in its place, for example “Needs your date of birth and sex”. An empty “—” is not shown there.</li>
+<li>As long as a verdict has no basis yet, it shows the facts that already exist, for example the sets and the change as a number.</li>
+<li>Every screen is sorted by three ranks: at the top what changes what you do today, in the middle what confirms, at the bottom what only motivates.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="was-die-app-bewusst-nicht-tut">
+<h2>What the app deliberately does not do</h2>
+<article class="karte methode"><div class="text"><ul class="punkte">
+<li>No weight recommendation and no training instruction.</li>
+<li>No AI-generated plans, no coach in the app.</li>
+<li>No import from other training apps.</li>
+<li>No social features, no feed, no leaderboards.</li>
+<li>No account, no data on outside servers except your own iCloud. Only the barcode or the search text goes to Open Food Facts.</li>
+<li>No streaks, no badges, no reminders to log, no recipes.</li>
+<li>No tonnage as a main number.</li>
+<li>No ads, no usage statistics in the app.</li>
+<li>No body photos in the Photos app, in the export or in the App Switcher.</li>
+</ul>
+</div></article>
+</section>
+<section class="abschnitt" id="fragen">
+<h2>Frequently asked questions</h2>
+<div class="karte">
+<details open><summary>Does Satzwerk count warm-up sets?</summary><p>No. Warm-up sets are separate rows and count in no analysis.</p></details>
+<details><summary>Does Satzwerk recommend weights?</summary><p>No. Satzwerk shows whether your reps are on target. You decide which weight comes next.</p></details>
+<details><summary>Why does Satzwerk not show tonnage as a headline number?</summary><p>It grows with body weight, number of sets and exercise selection and says nothing about any of them.</p></details>
+</div>
+</section>
+<section class="abschnitt ende" id="quellen">
+<h2>Sources</h2>
+<div class="karte">
+<p class="quelle" id="q-1"><span class="nr">[1]</span> Schoenfeld BJ, Ogborn D, Krieger JW (2016): Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy: A Systematic Review and Meta-Analysis. Sports Medicine 46(11), 1689–1697. <a href="https://doi.org/10.1007/s40279-016-0543-8">https://doi.org/10.1007/s40279-016-0543-8</a></p>
+<p class="quelle" id="q-2"><span class="nr">[2]</span> American College of Sports Medicine, Currier BS et al. (2026): Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. Medicine &amp; Science in Sports &amp; Exercise 58(4), 851–872. <a href="https://doi.org/10.1249/MSS.0000000000003897">https://doi.org/10.1249/MSS.0000000000003897</a></p>
+<p class="quelle" id="q-3"><span class="nr">[3]</span> Ramos-Campo DJ et al. (2024): Efficacy of Split Versus Full-Body Resistance Training on Strength and Muscle Growth. Journal of Strength and Conditioning Research 38(7), 1330–1340. <a href="https://pubmed.ncbi.nlm.nih.gov/38595233/">https://pubmed.ncbi.nlm.nih.gov/38595233/</a></p>
+<p class="quelle" id="q-4"><span class="nr">[4]</span> Haugen ME et al. (2023): Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance. BMC Sports Science, Medicine and Rehabilitation 15, 103. <a href="https://doi.org/10.1186/s13102-023-00713-4">https://doi.org/10.1186/s13102-023-00713-4</a></p>
+<p class="quelle" id="q-5"><span class="nr">[5]</span> Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW (2017): Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training. Journal of Strength and Conditioning Research 31(12), 3508–3523. <a href="https://pubmed.ncbi.nlm.nih.gov/28834797/">https://pubmed.ncbi.nlm.nih.gov/28834797/</a></p>
+<p class="quelle" id="q-6"><span class="nr">[6]</span> Kotarsky CJ et al. (2018): Effect of Progressive Calisthenic Push-up Training on Muscle Strength and Thickness. Journal of Strength and Conditioning Research 32(3), 651–659. <a href="https://pubmed.ncbi.nlm.nih.gov/29466268/">https://pubmed.ncbi.nlm.nih.gov/29466268/</a></p>
+<p class="quelle" id="q-7"><span class="nr">[7]</span> Epley B (1985): Poundage Chart. Boyd Epley Workout. Lincoln, NE.</p>
+<p class="quelle" id="q-8"><span class="nr">[8]</span> Pelland JC, Remmert JF, Robinson ZP, Hinson SR, Zourdos MC (2026): The Resistance Training Dose Response: Meta-Regressions Exploring the Effects of Weekly Volume and Frequency on Muscle Hypertrophy and Strength Gains. Sports Medicine 56(2), 481–505. 67 studies, 2,058 participants. Preprint 2024 on SportRxiv.</p>
+<p class="quelle" id="q-9"><span class="nr">[9]</span> Schoenfeld BJ, Ogborn D, Krieger JW (2017): Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis. Journal of Sports Sciences 35(11), 1073–1082.</p>
+<p class="quelle" id="q-10"><span class="nr">[10]</span> Robinson ZP et al. (2024): Exploring the Dose–Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions. Sports Medicine 54(9), 2209–2231. <a href="https://doi.org/10.1007/s40279-024-02069-2">https://doi.org/10.1007/s40279-024-02069-2</a></p>
+<p class="quelle" id="q-11"><span class="nr">[11]</span> Halperin I et al. (2022): Accuracy in Predicting Repetitions to Task Failure in Resistance Exercise: A Scoping Review and Exploratory Meta-analysis. Sports Medicine 52(2), 377–390. 414 participants. <a href="https://doi.org/10.1007/s40279-021-01559-x">https://doi.org/10.1007/s40279-021-01559-x</a></p>
+<p class="quelle" id="q-12"><span class="nr">[12]</span> Jackson AS, Pollock ML (1978): Generalized equations for predicting body density of men. British Journal of Nutrition 40(3), 497–504.</p>
+<p class="quelle" id="q-13"><span class="nr">[13]</span> Jackson AS, Pollock ML, Ward A (1980): Generalized equations for predicting body density of women. Medicine &amp; Science in Sports &amp; Exercise 12(3), 175–181.</p>
+<p class="quelle" id="q-14"><span class="nr">[14]</span> Durnin JVGA, Womersley J (1974): Body fat assessed from total body density and its estimation from skinfold thickness: measurements on 481 men and women aged from 16 to 72 years. British Journal of Nutrition 32(1), 77–97.</p>
+<p class="quelle" id="q-15"><span class="nr">[15]</span> Siri WE (1961): Body composition from fluid spaces and density: analysis of methods. In: Brozek J, Henschel A (eds.): Techniques for Measuring Body Composition. National Academy of Sciences, Washington, 223–244.</p>
+<p class="quelle" id="q-16"><span class="nr">[16]</span> Cunningham JJ (1991): Body composition as a determinant of energy expenditure: a synthetic review and a proposed general prediction equation. American Journal of Clinical Nutrition 54(6), 963–969. <a href="https://doi.org/10.1093/ajcn/54.6.963">https://doi.org/10.1093/ajcn/54.6.963</a>. The formula is also known as “Katch-McArdle”, spread through the textbook by McArdle, Katch and Katch.</p>
+<p class="quelle" id="q-17"><span class="nr">[17]</span> Wishnofsky M (1958): Caloric equivalents of gained or lost weight. American Journal of Clinical Nutrition 6(5), 542–546.</p>
+<p class="quelle" id="q-18"><span class="nr">[18]</span> Helms ER, Aragon AA, Fitschen PJ (2014): Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation. Journal of the International Society of Sports Nutrition 11, 20.</p>
+<p class="quelle" id="q-19"><span class="nr">[19]</span> Mitter B, Csapo R, Bauer P, Tschan H (2022): PLoS One 17, e0268074. 24 trained people, bench press, reps to failure at 70 and 90% of the maximum, test and retest after one week. <a href="https://doi.org/10.1371/journal.pone.0268074">https://doi.org/10.1371/journal.pone.0268074</a></p>
+<p class="quelle" id="q-20"><span class="nr">[20]</span> Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z (2020): Test–Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review. Sports Medicine – Open 6, 31. <a href="https://doi.org/10.1186/s40798-020-00260-z">https://doi.org/10.1186/s40798-020-00260-z</a></p>
+<p class="quelle" id="q-21"><span class="nr">[21]</span> Kubo K, Ikebukuro T, Yata H (2019): Effects of squat training with different depths on lower limb muscle volumes. European Journal of Applied Physiology 119, 1933–1942. <a href="https://doi.org/10.1007/s00421-019-04181-y">https://doi.org/10.1007/s00421-019-04181-y</a></p>
+<p class="quelle" id="q-22"><span class="nr">[22]</span> Plotkin DL, Rodas MA, Vigotsky AD et al. (2023): Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift. Frontiers in Physiology 14, 1279170. <a href="https://doi.org/10.3389/fphys.2023.1279170">https://doi.org/10.3389/fphys.2023.1279170</a></p>
+<p class="quelle" id="q-23"><span class="nr">[23]</span> Kinoshita et al. (2026): Hypertrophic Effects of Single- versus Multi-Joint Exercise: A Direct Comparison between Knee Extension and Leg Press. Medicine &amp; Science in Sports &amp; Exercise. <a href="https://doi.org/10.1249/MSS.0000000000003957">https://doi.org/10.1249/MSS.0000000000003957</a></p>
+<p class="quelle" id="q-24"><span class="nr">[24]</span> Hall KD, Chow CC (2011): Estimating changes in free-living energy intake and its confidence interval. American Journal of Clinical Nutrition 94(1), 66–74. <a href="https://doi.org/10.3945/ajcn.111.014399">https://doi.org/10.3945/ajcn.111.014399</a></p>
+<p class="quelle" id="q-25"><span class="nr">[25]</span> Ulijaszek SJ, Kerr DA (1999): Anthropometric measurement error and the assessment of nutritional status. British Journal of Nutrition 82, 165–177. <a href="https://doi.org/10.1017/S0007114599001348">https://doi.org/10.1017/S0007114599001348</a></p>
+<p class="quelle" id="q-26"><span class="nr">[26]</span> Iraki J, Fitschen P, Espinar S, Helms E (2019): Nutrition recommendations for bodybuilders in the off-season: a narrative review. Sports 7(7), 154. <a href="https://doi.org/10.3390/sports7070154">https://doi.org/10.3390/sports7070154</a></p>
+<p class="quelle" id="q-27"><span class="nr">[27]</span> Helms ER, Spence AJ, Sousa C et al. (2023): Effect of small and large energy surpluses on strength, muscle, and skinfold thickness in resistance-trained individuals: a parallel groups design. Sports Medicine – Open 9, 102. <a href="https://doi.org/10.1186/s40798-023-00651-y">https://doi.org/10.1186/s40798-023-00651-y</a></p>
+<p class="quelle" id="q-28"><span class="nr">[28]</span> Morton RW, Murphy KT, McKellar SR et al. (2018): A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine 52(6), 376–384. 49 studies, 1,863 participants. <a href="https://doi.org/10.1136/bjsports-2017-097608">https://doi.org/10.1136/bjsports-2017-097608</a></p>
+<p class="quelle" id="q-29"><span class="nr">[29]</span> Patel ML, Hopkins CM, Brooks TL, Bennett GG (2019): Comparing Self-Monitoring Strategies for Weight Loss in a Smartphone App: Randomized Controlled Trial. JMIR mHealth and uHealth 7(2), e12209. 105 adults with overweight. <a href="https://doi.org/10.2196/12209">https://doi.org/10.2196/12209</a></p>
+<p class="quelle" id="q-30"><span class="nr">[30]</span> Turner-McGrievy GM, Dunn CG, Wilcox S et al. (2019): Defining Adherence to Mobile Dietary Self-Monitoring and Assessing Tracking Over Time: Tracking at Least Two Eating Occasions per Day Is Best Marker of Adherence within Two Different Mobile Health Randomized Weight Loss Interventions. Journal of the Academy of Nutrition and Dietetics 119(9), 1516–1524. 124 adults. <a href="https://doi.org/10.1016/j.jand.2019.03.012">https://doi.org/10.1016/j.jand.2019.03.012</a></p>
+<p class="quelle" id="q-31"><span class="nr">[31]</span> Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. Karlsruhe. <a href="https://doi.org/10.25826/Data20251217-134202-0">https://doi.org/10.25826/Data20251217-134202-0</a>. Licence CC BY 4.0. Satzwerk uses an extract.</p>
+<p class="quelle" id="q-32"><span class="nr">[32]</span> Open Food Facts: open food database. <a href="https://world.openfoodfacts.org">https://world.openfoodfacts.org</a>. Licence Open Database License (ODbL).</p>
+<p class="quelle">The week Monday to Sunday follows the calendar week according to ISO 8601.</p>
+</div>
+</section>
+</div>
 </main>
-<footer class="fuss">
-<div class="fuss-innen">
-<div class="fuss-marke">
-<p class="claim">Handwerk am eigenen Körper.</p>
-<p class="fuss-satz">Satz for the training set, Werk for craft.</p>
-<a class="fuss-store" href="https://apps.apple.com/app/id6786720640">On the App Store ›</a>
+<footer class="fuss"><div class="rand fuss-innen">
+<p class="claim">Craft on your own body.</p>
+<nav class="fuss-spalten" aria-label="Footer">
+<div><p class="fuss-kopf">Product</p>
+<a href="/en/analysis/">Analysis and methods</a>
+<a href="/wissen/">Good to know (in German)</a>
+<a href="/en/whats-new/">What's new</a>
 </div>
-<nav class="fuss-spalte" aria-labelledby="fuss-0">
-<p class="fuss-kopf" id="fuss-0">Product</p>
-<ul>
-<li><a href="/en/analysis/">What Satzwerk analyzes</a></li>
-<li><a href="/en/whats-new/">What's new</a></li>
-<li><a href="/en/#pro">Satzwerk Pro</a></li>
-<li><a href="/en/#faq">Questions and answers</a></li>
-</ul>
-</nav>
-<nav class="fuss-spalte" aria-labelledby="fuss-1">
-<p class="fuss-kopf" id="fuss-1">Satzwerk</p>
-<ul>
-<li><a href="/en/about/">About Satzwerk</a></li>
-<li><a href="mailto:info@satzwerk.app">Contact</a></li>
-<li><a href="https://www.instagram.com/satzwerktraining" target="_blank" rel="noopener">Instagram</a></li>
-<li><a href="https://www.linkedin.com/company/satzwerk-app" target="_blank" rel="noopener">LinkedIn</a></li>
-</ul>
-</nav>
-<nav class="fuss-spalte" aria-labelledby="fuss-2">
-<p class="fuss-kopf" id="fuss-2">Legal</p>
-<ul id="rechtliches">
-<li><a href="/impressum/#en">Legal notice</a></li>
-<li><a href="/datenschutz/#en">Privacy</a></li>
-</ul>
-</nav>
+<div><p class="fuss-kopf">Satzwerk</p>
+<a href="/en/about/">About</a>
+<a href="mailto:info@satzwerk.app">Contact</a>
+<a href="https://www.instagram.com/satzwerktraining" target="_blank" rel="noopener">Instagram</a>
 </div>
-<p class="fuss-rechte">© 2026 Satzwerk. Apple, App Store, Apple Watch and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
-</footer>
+<div><p class="fuss-kopf">Legal</p>
+<a href="/impressum/#en">Legal notice</a>
+<a href="/datenschutz/#en">Privacy</a>
+<a href="/quellen/#en">Sources and licenses</a>
+</div>
+</nav>
+<p class="fuss-rechte"><a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+</div></footer>
 </body>
 </html>
