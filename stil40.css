@@ -1,0 +1,272 @@
+/* satzwerk.app, Version 4.0. Dunkel wie die App. Werte: WEBSITE_40.md Teil 4, Skizze W-0 bis W-9. */
+@font-face{font-family:"Fraunces";src:url("/fonts/fraunces.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --grund:#000000;--karte:#1C1C1E;--feld:#2C2C2E;--linie:#38383A;--rahmen:#3A3A3C;
+  --l1:#FFFFFF;--l2:#8D8D93;--l2k:#98989F;--rot:#FF0000;--pfeil:#5A5A5E;
+  --blau:#0091FF;--lila:#DB34F2;--gruen:#30D158;--braun:#B78A66;--hell:#EFEEE8;
+  --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;
+  --serif:"Fraunces","New York",ui-serif,Georgia,serif;
+  color-scheme:dark;
+}
+@media (prefers-contrast:more){:root{--rot:#FF7A80;--l2:#B4B4BC;--l2k:#B4B4BC}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--grund);color:var(--l1);font:17px/1.5 var(--sys)}
+img{max-width:100%}
+a{color:var(--l1);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px;border-radius:4px}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0}
+address{font-style:normal}
+.sprung{position:absolute;left:-9999px}
+.sprung:focus{left:16px;top:8px;background:var(--grund);padding:8px;z-index:2}
+.rand{max-width:1104px;margin:0 auto;padding:0 16px}
+.leise{color:var(--l2)}
+.karte .leise,.karte.leise{color:var(--l2k)}
+.klein{font-size:15px;line-height:1.45}
+.fuss-note{font-size:13px;line-height:1.4}
+
+/* Kopf */
+.kopf{border-bottom:0.5px solid var(--linie)}
+.kopf-innen{display:grid;grid-template-columns:1fr auto;grid-template-areas:"marke sprache" "nav nav";gap:12px 16px;align-items:center;padding-top:14px;padding-bottom:10px}
+.marke{grid-area:marke;display:block;line-height:0;justify-self:start}
+.marke img{display:block;width:112px;height:auto}
+.nav{grid-area:nav;display:flex;flex-wrap:wrap;gap:6px 18px}
+.nav a{color:var(--l2);text-decoration:none;font-size:15px;line-height:1.6;white-space:nowrap}
+.nav a[aria-current]{color:var(--l1);font-weight:600}
+.nav a:hover,.sprache:hover,.fuss a:hover{text-decoration:underline}
+.sprache{grid-area:sprache;color:var(--rot);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+
+/* Schrift */
+h1{font:600 clamp(40px,26.03px + 3.556vw,64px)/1.05 var(--serif);letter-spacing:-0.02em}
+h2{font:600 clamp(30px,21.85px + 2.074vw,44px)/1.1 var(--serif);letter-spacing:-0.01em}
+.einleitung{font-size:20px;line-height:1.4;color:var(--l2)}
+.stand{font-size:15px;color:var(--l2)}
+.kern{font:600 22px/1.3 var(--sys);color:var(--l2)}
+.karte .kern{color:var(--l2k)}
+.kern b,.kern strong{color:var(--l1);font-weight:600}
+.oben{padding-top:40px;display:flex;flex-direction:column;gap:16px}
+.abschnitt{padding-top:64px;display:flex;flex-direction:column;gap:16px}
+.ende{padding-bottom:48px}
+
+/* Karten */
+.karte{background:var(--karte);border-radius:26px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.karte.eng{padding:16px}
+.punkte{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.punkte li{font-size:15px;line-height:1.45;color:var(--l2k)}
+.punkte.gross li{font-size:17px;line-height:1.5}
+.punkte.grund li{color:var(--l2)}
+.punkte b,.punkte strong{color:var(--l1);font-weight:600}
+.blick{background:var(--karte);border-radius:26px;padding:4px 20px}
+.blick>div{padding:12px 0;border-bottom:0.5px solid var(--linie);display:flex;flex-direction:column;gap:4px}
+.blick>div:last-child{border-bottom:0}
+.blick dt{font-weight:600;font-size:13px;color:var(--l2k)}
+.blick dd{font-size:17px;line-height:1.45}
+.held{padding-top:40px;display:flex;flex-direction:column;gap:28px}
+.held-text{display:flex;flex-direction:column;gap:16px;min-width:0;flex:1}
+.paar{display:flex;flex-direction:column;gap:16px}
+.paar>.text{display:flex;flex-direction:column;gap:16px;min-width:0;flex:1}
+.paar>.app{align-self:center}
+
+/* Bild der App */
+.app{flex:none;width:200px}
+.app.held-bild{width:220px;align-self:center}
+.app img{display:block;width:100%;height:auto;border-radius:23px;outline:1px solid var(--rahmen);outline-offset:3px}
+.app.held-bild img{border-radius:25px}
+
+/* Bereichskarten */
+.bereich-kopf{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px}
+.bereich-kopf svg,.bereich-kopf .s{flex:none}
+.s{display:inline-block;text-align:center;font:700 20px/1 var(--serif)}
+.blau{color:var(--blau)}.lila{color:var(--lila)}.gruen{color:var(--gruen)}.braun{color:var(--braun)}.weiss{color:var(--l1)}
+.bereich h3{font:600 20px/1.3 var(--sys)}
+.bereich h3 span{color:var(--l2k)}
+.wortlink{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;font-size:17px;text-decoration:none;align-self:flex-start}
+.wortlink:hover{text-decoration:underline}
+.bereich .paar>.app{padding-top:12px}
+
+/* Fragen */
+.gruppe-kopf{padding-top:8px;font:600 13px var(--sys);letter-spacing:0.06em;text-transform:uppercase;color:var(--l2k)}
+details{border-bottom:0.5px solid var(--linie);padding:14px 0}
+summary{font-weight:600;font-size:17px;line-height:1.4;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:8px;color:var(--l2k)}
+.luecke{height:12px}
+
+/* Knopf */
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;text-align:center;line-height:1.3;border-radius:999px;background:var(--hell);color:#000000;font-weight:600;font-size:17px;text-decoration:none;align-self:flex-start}
+.knopf:hover{text-decoration:underline}
+.schluss{display:flex;flex-direction:column;gap:16px}
+
+/* Fuss */
+.fuss{border-top:0.5px solid var(--linie);margin-top:0}
+.fuss-innen{padding-top:32px;padding-bottom:40px;display:flex;flex-direction:column;gap:28px}
+.claim{font:600 22px/1.2 var(--serif)}
+.fuss-spalten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+.fuss-spalten div{display:flex;flex-direction:column;gap:10px;min-width:0}
+.fuss-kopf{font-weight:600;font-size:13px}
+.fuss-spalten a{font-size:15px;color:var(--l2);text-decoration:none}
+.fuss-rechte{font-size:13px;line-height:1.4;color:var(--l2)}
+.fuss-rechte a{color:var(--l2)}
+
+/* Unterseite Auswertung */
+.toc a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;border-bottom:0.5px solid var(--linie);text-decoration:none}
+.toc a:last-child{border-bottom:0}
+.toc a:hover{text-decoration:underline}
+.methode{gap:14px}
+.methode h3,.titel-serif{font:600 24px/1.25 var(--serif)}
+.methode h4{font:600 17px/1.3 var(--sys);padding-top:6px}
+.methode .punkte li,.methode p{font-size:17px;line-height:1.55;color:var(--l2k)}
+.methode p b,.methode p strong{color:var(--l1);font-weight:600}
+.methode .text{display:flex;flex-direction:column;gap:14px;min-width:0;flex:1}
+.formel{display:block;margin:8px 0;background:var(--feld);border-radius:16px;padding:14px 16px;font-weight:600;font-size:17px;line-height:1.4;color:var(--l1);font-variant-numeric:tabular-nums}
+.verweis{text-decoration:none}
+.verweis:hover{text-decoration:underline}
+.mehr-zeile{font-weight:600}
+.quelle{font-size:15px;line-height:1.5;color:var(--l2k);overflow-wrap:anywhere}
+.quelle .nr{color:var(--l1)}
+.quelle a{color:var(--l2k)}
+
+/* Was ist neu */
+.eintrag{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:0.5px solid var(--linie)}
+.eintrag:last-child{border-bottom:0}
+.eintrag .zeichen{width:28px;display:flex;justify-content:center;padding-top:2px;flex:none}
+.eintrag h3{font:600 17px/1.3 var(--sys)}
+.eintrag p{line-height:1.45;color:var(--l2k);margin-top:4px}
+.hinweis{border:1px solid var(--linie);border-radius:20px;padding:16px 18px}
+.alt h3{font:600 24px/1.2 var(--serif);color:var(--l2);margin-top:8px}
+.alt-eintrag{padding:12px 0;border-bottom:0.5px solid var(--linie)}
+.alt-eintrag h4{font:600 17px/1.3 var(--sys);color:var(--l2)}
+.alt-eintrag p{margin-top:4px;font-size:15px;line-height:1.45;color:var(--l2)}
+
+/* Textseiten */
+.spalte{max-width:720px;display:flex;flex-direction:column;gap:24px;padding-top:40px;padding-bottom:48px}
+.spalte h2{font:600 20px/1.3 var(--sys);letter-spacing:0}
+.spalte h2.teil{font:600 24px/1.2 var(--serif);padding-top:16px}
+.spalte h3{font:600 17px/1.3 var(--sys)}
+.spalte>p,.spalte>ul li,.block p,.block li{line-height:1.55;color:var(--l2)}
+.block{display:flex;flex-direction:column;gap:8px}
+.block ul{padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.block strong{color:var(--l1);font-weight:600}
+.karte p{color:var(--l1)}
+.karte p.leise,.karte .klein.leise{color:var(--l2k)}
+.offen{color:var(--l1);font-weight:600}
+.zeile{display:flex;flex-direction:column;gap:6px;padding:14px 0;border-bottom:0.5px solid var(--linie)}
+.zeile:last-child{border-bottom:0}
+.zeile h2{font:600 17px/1.3 var(--sys)}
+.zeile p{font-size:15px;line-height:1.5;color:var(--l2k);overflow-wrap:anywhere}
+.zeile p a{color:var(--l2k)}
+.teiler{border:0;border-top:0.5px solid var(--linie);margin:24px 0 0 0}
+
+/* Wissenswertes */
+.gruppe-titel{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gruppe-titel .zahl{font-size:15px;color:var(--l2)}
+.raster{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.wkarte{display:block;background:var(--karte);border-radius:26px;overflow:hidden;text-decoration:none;min-width:0}
+.wkarte:hover h3{text-decoration:underline}
+.wkarte img,.wkarte .ohne-foto{display:block;width:100%;height:170px;object-fit:cover;background:var(--feld)}
+.wkarte .innen{padding:16px 18px 18px 18px;display:flex;flex-direction:column;gap:8px}
+.wkarte h3{font:600 20px/1.25 var(--sys)}
+.wkarte p{font-size:15px;line-height:1.4;color:var(--l2k)}
+.pille{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--feld);font-weight:600;font-size:13px;color:var(--l1)}
+.kopfbild{position:relative;height:300px;overflow:hidden;background:var(--feld)}
+.kopfbild img{display:block;width:100%;height:100%;object-fit:cover}
+.kopfbild .schrift{position:absolute;left:0;right:0;bottom:0;padding:88px 16px 12px 16px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0.9) 80px,#000000 100%)}
+.kopfbild.leer .schrift{background:none}
+.kopfbild.leer .gruppe{color:var(--l1)}
+.kopfbild .gruppe{font-weight:600;font-size:13px;letter-spacing:0.08em;text-transform:uppercase}
+.artikel{max-width:720px;display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
+.pfad{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
+.pfad a{color:var(--l2)}
+.angaben{display:flex;gap:8px;padding:14px 0;border-top:0.5px solid var(--linie);border-bottom:0.5px solid var(--linie)}
+.angaben div{flex:1;display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;min-width:0}
+.angaben dt{font-weight:600;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--l2)}
+.angaben dd{font-size:13px;color:var(--l2)}
+.angaben dd.wert{font-weight:700;font-size:20px;color:var(--l1)}
+.teil{display:flex;flex-direction:column;gap:10px}
+.teil-kopf{display:flex;align-items:center;gap:8px}
+.teil-kopf h2{font:600 20px/1.3 var(--sys);letter-spacing:0}
+.teil .karte{padding:18px}
+.teil .karte p{line-height:1.55}
+.teil .liste{background:var(--karte);border-radius:26px;padding:4px 18px}
+.teil .liste p{padding:12px 0;border-bottom:0.5px solid var(--linie);line-height:1.55;color:var(--l2k)}
+.teil .liste p:last-child{border-bottom:0}
+.teil .liste b{color:var(--l1);font-weight:600}
+.zwischen img{display:block;width:100%;height:200px;object-fit:cover;border-radius:20px}
+.quellen-liste{padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.quellen-liste li{font-size:15px;line-height:1.5;color:var(--l2k)}
+.mehr{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.mehr a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:0 18px;background:var(--karte);border-radius:16px;font-weight:600;text-decoration:none}
+.mehr a:hover{text-decoration:underline}
+
+/* Seiten aus der Seite von heute (Über, Impressum) */
+.karte.mit-rand{padding-left:38px}
+.weiter a{font-weight:600}
+.wie-h1,.spalte h2.wie-h1{font:600 clamp(40px,26.03px + 3.556vw,64px)/1.05 var(--serif);letter-spacing:-0.02em;padding-top:24px}
+.spalte .sprache{align-self:flex-start}
+.spalte .karte address,.spalte .karte p{line-height:1.55}
+.spalte>div>p,.spalte>div>ul li{line-height:1.55;color:var(--l2)}
+.spalte .einleitung{color:var(--l2)}
+.spalte .blick dd{color:var(--l1)}
+.spalte strong{color:var(--l1);font-weight:600}
+.spalte .karte.punkte li{color:var(--l2k)}
+
+/* Presseseite: Bilder zum Laden */
+.bilder-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.laden{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
+.laden img{display:block;width:100%;height:auto;border-radius:12px;outline:1px solid var(--rahmen)}
+.laden.symbol img{border-radius:22.5%;outline:0}
+.laden span{font-size:15px;color:var(--l2)}
+.laden:hover span{text-decoration:underline}
+
+@media (min-width:735px){
+  .bilder-raster{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+  .artikel-kopf{max-width:1104px;margin:0 auto;padding:32px 32px 0 32px}
+  .karte.mit-rand{padding-left:46px}
+  .rand{padding:0 32px}
+  .kopf-innen{grid-template-columns:auto 1fr auto;grid-template-areas:"marke nav sprache";gap:28px;padding-top:20px;padding-bottom:20px}
+  .marke img{width:130px}
+  .nav{justify-content:flex-end;gap:6px 28px}
+  .karte{padding:28px}
+  .karte.eng{padding:28px}
+  .karte.breit{padding:36px}
+  .blick{padding:8px 28px}
+  .blick>div{padding:16px 0;display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px}
+  .blick dt{font-size:15px;line-height:1.5}
+  .blick dd{line-height:1.5}
+  .einleitung{font-size:22px}
+  .held .einleitung{font-size:24px}
+  .held{flex-direction:row;gap:64px;align-items:center}
+  .held-text{gap:24px}
+  .app.held-bild{width:270px}
+  .app.held-bild img{border-radius:31px}
+  .paar{flex-direction:row;gap:48px;align-items:flex-start}
+  .paar.weit{gap:64px}
+  .paar>.app{align-self:flex-start}
+  .app{width:250px}
+  .app img{border-radius:29px}
+  .methode .app{width:240px}
+  .methode .app img{border-radius:28px}
+  .bereich .paar>.app{padding-top:0}
+  .kern{font-size:28px}
+  .bereich h3{font-size:24px}
+  .methode h3,.titel-serif{font-size:28px}
+  .alt h3{font-size:28px}
+  .spalte h2.teil{font-size:28px}
+  .fuss-spalten{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .mehr{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kopfbild{height:420px;border-radius:26px}
+  .kopfbild .schrift{padding:88px 16px 28px 36px}
+  .zwischen img{height:320px}
+}
+@media (min-width:1068px){
+  .oben{padding-top:88px}
+  .held{padding-top:88px}
+  .abschnitt{padding-top:96px;gap:24px}
+  .ende{padding-bottom:96px}
+  .spalte{padding-top:88px;padding-bottom:96px}
+  .artikel{padding-bottom:96px}
+  .fuss-innen{padding-top:48px;padding-bottom:64px;gap:32px}
+  .raster{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
