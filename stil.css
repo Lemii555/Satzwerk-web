@@ -396,3 +396,23 @@ ul.links404 li { padding: 0 24px; }
   .fuss-innen { padding: 40px var(--rand) 32px; gap: 32px 40px; }
   .fuss-spalte { flex: 1 1 140px; }
 }
+
+/* ------------------------------------------------------------ Kopf bleibt oben (9.12.2026)
+   Angehaengt von werkzeug/bauen40.py unter Weg A. Die Flaeche reicht ueber die ganze Breite,
+   der Kopf selbst bleibt 1040 breit. Grund 70 % Deckkraft, darunter unscharf. */
+html { scroll-padding-top: 120px; }
+body { overflow-x: clip; }
+.kopf { position: sticky; top: 0; z-index: 10; isolation: isolate; }
+.kopf::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: -100vmax;
+  right: -100vmax;
+  background: rgba(242, 242, 247, 0.7);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border-bottom: 0.5px solid var(--linie);
+}

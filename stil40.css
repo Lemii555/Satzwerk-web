@@ -10,7 +10,7 @@
 }
 @media (prefers-contrast:more){:root{--rot:#FF7A80;--l2:#B4B4BC;--l2k:#B4B4BC}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:130px}
 body{margin:0;background:var(--grund);color:var(--l1);font:17px/1.5 var(--sys)}
 img{max-width:100%}
 a{color:var(--l1);text-decoration:underline;text-underline-offset:3px}
@@ -19,7 +19,7 @@ h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
 ul,ol{padding:0}
 address{font-style:normal}
 .sprung{position:absolute;left:-9999px}
-.sprung:focus{left:16px;top:8px;background:var(--grund);padding:8px;z-index:2}
+.sprung:focus{left:16px;top:8px;background:var(--grund);padding:8px;z-index:30}
 .rand{max-width:1104px;margin:0 auto;padding:0 16px}
 .leise{color:var(--l2)}
 .karte .leise,.karte.leise{color:var(--l2k)}
@@ -27,7 +27,7 @@ address{font-style:normal}
 .fuss-note{font-size:13px;line-height:1.4}
 
 /* Kopf */
-.kopf{border-bottom:0.5px solid var(--linie)}
+.kopf{position:sticky;top:0;z-index:20;border-bottom:0.5px solid var(--linie);background:rgba(0,0,0,0.7);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
 .kopf-innen{display:grid;grid-template-columns:1fr auto;grid-template-areas:"marke sprache" "nav nav";gap:12px 16px;align-items:center;padding-top:14px;padding-bottom:10px}
 .marke{grid-area:marke;display:block;line-height:0;justify-self:start}
 .marke img{display:block;width:112px;height:auto}
@@ -175,7 +175,7 @@ details p{margin-top:8px;color:var(--l2k)}
 .kopfbild.leer .schrift{background:none}
 .kopfbild.leer .gruppe{color:var(--l1)}
 .kopfbild .gruppe{font-weight:600;font-size:13px;letter-spacing:0.08em;text-transform:uppercase}
-.artikel{max-width:720px;display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
+.artikel{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
 .pfad{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
 .pfad a{color:var(--l2)}
 .angaben{display:flex;gap:8px;padding:14px 0;border-top:0.5px solid var(--linie);border-bottom:0.5px solid var(--linie)}
@@ -221,7 +221,7 @@ details p{margin-top:8px;color:var(--l2k)}
 
 @media (min-width:735px){
   .bilder-raster{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-  .artikel-kopf{max-width:1104px;margin:0 auto;padding:32px 32px 0 32px}
+  .artikel-kopf{max-width:784px;margin:0 auto;padding:32px 32px 0 32px}   /* Bild so breit wie die Spalte darunter, beides mittig (9.12.2026) */
   .karte.mit-rand{padding-left:46px}
   .rand{padding:0 32px}
   .kopf-innen{grid-template-columns:auto 1fr auto;grid-template-areas:"marke nav sprache";gap:28px;padding-top:20px;padding-bottom:20px}
