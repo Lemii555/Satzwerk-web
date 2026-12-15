@@ -140,7 +140,7 @@ details p{margin-top:8px;color:var(--l2k)}
 .alt-eintrag p{margin-top:4px;font-size:15px;line-height:1.45;color:var(--l2)}
 
 /* Textseiten */
-.spalte{display:flex;flex-direction:column;gap:24px;padding-top:40px;padding-bottom:48px}
+.spalte{max-width:692px;margin:0 auto;display:flex;flex-direction:column;gap:24px;padding-top:40px;padding-bottom:48px}
 .spalte h2{font:600 20px/1.3 var(--sys);letter-spacing:0}
 .spalte h2.teil{font:600 24px/1.2 var(--serif);padding-top:16px}
 .spalte h3{font:600 17px/1.3 var(--sys)}
@@ -175,7 +175,7 @@ details p{margin-top:8px;color:var(--l2k)}
 .kopfbild.leer .schrift{background:none}
 .kopfbild.leer .gruppe{color:var(--l1)}
 .kopfbild .gruppe{font-weight:600;font-size:13px;letter-spacing:0.08em;text-transform:uppercase}
-.artikel{display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
+.artikel{max-width:692px;margin:0 auto;display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
 .pfad{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
 .pfad a{color:var(--l2)}
 .angaben{display:flex;gap:8px;padding:14px 0;border-top:0.5px solid var(--linie);border-bottom:0.5px solid var(--linie)}
@@ -221,7 +221,8 @@ details p{margin-top:8px;color:var(--l2k)}
 
 @media (min-width:735px){
   .bilder-raster{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-  .artikel-kopf{max-width:1104px;margin:0 auto;padding:32px 32px 0 32px}   /* jede Seite so breit wie die Navigation, das Bild wie die Spalte (15.12.2026) */
+  .artikel-kopf{max-width:1104px;margin:0 auto;padding:32px 32px 0 32px}   /* wie Apple (Newsroom, Datenschutz; gemessen 15.12.2026 auf 1440: Bild 980 wie die Navigation, Text 653 mittig):
+     Rahmen und Bild so breit wie die Navigation, Text in einer Spalte von zwei Dritteln (692 von 1040) in der Mitte */
   .karte.mit-rand{padding-left:46px}
   .rand{padding:0 32px}
   .kopf-innen{grid-template-columns:auto 1fr auto;grid-template-areas:"marke nav sprache";gap:28px;padding-top:20px;padding-bottom:20px}
