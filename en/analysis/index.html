@@ -26,14 +26,14 @@
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/stil40.css">
+<link rel="stylesheet" href="/stil.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "TechArticle",
  "headline": "How Satzwerk calculates",
  "inLanguage": "en",
- "dateModified": "2026-12-09",
+ "dateModified": "2026-12-15",
  "url": "https://satzwerk.app/en/analysis/",
  "about": {
   "@type": "MobileApplication",
@@ -58,7 +58,7 @@
 <main id="inhalt">
 <div class="rand">
 <div class="oben"><h1>How Satzwerk calculates</h1>
-<p class="stand">As of: version 4.0, 9 December 2026</p>
+<p class="stand">As of: version 4.0, 15 December 2026</p>
 <p class="einleitung">Every number in Satzwerk, where it comes from and on what basis. Where there is a study, it is named. Where there is none, it says “own setting”.</p></div>
 <section class="abschnitt">
 <div class="karte methode"><div class="text"><p><b>About the sources:</b> Every calculation and every template says where it comes from. There are three kinds of origin:</p>
@@ -96,12 +96,12 @@
 <li>Units are kg or lb, cm or in, as you choose.</li>
 <li>Entirely free to use, with nothing locked. In version 4.0 there is no subscription and no in-app purchases.</li>
 <li>No account, no login, no server of its own.</li>
-<li>There is a connection to an outside service only in Nutrition: a barcode scan and the product search query Open Food Facts (see Nutrition, “What leaves the iPhone”).</li>
+<li>Apple Health reads and writes only on the iPhone (see “Data and system”). There is a connection to an outside service only in Nutrition: a barcode scan and the product search query Open Food Facts (see Nutrition, “What leaves the iPhone”).</li>
 <li>The data is on the iPhone. There is also a backup in your own iCloud and an export as a file.</li>
 <li>No usage statistics in the app, no ads.</li>
 <li>No social features, no feed, no friends, no leaderboards.</li>
 <li>Designed to Apple's guidelines, in the dark appearance.</li>
-<li>The week runs from Monday to Sunday everywhere, never as a rolling window of the last 7 days. The exception is the pace of your weight over 28 days (see Body) and the “Maintenance from your entries”, which builds on it (see Nutrition).</li>
+<li>The week runs from Monday to Sunday everywhere, never as a rolling window of the last 7 days. The exception is the pace of your weight over 28 days (see Body).</li>
 </ul>
 </div></article>
 </section>
@@ -109,16 +109,17 @@
 <h2>First launch, Summary, Browse</h2>
 <article class="karte methode" id="erster-start"><div class="text"><h3>First launch</h3>
 <ul class="punkte">
-<li>Page 1 is a full screen: photo, “Welcome to”, the wordmark, one sentence, “Continue”.</li>
+<li>Page 1 is a full screen: a photo from the gym across the full width, “Welcome to”, the wordmark, one sentence, “Continue”.</li>
 <li>After that comes a card over the app that can be swiped away: personal details (name, height, date of birth, sex), all optional. Then “Do you have a plan?”: paste it as text, take a template or create it yourself; plus “Bring your data” from Hevy or from a backup.</li>
-<li>On the first visit to Analysis, Body, Nutrition and “Ask your AI”, a card appears that says what you can do there.</li>
+<li>If you come from version 3.0, you see no start card but “What’s new” once: what is new in 4.0 as a list. The list can be opened again in the profile.</li>
+<li>On the first visit to Summary, Analysis, Body, Nutrition, “Ask your AI” and Good to know, a card appears: at the top a colour panel with a picture of the app in which a short demonstration moves, below it what you can do there. Each card comes once, even if the section already has data, and never over a running workout. With “Reduce Motion” the picture stands still.</li>
 </ul>
 </div></article>
 <article class="karte methode" id="uebersicht"><div class="text"><h3>Summary</h3>
 <ul class="punkte">
 <li>The pinned tiles one below the other, full width. A tap opens the page of the tile.</li>
 <li>“Edit” opens the list as in Apple Health: at the top the pinned tiles with a minus and a handle for sorting, below that, per area, what else can be pinned.</li>
-<li>16 tiles: Analysis (Progression, Sets per muscle, Intensity, Personal bests, Overall, Month grid), Body (Weight, Goal and phase, Body fat, Measurements, Photos, Weigh-in grid), Nutrition (Calories, Meals, Macros, Logged).</li>
+<li>17 tiles: Analysis (Progression, Sets per muscle, Intensity, Personal bests, Overall, Month grid), Body (Weight, Steps, Goal and phase, Body fat, Measurements, Photos, Weigh-in grid), Nutrition (Calories, Meals, Macros, Logged).</li>
 <li><b>By default:</b> Calories, Meals, Intensity, Progression, Personal bests, Weight. Origin: own setting: Summary holds what you look at, touch and judge every day.</li>
 <li>If Nutrition is off, its tiles are missing; the list stays saved and applies again when Nutrition is on.</li>
 <li>The Meals tile shows today's four meals with their share of the calorie goal as a ring, or the symbol of the meal if there is no calorie goal. A tap opens a menu; the choice opens logging for that meal.</li>
@@ -194,24 +195,25 @@
 <article class="karte methode" id="aufbau"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
 <h3>Layout</h3>
 <ul class="punkte">
-<li>One page, two views. A symbol at the bottom right switches between them, the choice stays when the exercise changes.</li>
-<li><b>View 1:</b> the name of the exercise in large type, what comes now and the status, below that four buttons and the note.</li>
-<li><b>View 2:</b> the list. The running set is always at the top, below it the open sets, “+ Add set”, “Up next” and what is done. The list does not scroll by itself. Each exercise is its own card with the legend “Set · kg · Reps”, the finished ones under “Done”, each collapsible to one row (“3 sets ›”).</li>
-<li><b>Progress:</b> a third view with all exercises of the workout.</li>
-<li><b>The same at the bottom of both views:</b> weight, reps and the check mark.</li>
-<li><b>At the top:</b> in the middle the time of the running rest, without a rest the duration of the workout, next to it the status of the sets as a ring. On the right “Finish”.</li>
-<li>The workout closes by pulling the bar at the top and keeps running in a strip above the tab bar.</li>
+<li>The running workout is a full screen with a black background. There are no buttons at the bottom.</li>
+<li><b>At the top</b> is Apple’s bar: on the left an arrow that shrinks the workout into a strip above the tab bar, next to it the duration of the workout, during a rest its remaining time in blue, below it the status of the sets. On the right “Finish” and “•••” with the menu of the workout, including the gym.</li>
+<li><b>The list:</b> all exercises open in their place, in the order of the workout, with all sets. Nothing collapses. Each exercise is a card with the legend Set, kg, Reps and Reserve; each set is a row with a circle to check it off. Below every exercise “Add set”.</li>
+<li><b>Every exercise has the same header:</b> the name, “•••” on the right, below it target and rest, below that the note. They are changed through the “•••” of the exercise.</li>
+<li><b>Progress:</b> A tap on the name of an exercise shows its history over six months, the personal best and the strength, with nothing to check off.</li>
+<li>After the last set of an exercise, the next exercise scrolls up.</li>
 </ul>
 </div></article>
 <article class="karte methode" id="eintragen"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
 <h3>Logging</h3>
 <ul class="punkte">
 <li>An empty set shows a suggestion in grey: the values from last time in the same gym or those of the set before. The check mark accepts it.</li>
+<li>Weight and reps are typed directly in the row. The arrows above the keyboard jump to the next field.</li>
 <li><b>Set types:</b> working set and warm-up set. Warm-up sets count in no analysis.</li>
 <li><b>Exercise types:</b> with weight, with bodyweight and added load, with assistance (for example assisted pull-ups), timed, cardio.</li>
 <li><b>RIR (reps in reserve):</b> optional, off by default. When it is on, it can be entered on every working set: Failure, 1, 2 or 3 and more. Only what is entered is counted; nothing is estimated.</li>
 <li><b>On the exercise:</b> note, target, replace exercise, remove exercise, change order, add exercise. For your own exercises also type and muscle group.</li>
-<li><b>Choosing another exercise:</b> If you choose an exercise with open sets, it moves to the place of the running one in the order of the running workout. Lock Screen, “Up next” and the strip show it afterwards. The plan does not change.</li>
+<li><b>Choosing another exercise:</b> A tap on an open set of another exercise makes it the running one. Lock Screen and strip show it afterwards. The list keeps its order, the plan does not change.</li>
+<li><b>Swiping a set:</b> to the right set type (warm-up set or working set) and drop set, to the left delete. A long press on the row offers the same choices. The first time, a short demonstration explains swiping. Swiping works the same way in the archive.</li>
 <li>What is changed during a running workout does not change the plan.</li>
 </ul>
 </div></article>
@@ -219,6 +221,7 @@
 <h3>Drop sets</h3>
 <ul class="punkte">
 <li>On every working set with weight, also several in a row. Not on a warm-up set, not for timed exercises, not for pure bodyweight (there is nothing to take off). With added weight and for assisted exercises with weight, yes.</li>
+<li>A drop set is added by swiping the set. Below a drop set, “+ Drop set” adds the next one.</li>
 <li>On the set before, Failure is preselected and can be deselected.</li>
 <li><b>Drop sets count in no calculation:</b> not in strength, personal bests, the verdict, the rep target, sets per muscle or intensity. They are a list on the set, not sets of their own. They are only counted in the row “Drop sets” under Sets per muscle. Origin: own setting.</li>
 </ul>
@@ -237,6 +240,7 @@
 <ul class="punkte">
 <li>A summary: duration, sets, exercises, new personal bests, the sets per exercise.</li>
 <li>Every finished workout is written to Apple Health as strength training (workouts from Hevy are not).</li>
+<li><b>Share:</b> You choose your own photo, and a glass sticker with the numbers of the workout lies on it. The sticker can be moved and goes to the share sheet as an image, without text and without a link. This works after the workout and on every session in the archive.</li>
 </ul>
 </div></article>
 </section>
@@ -320,7 +324,8 @@
 <h3>More</h3>
 <ul class="punkte">
 <li><b>Week grid:</b> 25 weeks, Monday to Sunday, each training day one cell.</li>
-<li><b>All workouts:</b> an archive of every session with all sets. A finished session can be edited there, and the plan stays unchanged.</li>
+<li><b>All workouts:</b> an archive of every session with all sets. A finished session can be fully edited there: name, kg, reps, time, reserve, set type, drop sets, sets and exercises. The plan stays unchanged. Shaking undoes the last change.</li>
+<li><b>Tapping bars:</b> On the pages with bars (Intensity, Sets per muscle, Calories, Steps), a tap on a bar shows its values in a card. The same tap removes it again.</li>
 <li>Tonnage is not a main number. It grows with bodyweight, the number of sets and the choice of exercises and says nothing about any of them.</li>
 </ul>
 </div></article>
@@ -332,12 +337,24 @@
 <ul class="punkte">
 <li>Entered by hand or automatically from Apple Health. An entry in the app takes precedence over the value from Health.</li>
 <li>A chart with the average of the week, Monday to Sunday, over the selected range: week, month, 6 months, year or the current phase.</li>
-<li><b>Pace:</b> the slope of a line through the weigh-ins of the last 28 days. Origin: own setting, based on [<a class="verweis" href="#q-24">24</a>]: there the estimate of energy balance from daily weigh-ins took about a month. If there are fewer than 28 days between the first and the last weigh-in, it says “preliminary”. In a new phase only weigh-ins since its start count. The pace and the “Maintenance from your entries” in Nutrition are the only places with a rolling period instead of the week Monday to Sunday. Apple also calculates trends in the Fitness app over rolling periods.</li>
+<li><b>Pace:</b> the slope of a line through the weigh-ins of the last 28 days. Origin: own setting, based on [<a class="verweis" href="#q-24">24</a>]: there the estimate of energy balance from daily weigh-ins took about a month. If there are fewer than 28 days between the first and the last weigh-in, it says “preliminary”. In a new phase only weigh-ins since its start count. The pace is the only place with a rolling period instead of the week from Monday to Sunday. Apple also calculates trends in the Fitness app over rolling periods.</li>
 <li>From Apple Health the app takes the first weigh-in of the day. Your own entry on the same day takes precedence. The app does not bring back a deleted weigh-in that came from Health.</li>
 <li>A pace is only shown once there are enough measurements. Until then it says, for example, “5 of 7 measurements”.</li>
 </ul>
 </div>
 <figure class="app"><img src="/img/app/gewicht.jpg" alt="Weight page with weekly average and trend (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
+<article class="karte methode" id="schritte"><div class="text"><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
+<h3>Steps</h3>
+<ul class="punkte">
+<li>New in 4.0. Satzwerk reads your steps from Apple Health if you allow it. No value is stored: the numbers exist only in the memory of the running app and come fresh from Health each time.</li>
+<li><b>Average:</b> the steps a day, averaged over the days with steps. A day without steps drops out of the average; it does not count as 0. The current week (Monday to Sunday) counts up to yesterday, with the previous week next to it.</li>
+<li><b>Tile</b> in Body below Weight, which can also be pinned to the Summary. <b>Page</b> with day (per hour), week, month and year.</li>
+<li><b>Finding:</b> for example “This week so far 6,762 a day, last week 7,940.” With Nutrition, the calories eaten in the same week stand next to it, without conversion.</li>
+<li>Steps are not converted into calories and change no calorie goal. There is no goal for steps. Origin: own setting.</li>
+<li>On the Calories page and in the Calories card of the Goal page there is a row “Steps” with the average of the week.</li>
+<li>The text for your AI states for each week on how many days there were steps, and the average.</li>
+</ul>
+</div></article>
 <article class="karte breit methode" id="koerperfett"><div class="paar"><div class="text"><span id="body-fat"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
 <h3>Body fat</h3>
 <p>Three methods:</p>
@@ -391,11 +408,12 @@
 <li><b>From pace to calories:</b> 7700 kcal per kilogram of body weight [<a class="verweis" href="#q-17">17</a>]. Origin: convention. The number goes back to Wishnofsky, but is regarded as a rough approximation.</li>
 <li><b>Without a planned pace</b> the app calculates with 0.5% of the weight per week in a cut and 0.25% in a bulk [<a class="verweis" href="#q-26">26</a>].</li>
 <li><b>A bulk above 0.5% per week</b> can be saved. Then the finding is shown with it: above 0.5% per week, a faster bulk mainly added more fat in studies [<a class="verweis" href="#q-27">27</a>].</li>
-<li><b>Limit for a cut:</b> at most 1% of body weight per week [<a class="verweis" href="#q-18">18</a>].</li>
+<li><b>Limit in a cut:</b> at most 1% of body weight per week [<a class="verweis" href="#q-18">18</a>].</li>
 <li><b>Calorie floor:</b> the higher of 1300 kcal and 105% of the basal metabolic rate. Origin: own setting, not a medical guideline, and the app says so too. If the goal is at this limit, the app says so and shows a health notice.</li>
 <li>A goal that contradicts the direction cannot be saved, for example a cut with a goal weight above the current weight.</li>
-<li><b>Your own calorie goal:</b> For each phase you can set your own number instead of the calculated one (page “Calorie goal”: “Calculated by Satzwerk” or your own number). A new phase starts with the calculated one. Your own number below the floor also applies; then the notice is shown with it. For comparison, the maintenance by formula and from your entries are shown next to it.</li>
-<li><b>The offer after 28 days:</b> If the “Maintenance from your entries” exists (see Nutrition), the Goal page offers a calorie goal: its midpoint, rounded to 10 kcal, minus the planned pace of the phase (plus in a bulk, nothing in maintain), converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>]. The goal only changes if you accept it. After “Not now” the offer only comes back when the midpoint changes by more than 100 kcal or a new phase starts. Origin: own setting.</li>
+<li><b>Calorie goal from your entries:</b> With Nutrition switched on, the goal follows the “Maintenance from your entries” (see Nutrition) as soon as four full weeks (Monday to Sunday) lie in the current phase: its midpoint, minus the planned pace in a cut and plus it in a bulk, converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>], rounded to 10 kcal. The floor applies as with the formula. It is calculated from the four full weeks before the current Monday, so the number only changes on Mondays. A later entry within these four weeks changes it at once. Until the four weeks are there, the formula applies, and the Goal page says how many days are still missing. Without Nutrition the formula always applies; without body fat there is no goal. Origin: own setting.</li>
+<li><b>Your own calorie goal:</b> For each phase you can set your own number instead of the calculated one, in the “Calorie goal” sheet. It opens from the Goal page, in the profile under “Goals”, in Nutrition under “Goals” and on the Calories page. Your own number stays, even if the maintenance changes. Your own number below the floor also applies; then the notice is shown with it. For comparison, the maintenance from the formula and from your entries stand next to it.</li>
+<li>Every place that shows or passes on the calorie goal shows the same number: Goal page and tile, Nutrition, the split across meals and the text for your AI.</li>
 <li>The change in weight and body fat is green or red, depending on whether it fits the goal of the current phase. Without a goal it has no colour.</li>
 </ul>
 <p class="mehr-zeile"><a href="/wissen/wie-schnell-im-aufbau-zunehmen/" hreflang="de">More on this (in German): Wie schnell im Aufbau zunehmen? ›</a></p>
@@ -412,8 +430,11 @@
 <ul class="punkte">
 <li>Four fixed meals: Breakfast, Lunch, Dinner, Snacks. The amount is entered in grams or in servings (for example one piece), and you can create your own servings.</li>
 <li>Several foods can be collected for a meal and saved with one check mark. One entry per food is saved.</li>
+<li>The sheet of a meal has four ways: Scan, By hand, Quick, Favorites.</li>
+<li><b>Quick add:</b> calories are required, name, protein, carbohydrates and fat are optional, for the portion eaten, without grams. The entry carries a lightning bolt and counts everywhere. With a name it appears under “Recent”, not in the search.</li>
+<li><b>Favorites:</b> A star in the amount sheet and in “Quick add” puts a food in the “Favorites” list.</li>
 <li><b>The nutrition values are fixed when you log.</b> Each entry carries the values per 100 g as they were at that moment. If a source changes a value later, no past day changes. Origin: own setting.</li>
-<li>A food can only be saved if calories, protein, carbohydrates and fat are known. If a product lacks one of these values, that is shown there, and it can be filled in. A missing value is never calculated as 0.</li>
+<li>A food can only be saved if calories, protein, carbohydrates and fat are known (except “Quick add”, where calories are enough). If a product lacks one of these values, that is shown there, and it can be filled in. A missing value is never calculated as 0.</li>
 </ul>
 </div></article>
 <article class="karte methode" id="woher-die-naehrwerte-kommen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
@@ -422,6 +443,7 @@
 <li><b>General foods:</b> Bundeslebensmittelschlüssel 4.0 of the Max Rubner-Institut [<a class="verweis" href="#q-31">31</a>], 7,140 foods. The table is in the app, and searching it needs no internet. Satzwerk uses an extract: calories, protein, fat, carbohydrates, fibre, salt, sugar and saturated fatty acids. Where the table gives “traces” or “below the detection limit” instead of a number (124 cells), the app shows “Missing in the Bundeslebensmittelschlüssel”.</li>
 <li><b>Products with a barcode:</b> Open Food Facts [<a class="verweis" href="#q-32">32</a>], an open database maintained by volunteers. The values can be incomplete or wrong. The app does not check them.</li>
 <li><b>Your own foods:</b> created by hand.</li>
+<li><b>Portions:</b> piece, slice, tablespoon and teaspoon come for 99 common foods from FoodData Central of the U.S. Department of Agriculture (SR Legacy, public domain, CC0 1.0). They mean the edible part and come from sizes and varieties in the USA. Satzwerk counts a slice of bread and a bread roll as 50 g, the calculation assumption of the German National Nutrition Survey II (Max Rubner-Institut 2008). For products the portion from the label at Open Food Facts applies. Your own portion comes first. It says so in the app too, and in the profile under Acknowledgements.</li>
 <li>The sources are named at the end of the Nutrition page, on the search results and on the product, and in detail in the profile under Licenses.</li>
 </ul>
 </div></article>
@@ -445,7 +467,7 @@
 <article class="karte breit methode" id="ziele"><div class="paar"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
 <h3>Targets</h3>
 <ul class="punkte">
-<li><b>Calories:</b> the same goal as in Body, calculated or set by you (see “Goal, phases and calories”). There is no second calculation. Without a goal in Body, Nutrition shows the calories eaten without a bar, and the way to the goal.</li>
+<li><b>Calories:</b> the same goal as in Body, from the formula, from your entries or set by you (see “Goal, phases and calories”). There is no second calculation. Without a goal in Body, Nutrition shows the calories eaten without a bar, and the way to the goal.</li>
 <li><b>Protein:</b> grams per kg of body weight times the weight that Body also calculates with. Default 2.0 g per kg. Origin: convention within the evidence. In an analysis of 49 studies, more protein brought more fat-free mass up to about 1.6 g per kg, and the range of the estimate runs from 1.0 to 2.2 [<a class="verweis" href="#q-28">28</a>].</li>
 <li><b>Fat:</b> a fixed number of grams, default 80 g. Origin: own setting. There is no evidence-based number of grams.</li>
 <li><b>Carbohydrates:</b> the rest: calorie goal minus 4 kcal per g of protein and 9 kcal per g of fat, divided by 4. Origin of the factors: convention (Atwater). If protein and fat together are above the calorie goal, that is shown there, and there is no negative number.</li>
@@ -478,8 +500,8 @@
 <article class="karte methode" id="erhaltung-laut-deinen-eintraegen"><div class="text"><div class="bereich-kopf gruen"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
 <h3>Maintenance from your entries</h3>
 <ul class="punkte">
-<li><b>Calculation:</b> the average of what was logged on the last 28 finished days, minus the energy from the weight change in that time. The weight change is the same line as the pace in Body, converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>] (convention).</li>
-<li><b>Conditions:</b> at least 28 days in the current phase, and in the last 28 days at least 24 logged and 24 weighed days. The 28 days follow [<a class="verweis" href="#q-24">24</a>], the 24 are an own setting. Without a phase the first condition counts as met. If a condition is not met, the reason stands in place of the value, for example “Weighed on 20 of 28 days”.</li>
+<li><b>Calculation:</b> the average of what was logged in the four full weeks before the current Monday (Monday to Sunday, 28 days), minus the energy from the weight change in that time. The weight change is a line through the weigh-ins of these 28 days, calculated like the pace in Body, converted with 7700 kcal per kg [<a class="verweis" href="#q-17">17</a>] (convention).</li>
+<li><b>Conditions:</b> The four weeks lie entirely in the current phase, and they contain at least 24 logged and 24 weighed days. The 28 days follow [<a class="verweis" href="#q-24">24</a>], the 24 are an own setting. Without a phase the first condition counts as met. If a condition is not met, the reason stands in place of the value, for example “Weighed on 20 of 28 days”.</li>
 <li><b>The value only appears as a range.</b> It comes from your own data: how much the weigh-ins scatter around the line and how much the logged days vary, both added together, times 1.96, rounded to 10 kcal. Origin: own setting. <b>The range is an own estimate of the uncertainty, not a statistically confirmed 95% confidence interval.</b> The factor 1.96 assumes independent values; but weigh-ins on consecutive days depend on each other (water, salt, digestion), and so do the entries. The real uncertainty is therefore more likely larger than the range. Missing days and food that was logged too low are not included in it (see below). [<a class="verweis" href="#q-24">24</a>] only supports that about 28 daily weigh-ins are needed, not this calculation of the range. For comparison: for 28 daily weigh-ins, [<a class="verweis" href="#q-24">24</a>] gives about ±350 kcal per day for the weight part alone.</li>
 <li><b>What the range does not include:</b> what was logged too low. If you log less than you eat, you see a maintenance that is too low. The app says so too.</li>
 <li>Next to it is the value that Body estimates from basal metabolic rate and activity. The two are not combined.</li>
@@ -500,7 +522,7 @@
 <ul class="punkte">
 <li>You choose a question, for example “How is my phase going?” or “Where am I stuck?”, or write your own.</li>
 <li>You choose what goes along: Training, Body, Nutrition, and from when.</li>
-<li>Satzwerk writes a text from that: your numbers already worked out, the rules for rating them and the form of the answer.</li>
+<li>Satzwerk writes a text from that: your numbers already worked out (including steps per week and where the calorie goal comes from), the rules for rating them and the form of the answer.</li>
 <li>You share the text with your AI. Satzwerk sends nothing itself and calls no AI.</li>
 <li>A note holds what else the AI should know about you. It goes along with every text.</li>
 <li>If your AI suggests a changed plan, you paste it. Satzwerk shows what changes and applies it with a check mark. This can be undone.</li>
@@ -512,22 +534,26 @@
 <section class="abschnitt" id="wissenswertes">
 <h2>Good to know</h2>
 <article class="karte methode"><div class="text"><div class="bereich-kopf weiss"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Good to know</span></div>
-<p>28 articles in the app sum up what studies show about training, nutrition and supplements. They calculate nothing and change no number in the analysis. Where an article touches a rule of the app (for example: assisting muscles count half), it names it.</p>
-<p><b>The levels of evidence</b> (own setting, one suggestion per article):</p>
+<p>28 articles in the app sum up what studies show about training, nutrition and supplements. The articles calculate nothing and change no number in the analysis. Where an article touches a rule of the app (for example: assisting muscles count half), it names it.</p>
+<p><b>The levels of evidence</b> (own setting, one rating per article):</p>
 <ul class="punkte">
 <li><b>solid:</b> well established. Several large analyses reach the same result.</li>
 <li><b>mixed:</b> partly established. The studies contradict each other or cover only a part.</li>
 <li><b>thin:</b> little established. Few or small studies.</li>
 </ul>
-<p><b>The structure:</b> “Key points”, “What the evidence shows”, “What the evidence does not show”, “Limits of the studies”, sources. Supplements are also split into “With exercise” and “Without exercise” and have “Risks and upper limits” (official upper limits as a warning value). No recommendation on the amount.</p>
+<p>There is no number that marks the border between the levels. The sentences above describe the levels; they are not a rule of calculation.</p>
+<p><b>The structure:</b> “Key points”, “What the evidence shows”, “What the evidence does not show”, “Limits of the studies”, sources. Supplements are split into “With exercise” and “Without exercise”, with “What it is good for”, “Where it is found”, “Does it need a supplement?” and “Risks and upper limits” (official upper limits as a warning value). No recommendation on the amount, no brands, no products.</p>
+<p><b>More on this:</b> On eight pages of the app a card at the bottom leads to the matching article: Sets per muscle, Intensity, Progression, the page of an exercise, Goal, Calorie goal, Macros and Calories.</p>
+<p><b>Photos:</b> 55 photos, our own from the gym and some from Pexels. The photographers are listed in the profile under Acknowledgements.</p>
 <p class="mehr-zeile"><a href="/wissen/" hreflang="de">All 28 articles (in German) ›</a></p>
 </div></article>
 </section>
 <section class="abschnitt" id="daten-und-system">
 <h2>Data and system</h2>
 <article class="karte methode"><div class="text"><ul class="punkte">
-<li><b>Apple Health:</b> one switch. The app writes workouts, weight, body fat and, from Nutrition, calories, protein, carbohydrates, fat, sugar, saturated fatty acids, fibre and sodium. It reads weight. Which of these types are shared is chosen in Apple's own sheet and later in the iPhone's Settings. If you already used Health, you are asked once for the new types as soon as you open the Apple Health page or save the first entry.</li>
-<li><b>Backup:</b> in your own iCloud. With a notice when a backup is due.</li>
+<li><b>Apple Health:</b> one switch. The app writes workouts, weight, body fat and, from Nutrition, calories, protein, carbohydrates, fat, sugar, saturated fatty acids, fibre and sodium. It reads weight and steps. Which of these types are shared is chosen in Apple's own sheet and later in the iPhone's Settings. If you already used Health, you are asked once for the new types as soon as you open the Apple Health page or save the first entry.</li>
+<li><b>Backup:</b> in your own iCloud, one file per weekday. With a notice when a backup is due. The profile shows when the last backup was made.</li>
+<li><b>Saving:</b> If saving fails, the app says so and names the reason if the iPhone knows it, for example that there is no storage left.</li>
 <li><b>Export:</b> as a file, also for restoring, with Nutrition. Body photos are not in it.</li>
 <li><b>Notifications:</b> Satzwerk sends a notification when the rest or a timed set has ended and the app is not open. No others. The profile says whether notifications are allowed, with the way to the iPhone's Settings.</li>
 <li><b>Widgets:</b> “Today” (small and medium: today's workout) and “Training days” (medium; a tap opens Analysis). Plus a <b>Live Activity</b> during a running workout (see “In a workout”).</li>
@@ -554,7 +580,7 @@
 <article class="karte methode"><div class="text"><ul class="punkte">
 <li>No weight recommendation and no training instruction.</li>
 <li>No AI-generated plans, no coach in the app.</li>
-<li>No import from other training apps.</li>
+<li>No import from other training apps except Hevy.</li>
 <li>No social features, no feed, no leaderboards.</li>
 <li>No account, no data on outside servers except your own iCloud. Only the barcode or the search text goes to Open Food Facts.</li>
 <li>No streaks, no badges, no reminders to log, no recipes.</li>

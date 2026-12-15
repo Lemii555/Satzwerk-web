@@ -1,60 +1,118 @@
 # Satzwerk
 
-> Satzwerk ist ein Trainingstagebuch mit Auswertung für das iPhone (ab iOS 16, Version 3.0). Überschrift: „Sieh, ob du stärker wirst.“ Für alle, die ernsthaft trainieren, vom ersten eigenen Plan bis zum zehnten Trainingsjahr. Satzwerk erfasst Krafttraining Satz für Satz und wertet es aus: Wiederholungsziel je Übung, ein Urteil je Übung (stärker, gleich, schwächer), Arbeitssätze je Muskelgruppe und Woche, Intensität aus RIR, Gewicht, Körperfett und Umfänge. Die App zeigt Befunde und gibt keine Empfehlungen. Kein Konto nötig, keine Werbung, kein Social Feed. Die Daten liegen auf dem iPhone und, wenn der Nutzer zustimmt, in der eigenen iCloud. Erfassen ist frei, die Auswertung ist Satzwerk Pro, ein Abo über Apple: im deutschen App Store 4,99 EUR im Monat oder 29,99 EUR im Jahr (Stand November 2026), 30 Tage Pro geschenkt ab dem ersten abgeschlossenen Training.
+> Satzwerk ist eine iPhone-App für Krafttraining, Körper und Ernährung. Sie hält fest, was du trainierst und isst, und zeigt, was die Zahlen bedeuten: ob du stärker wirst, wie viele Sätze jeder Muskel bekommt, wie sich Gewicht, Körperfett und Umfänge verändern und wie dein Essen zu deinem Ziel steht. Sie zeigt Befunde und gibt keine Anweisungen.
 
-Satzwerk is an iPhone training log with analysis (iOS 16 or later, version 3.0). Headline: “See if you’re getting stronger.” For people who train seriously, from their first plan of their own to their tenth year of training. It records strength training set by set and analyzes it: rep target per exercise, one verdict per exercise (stronger, same, weaker), working sets per muscle group per week, intensity from RIR, body weight, body fat and circumferences. The app shows findings and gives no recommendations. No account needed, no ads, no social feed. The data lives on the iPhone and, if the user agrees, in their own iCloud. Logging needs no Pro, the analysis is Satzwerk Pro, a subscription through Apple: in the German App Store EUR 4.99 a month or EUR 29.99 a year (as of November 2026), 30 days of Pro on us, starting with the first finished workout.
+Stand: Version 4.0, 15. Dezember 2026. Store: https://apps.apple.com/app/id6786720640
 
-Stand dieser Datei / as of: 6. November 2026, Version 3.0.
+## Auf einen Blick
 
-## Seiten (Deutsch)
+- iPhone ab iOS 17, Deutsch und Englisch, kg oder lb, cm oder in.
+- Ganz frei nutzbar, ohne Sperre. In Version 4.0 gibt es kein Abo und keine In-App-Käufe.
+- Kein Konto nötig. Die Daten liegen auf dem iPhone, mit Sicherung in der eigenen iCloud und Export als Datei.
+- Nach außen geht nur eins von selbst: Wer einen Barcode scannt oder nach einem Produkt sucht, fragt die offene Datenbank Open Food Facts ab. Was du in „Frag deine KI“ teilst, gibst du selbst weiter.
+- Keine Werbung, keine Nutzungsstatistik in der App, kein Feed, keine Ranglisten, keine Streaks.
+- Gestaltet nach Apples Vorgaben, dunkel.
+- Drei Reiter: Übersicht, Training, Entdecken. In Entdecken liegen Auswertung, Körper, Ernährung, Frag deine KI und Wissenswertes. Ernährung lässt sich abschalten.
 
-- [Startseite](https://satzwerk.app/): Auf einen Blick, was Satzwerk erfasst und auswertet, Frei und Pro, Fragen und Antworten
-- [Was Satzwerk auswertet](https://satzwerk.app/auswertung/): jede Auswertung im Detail, mit Rechenregeln und Quellen
-- [Über Satzwerk](https://satzwerk.app/ueber/): wie die App entstanden ist, warum aus gymLog Satzwerk wurde (im App Store bis Version 1.4.3 gymLog), woran sie sich hält
-- [Was ist neu](https://satzwerk.app/neu/): was jede Version von Satzwerk neu gebracht hat, neueste zuerst. Ältere Abschnitte beschreiben die App, wie sie damals war; was heute gilt, steht in dieser Datei und auf der Startseite
-- [Datenschutz](https://satzwerk.app/datenschutz/): was die App speichert, Apple Health, iCloud-Sicherung, Google Analytics auf der Website nur mit Einwilligung (Deutsch und Englisch)
-- [Impressum](https://satzwerk.app/impressum/) (Deutsch und Englisch)
-- [App Store](https://apps.apple.com/app/id6786720640)
+## Was Satzwerk bewusst nicht tut
 
-## Pages (English)
+- Keine Anweisung, kein „mehr Gewicht“, keine Kilozahl als Empfehlung.
+- Keine eingebaute KI, kein Coach, kein Chat in der App.
+- Kein Import aus anderen Trainings-Apps außer Hevy.
+- Kein Social, kein Feed.
+- Keine Tonnage als Hauptzahl.
+- Keine Streaks, keine Abzeichen, keine Erinnerung ans Eintragen.
+- Kein Urteil darüber, ob du „richtig“ gegessen hast.
+- Keine Schritte als Kalorien, kein Schrittziel.
+- Keine App für die Apple Watch.
 
-- [Home](https://satzwerk.app/en/): at a glance, what Satzwerk records and analyzes, Free and Pro, questions and answers
-- [What Satzwerk analyzes](https://satzwerk.app/en/analysis/): every analysis in detail, with calculation rules and sources
-- [About Satzwerk](https://satzwerk.app/en/about/): how the app started, why gymLog became Satzwerk, what it sticks to
-- [What's new](https://satzwerk.app/en/whats-new/): what each version brought, newest first
-- [Privacy](https://satzwerk.app/datenschutz/#en) and [Legal notice](https://satzwerk.app/impressum/#en)
+## Seiten
 
-## Fakten
+- [Startseite](https://satzwerk.app/): was Satzwerk kann, Fragen und Antworten
+- [Wie Satzwerk rechnet](https://satzwerk.app/auswertung/): jede Regel, jede Schwelle, jede Quelle
+- [Wissenswertes](https://satzwerk.app/wissen/): 28 Artikel zu Training, Ernährung und Supplements
+- [Über Satzwerk](https://satzwerk.app/ueber/): wie es angefangen hat, von gymLog zu Satzwerk
+- [Was ist neu](https://satzwerk.app/neu/): Version 4.0 und frühere Versionen
+- [Quellen und Lizenzen](https://satzwerk.app/quellen/)
+- [Datenschutz](https://satzwerk.app/datenschutz/)
+- [Impressum](https://satzwerk.app/impressum/)
 
-- Nur iPhone. Keine App für Android, iPad oder Apple Watch.
-- Sprachen: Deutsch und Englisch. Metrisch oder imperial.
-- Für den eigenen Plan: Pläne legt man selbst an, fügt sie als Text ein oder übernimmt eine Vorlage als Kopie. Unter „Plan einfügen“ gibt es einen Prompt zum Kopieren, mit dem eine KI einen Plan so aufschreibt, dass Satzwerk ihn übernimmt.
-- Planbibliothek: zwölf Vorlagen für Studio, zu Hause mit Hanteln und zu Hause ohne Geräte, jeweils Einstieg und Fortgeschritten. Die Vorlagen für den Einstieg trainieren den ganzen Körper. Ohne Plan fragt Satzwerk beim ersten Start nach Ort und Trainingsdauer und zeigt die passenden Vorlagen. Ein Startpunkt zum Kopieren, keine Empfehlung.
-- Bibliothek mit 223 Übungen, eigene lassen sich anlegen.
-- Die Woche: Diese und die nächste Woche lassen sich bearbeiten (Trainings verschieben, an einem Ruhetag eins dazulegen), ohne den Plan zu ändern. Eine Woche ohne Training lässt sich als Trainingspause markieren.
-- Auf der Seite eines Trainings stehen zwei Zahlen: Übungen im Ziel, Übungen, bei denen man stärker geworden ist, dazu an jeder Übung, ob sie zuletzt zu leicht oder zu schwer war. Das gibt es mit Satzwerk Pro.
-- Training teilen: ein beendetes Training als Story oder als Sticker für ein eigenes Foto. Im Bild stehen Name, Datum, Dauer, Übungen und Sätze, mit Satzwerk Pro auch die Progression; nie Körperwerte.
-- Widgets für den Home-Bildschirm: Heute und Training (das Training des Tages, Wechsel um Mitternacht), Wochenraster (25 Wochen Training) und Raster (Training und Wiegungen).
-- Progression: je Übung ein Urteil, stärker, gleich oder schwächer, ab der zweiten Trainingswoche; ab vier Trainingswochen die letzten zwei gegen die zwei davor. Gerechnet mit der Kraft (geschätzt) nach Epley, um den gemessenen RIR ergänzt; über 12 Wiederholungen samt RIR und bei reinem Körpergewicht Satz gegen Satz. Dazu der Befund zum Wiederholungsziel: im Ziel, am oberen Rand, zu leicht, zu schwer.
-- Apple Health: schreibt Trainings, Gewicht und Körperfett, je mit eigenem Schalter, und liest nur das Körpergewicht. Alles ab Werk aus. Die Sätze bleiben in Satzwerk.
-- iCloud-Sicherung: eine Sicherungsdatei in der eigenen iCloud des Nutzers, die letzten sieben Tage, nur mit Zustimmung. Satzwerk fragt einmal, ohne Ja entsteht keine Datei; im Profil umschaltbar. Kein Server von Satzwerk, keine Synchronisation zwischen Geräten. Aus Apple Health gelesene Werte stehen nicht darin.
-- Frei: Pläne, Planbibliothek, Training, Live Activity am Sperrbildschirm, Teilen, Widgets, Archiv, Gewicht eintragen, Sicherung, Export, Apple Health. Eigene Daten sind nie gesperrt.
-- Satzwerk Pro: Auswertung (Training und Körper), Körperrechnungen, Studios, RIR, Körperfett und Umfänge eintragen. Bestandsnutzer aus der Zeit von gymLog haben Pro bis 31. Oktober 2027.
-- Kein Social Feed: keine Follower, keine Likes, keine anderen Nutzer in der App. Kein Konto nötig, keine Werbung, keine Tonnage als Befund, kein Essensprotokoll.
-- Aufwärmsätze zählen in keiner Auswertung.
-- Die Woche ist überall Montag bis Sonntag.
-- Satzwerk liest keine Exporte aus anderen Apps wie Hevy oder Strong.
-- Kontakt: info@satzwerk.app
+## Wissenswertes: die Artikel
 
-## Facts (English)
+### Training
 
-- iPhone only. No app for Android, iPad or Apple Watch. German and English, metric or imperial.
-- For your own plan: create plans yourself, paste them in as text or take a template as a copy. Under “Paste plan” there is a prompt to copy that lets an AI write a plan so Satzwerk can take it over.
-- Plan library: twelve templates for the gym, home with dumbbells and home without equipment, entry level and advanced. The entry-level templates train the whole body. Without a plan on first launch, Satzwerk asks where and for how long you have trained and shows the matching templates. A starting point to copy, not a recommendation. 223 exercises, add your own.
-- The week: edit this week and next (move workouts, add one on a rest day) without changing the plan; mark a week without training as a training break.
-- Share a finished workout as a story or as a sticker for your own photo. The image shows name, date, duration, exercises and sets, with Satzwerk Pro also the progression; never body values.
-- Home Screen widgets: Today and Training (the day's workout, switching at midnight), Week grid (25 weeks of training) and Grid (workouts and weigh-ins).
-- Apple Health: writes workouts, weight and body fat, each with its own switch, and reads only body weight. All off by default. Sets stay in Satzwerk.
-- iCloud backup: one backup file in the user's own iCloud, the last seven days, only with consent. No Satzwerk server, no sync between devices.
-- No social feed: no followers, no likes, no other users in the app. No account needed, no ads, no tonnage as a finding, no food log.
-- Contact: info@satzwerk.app
+- [Wie viele Sätze je Muskel?](https://satzwerk.app/wissen/wie-viele-saetze-je-muskel/): Mehr bringt mehr, aber immer weniger. Studienlage: solide.
+- [Wie nah ans Muskelversagen?](https://satzwerk.app/wissen/wie-nah-ans-muskelversagen/): Näher dran, mehr Wachstum. Studienlage: gemischt.
+- [Leichte oder schwere Gewichte?](https://satzwerk.app/wissen/leichte-oder-schwere-gewichte/): Für Muskeln geht beides. Studienlage: solide.
+- [Wie lange Pause zwischen Sätzen?](https://satzwerk.app/wissen/wie-lange-pause-zwischen-saetzen/): Ab 90 Sekunden kaum Unterschied. Studienlage: dünn.
+- [Muskelkater und Fortschritt](https://satzwerk.app/wissen/muskelkater-und-fortschritt/): Kein Maß für Fortschritt. Studienlage: dünn.
+
+### Ernährung
+
+- [Wie viel Eiweiß am Tag?](https://satzwerk.app/wissen/wie-viel-eiweiss-am-tag/): Mehr Eiweiß, etwas mehr Muskeln. Studienlage: solide.
+- [Wie schnell im Aufbau zunehmen?](https://satzwerk.app/wissen/wie-schnell-im-aufbau-zunehmen/): Schneller zunehmen brachte vor allem Fett. Studienlage: dünn.
+- [Das Fenster nach dem Training](https://satzwerk.app/wissen/das-fenster-nach-dem-training/): Der ganze Tag zählt. Studienlage: gemischt.
+- [Wie genau Kalorienzählen ist](https://satzwerk.app/wissen/wie-genau-kalorienzaehlen-ist/): Meist wird zu wenig aufgeschrieben. Studienlage: solide.
+
+### Supplements
+
+- [Kreatin](https://satzwerk.app/wissen/kreatin/): Mehr Kraft im Training. Studienlage: solide.
+- [Koffein](https://satzwerk.app/wissen/koffein/): Mehr Leistung, am klarsten bei Ausdauer. Studienlage: solide.
+- [Proteinpulver](https://satzwerk.app/wissen/proteinpulver/): Die Menge am Tag zählt. Studienlage: solide.
+- [Ohne belegten Nutzen](https://satzwerk.app/wissen/ohne-belegten-nutzen/): BCAA, Fatburner, Testo-Booster. Studienlage: dünn.
+- [Was in Produkten steckt](https://satzwerk.app/wissen/was-in-produkten-steckt/): Nicht alles steht auf dem Etikett. Studienlage: gemischt.
+- [Vitamin D](https://satzwerk.app/wissen/vitamin-d/): Kein Vorteil in großen Studien. Studienlage: solide.
+- [Eisen](https://satzwerk.app/wissen/eisen/): Weniger müde bei leeren Speichern. Studienlage: gemischt.
+- [Magnesium](https://satzwerk.app/wissen/magnesium/): Gegen Krämpfe nicht belegt. Studienlage: gemischt.
+- [Zink](https://satzwerk.app/wissen/zink/): Erkältung vielleicht etwas kürzer. Studienlage: gemischt.
+- [Omega-3](https://satzwerk.app/wissen/omega-3/): Kapseln schützten das Herz nicht. Studienlage: solide.
+- [Ashwagandha](https://satzwerk.app/wissen/ashwagandha/): Kleine Studien, Warnung der Behörden. Studienlage: dünn.
+- [Multivitamine](https://satzwerk.app/wissen/multivitamine/): Kein Schutz fürs Herz, bei Krebs uneinig. Studienlage: gemischt.
+- [Vitamin B12](https://satzwerk.app/wissen/vitamin-b12/): Vegan: laut DGE nur mit B12. Studienlage: solide.
+- [Vitamin C](https://satzwerk.app/wissen/vitamin-c/): Verhindert keine Erkältung. Studienlage: solide.
+- [Folsäure und Jod](https://satzwerk.app/wissen/folsaeure-und-jod/): Belegt rund um die Schwangerschaft. Studienlage: solide.
+- [Melatonin](https://satzwerk.app/wissen/melatonin/): Etwa 7 Minuten schneller eingeschlafen. Studienlage: gemischt.
+- [Kollagen](https://satzwerk.app/wissen/kollagen/): Haut: in guten Studien kein Effekt. Studienlage: dünn.
+- [Probiotika](https://satzwerk.app/wissen/probiotika/): Hinweise, aber wenig Sicheres. Studienlage: dünn.
+- [Elektrolyte](https://satzwerk.app/wissen/elektrolyte/): Für lange Einheiten mit viel Schweiß. Studienlage: dünn.
+
+---
+
+# Satzwerk (English)
+
+> Satzwerk is an iPhone app for strength training, body and nutrition. It records what you train and eat and shows what the numbers mean: whether you are getting stronger, how many sets each muscle gets, how weight, body fat and measurements change and how your food compares to your goal. It shows findings and gives no instructions.
+
+As of: version 4.0, 15 December 2026. Store: https://apps.apple.com/app/id6786720640
+
+## At a glance
+
+- iPhone with iOS 17 or later, German and English, kg or lb, cm or in.
+- Free to use in full, nothing locked. Version 4.0 has no subscription and no in-app purchases.
+- No account needed. The data is on the iPhone, with a backup in your own iCloud and an export as a file.
+- Only one thing goes out by itself: scanning a barcode or searching for a product queries the open database Open Food Facts. What you share in “Ask your AI” you pass on yourself.
+- No advertising, no usage statistics in the app, no feed, no leaderboards, no streaks.
+- Designed to Apple's guidelines, dark.
+- Three tabs: Summary, Training, Browse. Browse holds Analysis, Body, Nutrition, Ask your AI and Good to know. Nutrition can be switched off.
+
+## What Satzwerk deliberately does not do
+
+- No instruction, no “more weight”, no number of kilos as a recommendation.
+- No built-in AI, no coach, no chat in the app.
+- No import from other training apps except Hevy.
+- No social features, no feed.
+- No tonnage as a headline number.
+- No streaks, no badges, no reminder to log.
+- No verdict on whether you ate “right”.
+- No steps as calories, no step goal.
+- No app for the Apple Watch.
+
+## Pages
+
+- [Home](https://satzwerk.app/en/): what Satzwerk does, questions and answers
+- [How Satzwerk calculates](https://satzwerk.app/en/analysis/): every rule, every threshold, every source
+- [About Satzwerk](https://satzwerk.app/en/about/): how it started, from gymLog to Satzwerk
+- [What's new](https://satzwerk.app/en/whats-new/): version 4.0 and earlier versions
+- [Good to know](https://satzwerk.app/wissen/): 28 articles on training, nutrition and supplements, in German
+- [Sources and licenses](https://satzwerk.app/quellen/#en)
+- [Privacy](https://satzwerk.app/datenschutz/#en)
+- [Legal notice](https://satzwerk.app/impressum/#en)
