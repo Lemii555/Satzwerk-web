@@ -282,6 +282,10 @@ details p{margin-top:8px;color:var(--l2k)}
 /* Seiten aus der Seite von heute (Über, Impressum) */
 .karte.mit-rand{padding-left:38px}
 .weiter a{font-weight:600}
+.erwaehnt{list-style:none;padding:0;display:flex;flex-direction:column}
+.erwaehnt li{min-height:44px;display:flex;align-items:center}
+.erwaehnt .wortlink{display:inline}   /* bricht der Text um, bleibt der Pfeil am Ende des Textes */
+.erwaehnt .wortlink svg{display:inline;margin-left:6px;vertical-align:-1px}
 .wie-h1,.spalte h2.wie-h1{font:600 clamp(40px,26.03px + 3.556vw,64px)/1.05 var(--serif);letter-spacing:-0.02em;padding-top:24px}
 .spalte .sprache{align-self:flex-start}
 .spalte .karte address,.spalte .karte p{line-height:1.55}
