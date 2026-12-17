@@ -2,12 +2,12 @@
 
 > Satzwerk ist eine iPhone-App für Krafttraining, Körper und Ernährung. Sie hält fest, was du trainierst und isst, und zeigt, was die Zahlen bedeuten: ob du stärker wirst, wie viele Sätze jeder Muskel bekommt, wie sich Gewicht, Körperfett und Umfänge verändern und wie dein Essen zu deinem Ziel steht. Sie zeigt Befunde und gibt keine Anweisungen.
 
-Stand: Version 4.0, 15. Dezember 2026. Store: https://apps.apple.com/app/id6786720640
+Stand: Version 4.0, 17. Dezember 2026. Store: https://apps.apple.com/app/id6786720640
 
 ## Auf einen Blick
 
 - iPhone ab iOS 17, Deutsch und Englisch, kg oder lb, cm oder in.
-- Ganz frei nutzbar, ohne Sperre. In Version 4.0 gibt es kein Abo und keine In-App-Käufe.
+- **Ab 4.0 (Februar 2027) frei nutzbar.** Kein Abo, keine In-App-Käufe.
 - Kein Konto nötig. Die Daten liegen auf dem iPhone, mit Sicherung in der eigenen iCloud und Export als Datei.
 - Nach außen geht nur eins von selbst: Wer einen Barcode scannt oder nach einem Produkt sucht, fragt die offene Datenbank Open Food Facts ab. Was du in „Frag deine KI“ teilst, gibst du selbst weiter.
 - Keine Werbung, keine Nutzungsstatistik in der App, kein Feed, keine Ranglisten, keine Streaks.
@@ -82,12 +82,12 @@ Stand: Version 4.0, 15. Dezember 2026. Store: https://apps.apple.com/app/id67867
 
 > Satzwerk is an iPhone app for strength training, body and nutrition. It records what you train and eat and shows what the numbers mean: whether you are getting stronger, how many sets each muscle gets, how weight, body fat and measurements change and how your food compares to your goal. It shows findings and gives no instructions.
 
-As of: version 4.0, 15 December 2026. Store: https://apps.apple.com/app/id6786720640
+As of: version 4.0, 17 December 2026. Store: https://apps.apple.com/app/id6786720640
 
 ## At a glance
 
 - iPhone with iOS 17 or later, German and English, kg or lb, cm or in.
-- Free to use in full, nothing locked. Version 4.0 has no subscription and no in-app purchases.
+- **Free to use from 4.0 (February 2027).** No subscription, no in-app purchases.
 - No account needed. The data is on the iPhone, with a backup in your own iCloud and an export as a file.
 - Only one thing goes out by itself: scanning a barcode or searching for a product queries the open database Open Food Facts. What you share in “Ask your AI” you pass on yourself.
 - No advertising, no usage statistics in the app, no feed, no leaderboards, no streaks.
