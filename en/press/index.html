@@ -33,7 +33,8 @@
 <body>
 <a class="sprung" href="#inhalt">Skip to content</a>
 <header class="kopf"><div class="rand kopf-innen">
-<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="130" height="22"></a>
+<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="104" height="18"></a>
+<input type="checkbox" id="kopf-stand" class="menuestand"><label for="kopf-stand" class="kopf-knopf" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></label>
 <nav class="nav" aria-label="Pages">
 <a href="/en/">Home</a>
 <a href="/en/analysis/">Analysis</a>
@@ -41,13 +42,23 @@
 <a href="/en/about/">About</a>
 <a href="/en/whats-new/">What's new</a>
 </nav>
-<a class="sprache" href="/presse/" lang="de" hreflang="de">Deutsch</a>
 </div></header>
+<nav class="lokal" aria-label="Press"><div class="rand lokal-innen">
+<p class="lokal-titel"><a href="/en/press/">Press</a></p>
+<input type="checkbox" id="lokal-stand" class="menuestand"><label for="lokal-stand" class="lokal-knopf" aria-label="Sections"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6 6 L10.5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
+<ul class="lokal-ziele">
+<li><a href="#fakten" data-nr="1">At a glance</a></li>
+<li><a href="#neu" data-nr="2">New in 4.0</a></li>
+<li><a href="#bilder" data-nr="3">Screenshots</a></li>
+<li><a href="#symbol" data-nr="4">App icon</a></li>
+<li><a href="#geschichte" data-nr="5">The story</a></li>
+</ul>
+</div></nav>
 <main id="inhalt">
 <div class="rand">
 <div class="oben"><h1>Satzwerk 4.0</h1>
 <p class="einleitung">Satzwerk is an iPhone app for strength training, body and nutrition. Version 4.0 is a complete rebuild, now written natively in SwiftUI. In Satzwerk, everything works together: what you eat and weigh gives your maintenance and, after four weeks, your calorie goal; your body fat and your phase are part of the calculation, and your steps sit next to your calories.</p></div>
-<section class="abschnitt" id="fakten">
+<section class="abschnitt" id="fakten" data-ziel="1">
 <h2>At a glance</h2>
 <dl class="blick">
 <div><dt>Name on the App Store</dt><dd>Satzwerk: Lifting & Nutrition</dd></div>
@@ -59,7 +70,7 @@
 <div><dt>Contact</dt><dd><a href="mailto:info@satzwerk.app">info@satzwerk.app</a></dd></div>
 </dl>
 </section>
-<section class="abschnitt" id="neu">
+<section class="abschnitt" id="neu" data-ziel="2">
 <h2>New in 4.0</h2>
 <div class="karte"><p>Existing users keep all their data: the update migrates it on the device at first launch.</p>
 <ul class="punkte gross">
@@ -73,7 +84,7 @@
 <li>A way to share your own numbers as text with the AI you already use.</li>
 </ul></div>
 </section>
-<section class="abschnitt" id="bilder">
+<section class="abschnitt" id="bilder" data-ziel="3">
 <h2>App Store screenshots</h2>
 <p class="leise">PNG, 1242 × 2688 pixels, English and German.</p>
 <h3 class="gruppe-kopf">English</h3>
@@ -101,7 +112,7 @@
 <a class="laden" href="/presse/dateien/de/satzwerk-4.0-de-9.png" download><img src="/presse/dateien/vorschau/satzwerk-4.0-de-9.jpg" alt="German screenshot 9" width="300" height="649" loading="lazy" decoding="async"><span>9 · 2.3 MB</span></a>
 </div>
 </section>
-<section class="abschnitt" id="symbol">
+<section class="abschnitt" id="symbol" data-ziel="4">
 <h2>App icon</h2>
 <p class="leise">PNG, 1024 × 1024 pixels.</p>
 <div class="bilder-raster">
@@ -122,7 +133,7 @@
 <li>Contains no AI. “Ask your AI” builds a text from the user's own data, and the user shares it.</li>
 </ul></div>
 </section>
-<section class="abschnitt" id="geschichte">
+<section class="abschnitt" id="geschichte" data-ziel="5">
 <h2>The story</h2>
 <div class="karte"><p>In July 2026 the app went live on the App Store under the name gymLog. On the App Store it has carried the name Satzwerk from version 2.0.</p>
 <p>Built by one person next to a full-time job and two kids, tested between sets in the gym.</p>
@@ -140,7 +151,7 @@
 </div>
 </main>
 <footer class="fuss"><div class="rand fuss-innen">
-<p class="claim">Craft on your own body.</p>
+<nav class="krumen" aria-label="Breadcrumbs"><a href="/en/">Satzwerk</a><svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span aria-current="page">Press</span></nav>
 <nav class="fuss-spalten" aria-label="Footer">
 <div><p class="fuss-kopf">Product</p>
 <a href="/en/analysis/">Analysis and methods</a>
@@ -158,7 +169,8 @@
 <a href="/quellen/#en">Sources and licenses</a>
 </div>
 </nav>
-<p class="fuss-rechte"><a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<div class="fuss-unten"><p class="fuss-rechte"><span class="claim">Craft on your own body.</span> <a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<a class="sprache" href="/presse/" lang="de" hreflang="de">Deutsch</a></div>
 </div></footer>
 </body>
 </html>

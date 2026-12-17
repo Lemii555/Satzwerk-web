@@ -3,6 +3,7 @@
 :root{
   --grund:#000000;--karte:#1C1C1E;--feld:#2C2C2E;--linie:#38383A;--rahmen:#3A3A3C;
   --l1:#FFFFFF;--l2:#8D8D93;--l2k:#98989F;--rot:#FF0000;--pfeil:#5A5A5E;
+  --leiste:#1D1D1F;--band:#141414;--fuss-schrift:#D2D2D7;--fuss-kopf:#F5F5F7;--fuss-linie:#424245;--krume-pfeil:#86868B;   /* Apple Developer, gemessen 17.12.2026 */
   --blau:#0091FF;--lila:#DB34F2;--gruen:#30D158;--braun:#B78A66;--hell:#EFEEE8;
   --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;
   --serif:"Fraunces","New York",ui-serif,Georgia,serif;
@@ -10,7 +11,8 @@
 }
 @media (prefers-contrast:more){:root{--rot:#FF7A80;--l2:#B4B4BC;--l2k:#B4B4BC}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:130px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:52px}
+html,body{overflow-x:clip}
 body{margin:0;background:var(--grund);color:var(--l1);font:17px/1.5 var(--sys)}
 img{max-width:100%}
 a{color:var(--l1);text-decoration:underline;text-underline-offset:3px}
@@ -26,16 +28,69 @@ address{font-style:normal}
 .klein{font-size:15px;line-height:1.45}
 .fuss-note{font-size:13px;line-height:1.4}
 
-/* Kopf */
-.kopf{position:sticky;top:0;z-index:20;border-bottom:0.5px solid var(--linie);background:rgba(0,0,0,0.7);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
-.kopf-innen{display:grid;grid-template-columns:1fr auto;grid-template-areas:"marke sprache" "nav nav";gap:12px 16px;align-items:center;padding-top:14px;padding-bottom:10px}
-.marke{grid-area:marke;display:block;line-height:0;justify-self:start}
-.marke img{display:block;width:112px;height:auto}
-.nav{grid-area:nav;display:flex;flex-wrap:wrap;gap:6px 18px}
-.nav a{color:var(--l2);text-decoration:none;font-size:15px;line-height:1.6;white-space:nowrap}
-.nav a[aria-current]{color:var(--l1);font-weight:600}
-.nav a:hover,.sprache:hover,.fuss a:hover{text-decoration:underline}
-.sprache{grid-area:sprache;color:var(--rot);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+/* Zwei Leisten wie Apple Developer, gemessen 17.12.2026 in Chrome auf developer.apple.com/games/ (Auftrag 1712, Bericht):
+   oben 44 hoch, Grund var(--leiste), Links 12 px mit 80 %, rollt mit; darunter die Leiste des Bereichs, 52 hoch (48 unter 735),
+   klebt, Grund rgba(22,22,23,0.8) mit saturate(1.8) blur(20px), unten 1 px Weiss 24 %, Titel 21 px (19 unter 735) halbfett,
+   Ziele 12/22 px mit 80 %, das aktive 100 % mit Strich 1 px an der Unterkante. Ersetzt die klebende Leiste vom 9.12. (70 %). */
+.kopf{background:var(--leiste)}
+.kopf-innen{display:flex;align-items:center;justify-content:space-between;height:44px;position:relative}
+.marke{display:block;line-height:0}
+.marke img{display:block;width:104px;height:auto}
+.nav{display:flex;align-items:center}
+.nav a{color:rgba(255,255,255,0.8);text-decoration:none;font-size:12px;line-height:44px;padding:0 8px;white-space:nowrap}
+.nav a[aria-current]{color:#FFFFFF}
+.nav a:hover{color:#FFFFFF}
+.menuestand{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.menuestand:focus-visible+label{outline:2px solid #FFFFFF;outline-offset:2px;border-radius:4px}
+.kopf-knopf,.lokal-knopf{display:none;align-items:center;justify-content:center;width:44px;height:44px;color:rgba(255,255,255,0.8);cursor:pointer}
+.lokal{position:sticky;top:0;z-index:20;background:rgba(22,22,23,0.8);-webkit-backdrop-filter:saturate(1.8) blur(20px);backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid rgba(255,255,255,0.24)}
+.lokal-innen{display:flex;align-items:center;justify-content:space-between;height:52px;position:relative}
+.lokal-titel a{font:600 21px/24px var(--serif);color:#FFFFFF;text-decoration:none;white-space:nowrap}
+.lokal-ziele{display:flex;gap:24px;list-style:none}
+.lokal-ziele a{position:relative;display:inline-block;font-size:12px;line-height:22px;color:#FFFFFF;opacity:0.8;text-decoration:none;white-space:nowrap}
+.lokal-ziele a::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:1px;background:#FFFFFF;opacity:0}
+.lokal-ziele a:hover,.lokal-ziele a.aktiv{opacity:1}
+.lokal-ziele a.aktiv::after{opacity:1}
+@supports (animation-timeline: view()) {
+  /* Strich am Abschnitt, der gerade unter der Leiste steht: ohne Skript, ueber die Zeitachse des Rollens */
+  body{timeline-scope:--z1,--z2,--z3,--z4,--z5,--z6}
+  [data-ziel]{view-timeline-inset:30% 69%}
+  [data-ziel="1"]{view-timeline-name:--z1}[data-ziel="2"]{view-timeline-name:--z2}[data-ziel="3"]{view-timeline-name:--z3}
+  [data-ziel="4"]{view-timeline-name:--z4}[data-ziel="5"]{view-timeline-name:--z5}[data-ziel="6"]{view-timeline-name:--z6}
+  .lokal-ziele a[data-nr],.lokal-ziele a[data-nr]::after{animation:ziel-an linear none}
+  .lokal-ziele a[data-nr="1"],.lokal-ziele a[data-nr="1"]::after{animation-timeline:--z1}
+  .lokal-ziele a[data-nr="2"],.lokal-ziele a[data-nr="2"]::after{animation-timeline:--z2}
+  .lokal-ziele a[data-nr="3"],.lokal-ziele a[data-nr="3"]::after{animation-timeline:--z3}
+  .lokal-ziele a[data-nr="4"],.lokal-ziele a[data-nr="4"]::after{animation-timeline:--z4}
+  .lokal-ziele a[data-nr="5"],.lokal-ziele a[data-nr="5"]::after{animation-timeline:--z5}
+  .lokal-ziele a[data-nr="6"],.lokal-ziele a[data-nr="6"]::after{animation-timeline:--z6}
+}
+@keyframes ziel-an{from{opacity:1}to{opacity:1}}
+@supports not (animation-timeline: view()) {
+  /* sonst: Strich am angesprungenen Abschnitt */
+  body:has([data-ziel="1"]:target) a[data-nr="1"],body:has([data-ziel="2"]:target) a[data-nr="2"],body:has([data-ziel="3"]:target) a[data-nr="3"],
+  body:has([data-ziel="4"]:target) a[data-nr="4"],body:has([data-ziel="5"]:target) a[data-nr="5"],body:has([data-ziel="6"]:target) a[data-nr="6"]{opacity:1}
+  body:has([data-ziel="1"]:target) a[data-nr="1"]::after,body:has([data-ziel="2"]:target) a[data-nr="2"]::after,body:has([data-ziel="3"]:target) a[data-nr="3"]::after,
+  body:has([data-ziel="4"]:target) a[data-nr="4"]::after,body:has([data-ziel="5"]:target) a[data-nr="5"]::after,body:has([data-ziel="6"]:target) a[data-nr="6"]::after{opacity:1}
+}
+@media (max-width:734px){
+  .nav{display:none;position:absolute;top:44px;left:-16px;right:-16px;z-index:30;flex-direction:column;align-items:stretch;background:var(--leiste);padding:8px 16px 16px}
+  .nav a{font-size:17px;line-height:44px;padding:0}
+  #kopf-stand:checked~.nav{display:flex}
+  .kopf-knopf{display:flex;margin-right:-12px}
+  .lokal-innen{height:48px}
+  .lokal-titel a{font-size:19px}
+  .lokal-knopf{display:flex;margin-right:-12px}
+  .lokal-ziele{display:none;position:absolute;top:48px;left:-16px;right:-16px;flex-direction:column;gap:0;background:rgba(22,22,23,0.96);padding:4px 32px 12px;border-bottom:1px solid rgba(255,255,255,0.24)}
+  #lokal-stand:checked~.lokal-ziele{display:flex}
+  #lokal-stand:checked+.lokal-knopf svg{transform:rotate(180deg)}
+  .lokal-ziele a{display:block;font-size:14px;line-height:44px;opacity:1}
+  .lokal-ziele a::after{display:none}
+}
+
+.sprache{color:var(--rot);font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+.sprache:hover{text-decoration:underline}
+.fuss-unten .sprache{font-size:12px;line-height:16px;color:var(--blau)}   /* Blau wie Apple; Rot hat auf #1D1D1F nur 4,21:1 */
 
 /* Schrift */
 h1{font:600 clamp(40px,26.03px + 3.556vw,64px)/1.05 var(--serif);letter-spacing:-0.02em}
@@ -45,9 +100,16 @@ h2{font:600 clamp(30px,21.85px + 2.074vw,44px)/1.1 var(--serif);letter-spacing:-
 .kern{font:600 22px/1.3 var(--sys);color:var(--l2)}
 .karte .kern{color:var(--l2k)}
 .kern b,.kern strong{color:var(--l1);font-weight:600}
-.oben{padding-top:40px;display:flex;flex-direction:column;gap:16px}
-.abschnitt{padding-top:64px;display:flex;flex-direction:column;gap:16px}
-.ende{padding-bottom:48px}
+.oben{padding-top:40px;padding-bottom:40px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+/* Baender wie Apple Developer (gemessen 17.12.2026): im Wechsel #141414 und #000000 ueber die ganze Breite, 68 oben und unten,
+   Ueberschrift mittig; der Inhalt bleibt in der Breite der Leisten. Karten auf dem grauen Band schwarz wie bei Apple. */
+.abschnitt{position:relative;isolation:isolate;padding-top:68px;padding-bottom:68px;display:flex;flex-direction:column;gap:16px}
+.abschnitt::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:var(--bandgrund,#000000)}
+.abschnitt:nth-of-type(odd){--bandgrund:var(--band)}
+.abschnitt:nth-of-type(even){--bandgrund:var(--grund)}
+.abschnitt:nth-of-type(odd) .karte,.abschnitt:nth-of-type(odd) .blick{background:#000000}
+.abschnitt>h2{text-align:center}
+.ende{padding-bottom:68px}
 
 /* Karten */
 .karte{background:var(--karte);border-radius:26px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -62,7 +124,7 @@ h2{font:600 clamp(30px,21.85px + 2.074vw,44px)/1.1 var(--serif);letter-spacing:-
 .blick>div:last-child{border-bottom:0}
 .blick dt{font-weight:600;font-size:13px;color:var(--l2k)}
 .blick dd{font-size:17px;line-height:1.45}
-.held{padding-top:40px;display:flex;flex-direction:column;gap:28px}
+.held{padding-top:40px;padding-bottom:68px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:40px}
 .held-text{display:flex;flex-direction:column;gap:16px;min-width:0;flex:1}
 .paar{display:flex;flex-direction:column;gap:16px}
 .paar>.text{display:flex;flex-direction:column;gap:16px;min-width:0;flex:1}
@@ -78,9 +140,19 @@ h2{font:600 clamp(30px,21.85px + 2.074vw,44px)/1.1 var(--serif);letter-spacing:-
 .bereich-kopf{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px}
 .bereich-kopf svg,.bereich-kopf .s{flex:none}
 .s{display:inline-block;text-align:center;font:700 20px/1 var(--serif)}
-.blau{color:var(--blau)}.lila{color:var(--lila)}.gruen{color:var(--gruen)}.braun{color:var(--braun)}.weiss{color:var(--l1)}
-.bereich h3{font:600 20px/1.3 var(--sys)}
-.bereich h3 span{color:var(--l2k)}
+.blau{color:var(--blau)}.rot{color:var(--rot)}.lila{color:var(--lila)}.gruen{color:var(--gruen)}.braun{color:var(--braun)}.weiss{color:var(--l1)}
+/* Karte eines Bereichs wie Apple Developer (Radius 18, Titel 32/36 halbfett, Satz 17/25, Link mit Pfeil, alles mittig) */
+.karte.bereich{border-radius:18px;gap:24px}
+.bereich-oben{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.bereich-oben h3{font:600 32px/36px var(--serif)}
+.bereich-satz{font-size:17px;line-height:25px;max-width:560px}
+.bereich-satz span{color:var(--l2k)}
+.bereich-oben .wortlink{align-self:center}
+/* Reihe der Bereiche wie die Reihe der Plattformen (Zeichen 40, Name 17 px, je ein Link) */
+.reihe{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 8px;padding:8px 0 16px}
+.reihe a{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:17px;line-height:25px;text-decoration:none;text-align:center;min-height:44px}
+.reihe a:hover span{text-decoration:underline}
+.reihe .s{font-size:40px}
 .wortlink{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;font-size:17px;text-decoration:none;align-self:flex-start}
 .wortlink:hover{text-decoration:underline}
 .bereich .paar>.app{padding-top:12px}
@@ -96,17 +168,25 @@ details p{margin-top:8px;color:var(--l2k)}
 /* Knopf */
 .knopf{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;text-align:center;line-height:1.3;border-radius:999px;background:var(--hell);color:#000000;font-weight:600;font-size:17px;text-decoration:none;align-self:flex-start}
 .knopf:hover{text-decoration:underline}
-.schluss{display:flex;flex-direction:column;gap:16px}
+.schluss{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.schluss .knopf{align-self:center}
 
 /* Fuss */
-.fuss{border-top:0.5px solid var(--linie);margin-top:0}
-.fuss-innen{padding-top:32px;padding-bottom:40px;display:flex;flex-direction:column;gap:28px}
-.claim{font:600 22px/1.2 var(--serif)}
+.fuss{background:var(--leiste);margin-top:0}
+/* Fuss wie Apple Developer (Grund var(--leiste), 12 px): Brotkrumen, Spalten mit fetten Koepfen, unten Rechtliches links, Sprache rechts */
+.fuss-innen{padding-top:16px;padding-bottom:24px;display:flex;flex-direction:column;gap:20px;font-size:12px;line-height:16px}
+.krumen{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--fuss-schrift)}
+.krumen a{color:var(--fuss-schrift);text-decoration:none}
+.krumen a:hover{text-decoration:underline}
+.krumen svg{color:var(--krume-pfeil)}
+.fuss-unten{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-top:1px solid var(--fuss-linie);padding-top:16px}
+.fuss-rechte .claim{color:var(--fuss-schrift)}
 .fuss-spalten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
-.fuss-spalten div{display:flex;flex-direction:column;gap:10px;min-width:0}
-.fuss-kopf{font-weight:600;font-size:13px}
-.fuss-spalten a{font-size:15px;color:var(--l2);text-decoration:none}
-.fuss-rechte{font-size:13px;line-height:1.4;color:var(--l2)}
+.fuss-spalten div{display:flex;flex-direction:column;gap:0;min-width:0}
+.fuss-kopf{font-weight:600;font-size:12px;line-height:16px;color:var(--fuss-kopf);padding-bottom:4px}
+.fuss-spalten a{font-size:12px;line-height:28px;color:var(--fuss-schrift);text-decoration:none}
+.fuss-spalten a:hover{text-decoration:underline}
+.fuss-rechte{font-size:12px;line-height:18px;color:var(--l2)}
 .fuss-rechte a{color:var(--l2)}
 
 /* Unterseite Auswertung */
@@ -225,9 +305,6 @@ details p{margin-top:8px;color:var(--l2k)}
      Rahmen und Bild so breit wie die Navigation, Text in einer Spalte von zwei Dritteln (692 von 1040) in der Mitte */
   .karte.mit-rand{padding-left:46px}
   .rand{padding:0 32px}
-  .kopf-innen{grid-template-columns:auto 1fr auto;grid-template-areas:"marke nav sprache";gap:28px;padding-top:20px;padding-bottom:20px}
-  .marke img{width:130px}
-  .nav{justify-content:flex-end;gap:6px 28px}
   .karte{padding:28px}
   .karte.eng{padding:28px}
   .karte.breit{padding:36px}
@@ -237,7 +314,7 @@ details p{margin-top:8px;color:var(--l2k)}
   .blick dd{line-height:1.5}
   .einleitung{font-size:22px}
   .held .einleitung{font-size:24px}
-  .held{flex-direction:row;gap:64px;align-items:center}
+  .held{gap:48px}
   .held-text{gap:24px}
   .app.held-bild{width:270px}
   .app.held-bild img{border-radius:31px}
@@ -254,7 +331,9 @@ details p{margin-top:8px;color:var(--l2k)}
   .methode h3,.titel-serif{font-size:28px}
   .alt h3{font-size:28px}
   .spalte h2.teil{font-size:28px}
-  .fuss-spalten{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fuss-spalten{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .reihe{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .held .einleitung{max-width:860px}
   .raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .mehr{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kopfbild{height:420px;border-radius:26px}
@@ -262,12 +341,10 @@ details p{margin-top:8px;color:var(--l2k)}
   .zwischen img{height:320px}
 }
 @media (min-width:1068px){
-  .oben{padding-top:88px}
-  .held{padding-top:88px}
-  .abschnitt{padding-top:96px;gap:24px}
-  .ende{padding-bottom:96px}
+  .oben{padding-top:68px}
+  .held{padding-top:68px}
+  .abschnitt{gap:24px}
   .spalte{padding-top:88px;padding-bottom:96px}
   .artikel{padding-bottom:96px}
-  .fuss-innen{padding-top:48px;padding-bottom:64px;gap:32px}
   .raster{grid-template-columns:repeat(3,minmax(0,1fr))}
 }

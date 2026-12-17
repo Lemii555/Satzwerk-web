@@ -51,7 +51,8 @@
 <body>
 <a class="sprung" href="#inhalt">Skip to content</a>
 <header class="kopf"><div class="rand kopf-innen">
-<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="130" height="22"></a>
+<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="104" height="18"></a>
+<input type="checkbox" id="kopf-stand" class="menuestand"><label for="kopf-stand" class="kopf-knopf" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></label>
 <nav class="nav" aria-label="Pages">
 <a href="/en/" aria-current="page">Home</a>
 <a href="/en/analysis/">Analysis</a>
@@ -59,8 +60,18 @@
 <a href="/en/about/">About</a>
 <a href="/en/whats-new/">What's new</a>
 </nav>
-<a class="sprache" href="/" lang="de" hreflang="de">Deutsch</a>
 </div></header>
+<nav class="lokal" aria-label="Home"><div class="rand lokal-innen">
+<p class="lokal-titel"><a href="/en/">Home</a></p>
+<input type="checkbox" id="lokal-stand" class="menuestand"><label for="lokal-stand" class="lokal-knopf" aria-label="Sections"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6 6 L10.5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
+<ul class="lokal-ziele">
+<li><a href="#at-a-glance" data-nr="1">At a glance</a></li>
+<li><a href="#features" data-nr="2">What Satzwerk does</a></li>
+<li><a href="#iphone" data-nr="3">On the iPhone</a></li>
+<li><a href="#data" data-nr="4">Your data</a></li>
+<li><a href="#questions" data-nr="5">Questions</a></li>
+</ul>
+</div></nav>
 <main id="inhalt">
 <div class="rand">
 <div class="held">
@@ -68,7 +79,7 @@
 <p class="einleitung">An iPhone app that records what you train and eat and shows what the numbers mean: whether you are getting stronger, how many sets each muscle gets, how your weight, body fat and measurements change and how your food compares to your goal.</p></div>
 <figure class="app held-bild"><img src="/img/app/uebersicht.jpg" alt="Summary tab with pinned tiles: Meals, Intensity, Sets per muscle, Progression, Weight (screenshot in German)" width="540" height="1174" decoding="async"></figure>
 </div>
-<section class="abschnitt" id="at-a-glance">
+<section class="abschnitt" id="at-a-glance" data-ziel="1">
 <h2>At a glance</h2>
 <dl class="blick">
 <div><dt>Device</dt><dd>iPhone with iOS 17 or later. No app for Android, iPad or Apple Watch.</dd></div>
@@ -92,12 +103,22 @@
 </ul></div>
 <figure class="app"><img src="/img/app/entdecken.jpg" alt="Browse tab: Analysis, Body, Nutrition, Ask your AI, Good to know (screenshot in German)" width="540" height="1172" loading="lazy" decoding="async"></figure></div>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="features" data-ziel="2">
 <h2>What Satzwerk does</h2>
+<ul class="reihe">
+<li><a class="blau" href="#b-training"><span class="s" aria-hidden="true" style="width:40px;font-size:40px">S</span><span>Training</span></a></li>
+<li><a class="blau" href="#b-auswertung"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></a></li>
+<li><a class="lila" href="#b-koerper"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></a></li>
+<li><a class="gruen" href="#b-ernaehrung"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></a></li>
+<li><a class="rot" href="#b-ki"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg><span>Ask your AI</span></a></li>
+<li><a class="rot" href="#b-wissen"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Good to know</span></a></li>
+</ul>
 <article class="karte breit bereich" id="b-training">
-<div class="paar"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:20px;font-size:20px">S</span><span>Training</span></div>
-<h3>Your plan, set by set. <span>Weight and reps from last time are already filled in, for the same gym.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen blau"><span class="s" aria-hidden="true" style="width:48px;font-size:48px">S</span></div>
+<h3>Training</h3>
+<p class="bereich-satz">Your plan, set by set. <span>Weight and reps from last time are already filled in, for the same gym.</span></p>
+<a class="wortlink blau" href="/en/analysis/#training">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>12 templates in three levels: Beginner, Advanced, Calisthenics. Your own plans, with the week running Monday to Sunday.</li>
 <li>Paste plans as text, from your coach or from your AI.</li>
 <li>The focus of each workout, worked out from its exercises, for example “Legs · Chest”.</li>
@@ -111,42 +132,45 @@
 <li>Your own photos for every plan and every workout.</li>
 <li>A new personal best gets a star when you check it off. After the workout, a summary with duration, sets and personal bests, to share as your own photo with a glass sticker.</li>
 <li>Moving from Hevy: your workouts from the CSV file.</li>
-</ul>
-<a class="wortlink blau" href="/en/analysis/#training">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/training.jpg" alt="Training tab: Today card with Lower Body A, a photo at a machine, and Start workout (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-auswertung">
-<div class="paar"><div class="text"><div class="bereich-kopf blau"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
-<h3>Your progress, week by week. <span>Per exercise, the best two training weeks against the two before. A verdict from the fourth week, the numbers before that.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen blau"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+<h3>Analysis</h3>
+<p class="bereich-satz">Your progress, week by week. <span>Per exercise, the best two training weeks against the two before. A verdict from the fourth week, the numbers before that.</span></p>
+<a class="wortlink blau" href="/en/analysis/#auswertung">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Rep target: too light, at the upper end, on target or too heavy, measured against your plan.</li>
 <li>Sets per muscle for nine groups, Monday to Sunday, with the previous week next to it. Assisting muscles count half.</li>
 <li>Intensity: the share of hard sets, with 0 to 2 reps in reserve, over eight weeks.</li>
 <li>Personal bests per gym. All workouts as an archive, fully editable afterwards, plus a week grid over 25 weeks.</li>
 <li>A tap on a bar shows its values. “More on this” leads to the matching article in Good to know.</li>
 <li>Satzwerk does not show tonnage as a headline number. It grows with body weight, number of sets and exercise selection and says nothing about any of them.</li>
-</ul>
-<a class="wortlink blau" href="/en/analysis/#auswertung">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/auswertung.jpg" alt="Analysis page: Progression, Sets per muscle, Intensity, Personal bests (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-koerper">
-<div class="paar"><div class="text"><div class="bereich-kopf lila"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
-<h3>Weight, steps, body fat, measurements and photos. <span>As a weekly average, Monday to Sunday.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen lila"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+<h3>Body</h3>
+<p class="bereich-satz">Weight, steps, body fat, measurements and photos. <span>As a weekly average, Monday to Sunday.</span></p>
+<a class="wortlink lila" href="/en/analysis/#koerper">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Weight with the pace from the weigh-ins of the last 28 days. From Apple Health if you want.</li>
 <li>Steps from Apple Health: the daily average, this week against last week. Never converted into calories, no step goal.</li>
 <li>Body fat with three methods: 3 skinfolds, 4 skinfolds or a scale. Plus whether fat or fat-free mass has changed.</li>
 <li>Measurements: waist, arm, thigh, chest, hips.</li>
 <li>Photos from the front, the side and the back. Two days side by side, with the values of those days. Locked with Face ID, never in the Photos app.</li>
 <li>Goal and phase: bulk, maintain or cut, with goal weight and pace.</li>
-</ul>
-<a class="wortlink lila" href="/en/analysis/#koerper">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/koerper.jpg" alt="Body page: phase, weight, body fat, measurements, photos (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-ernaehrung">
-<div class="paar"><div class="text"><div class="bereich-kopf gruen"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Nutrition</span></div>
-<h3>Calories and macros per day. <span>Against the goal from your body data.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen gruen"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg></div>
+<h3>Nutrition</h3>
+<p class="bereich-satz">Calories and macros per day. <span>Against the goal from your body data.</span></p>
+<a class="wortlink gruen" href="/en/analysis/#ernaehrung">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Four meals, amounts in grams or in portions. For each meal its share of the day; you set the split.</li>
 <li>7,140 foods from the German food database Bundeslebensmittelschlüssel, also without internet. Barcode and search at Open Food Facts. Your own foods and portions.</li>
 <li>Quick add with just calories, favorites with a star, portions such as piece or slice.</li>
@@ -154,38 +178,39 @@
 <li>The calorie goal first comes from a formula. After four full weeks of entries it follows what you eat and weigh, recalculated every Monday. Or you set your own number per phase.</li>
 <li>Everything works together: what you eat and weigh gives your maintenance. Your body fat and your phase are part of the calculation, and your steps sit next to your calories.</li>
 <li>Can be switched off completely in the profile.</li>
-</ul>
-<a class="wortlink gruen" href="/en/analysis/#ernaehrung">How it is calculated<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/kalorien.jpg" alt="Calories page with weekly average and findings (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-ki">
-<div class="paar"><div class="text"><div class="bereich-kopf weiss"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg><span>Ask your AI</span></div>
-<h3>Your numbers for your own AI. <span>Satzwerk writes them, fully calculated, into a text. You share it yourself.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen rot"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg></div>
+<h3>Ask your AI</h3>
+<p class="bereich-satz">Your numbers for your own AI. <span>Satzwerk writes them, fully calculated, into a text. You share it yourself.</span></p>
+<a class="wortlink rot" href="/en/analysis/#ki">How it works<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Satzwerk calls no AI and sends nothing itself. What you share and with whom is your decision.</li>
 <li>Questions about your phase, your progress, your food and your plan, or one of your own. You choose what goes along and from when. A note for your AI goes with every text.</li>
 <li>The plan back: paste the answer, see the changes, accept them with one check mark. You can undo it.</li>
 <li>The assessment comes from your AI, not from Satzwerk. Check it critically.</li>
-</ul>
-<a class="wortlink weiss" href="/en/analysis/#ki">How it works<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/ki.jpg" alt="Ask your AI tab: question, what goes along, share (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-wissen">
-<div class="paar"><div class="text"><div class="bereich-kopf weiss"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Good to know</span></div>
-<h3>What studies show, and what they don't. <span>28 short articles on training, nutrition and supplements.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen rot"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg></div>
+<h3>Good to know</h3>
+<p class="bereich-satz">What studies show, and what they don't. <span>28 short articles on training, nutrition and supplements.</span></p>
+<a class="wortlink rot" href="/wissen/">All 28 articles (in German)<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Training (5), Nutrition (4), Supplements (19): from sets per muscle and protein per day to creatine, vitamin D and iron.</li>
 <li>Each article says how good the evidence is: solid, mixed or thin. What is supported, what is not, and where the limits of the studies are.</li>
 <li>For supplements, split into “With sport” and “Without sport”, with risks and official upper limits. In eight articles: how to recognise a deficiency.</li>
 <li>The sources are at the end of every article.</li>
 <li>No recommended amounts, no brands, no products, no sales.</li>
 <li>Everything is in the app, offline. On this website the articles are available in German for now, each with its own address.</li>
-</ul>
-<a class="wortlink weiss" href="/wissen/">All 28 articles (in German)<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/wissen-app.jpg" alt="Good to know in the app: groups Training, Nutrition, Supplements with cards (screenshot in German)" width="540" height="1172" loading="lazy" decoding="async"></figure></div>
 </article>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="iphone" data-ziel="3">
 <h2>On the iPhone</h2>
 <div class="karte"><p class="kern"><b>On the iPhone.</b> Where Satzwerk works together with the system.</p>
 <ul class="punkte gross">
@@ -201,12 +226,12 @@
 <h2>Findings, not instructions.</h2>
 <div class="karte"><p>Satzwerk shows where you stand. It does not tell you what to do: no weight prescription, no “deload recommended”. It says “too light”, never “more weight”. An onboarding does not know about your herniated disc, your blood pressure or your ankle. A personal plan comes from people who know you. The numbers come from here.</p></div>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="data" data-ziel="4">
 <h2>Your data</h2>
 <div class="karte"><p>What you enter stays on your iPhone. Satzwerk has no account and no server and counts nothing in the app. Only what you trigger leaves the iPhone: the backup to your iCloud, the sharing with Apple Health, a search or a scan at Open Food Facts, a text you share with your AI.</p>
 <p class="leise"><b>Free to use from 4.0 (February 2027).</b> No subscription, no in-app purchases.</p></div>
 </section>
-<section class="abschnitt" id="questions">
+<section class="abschnitt" id="questions" data-ziel="5">
 <h2>Questions and answers</h2>
 <div class="karte">
 <h3 class="gruppe-kopf">The app</h3>
@@ -238,7 +263,7 @@
 </div>
 </main>
 <footer class="fuss"><div class="rand fuss-innen">
-<p class="claim">Craft on your own body.</p>
+<nav class="krumen" aria-label="Breadcrumbs"><a href="/en/">Satzwerk</a></nav>
 <nav class="fuss-spalten" aria-label="Footer">
 <div><p class="fuss-kopf">Product</p>
 <a href="/en/analysis/">Analysis and methods</a>
@@ -256,7 +281,8 @@
 <a href="/quellen/#en">Sources and licenses</a>
 </div>
 </nav>
-<p class="fuss-rechte"><a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<div class="fuss-unten"><p class="fuss-rechte"><span class="claim">Craft on your own body.</span> <a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<a class="sprache" href="/" lang="de" hreflang="de">Deutsch</a></div>
 </div></footer>
 </body>
 </html>

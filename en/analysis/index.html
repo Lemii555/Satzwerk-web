@@ -46,7 +46,8 @@
 <body>
 <a class="sprung" href="#inhalt">Skip to content</a>
 <header class="kopf"><div class="rand kopf-innen">
-<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="130" height="22"></a>
+<a class="marke" href="/en/" aria-label="Satzwerk, home"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="104" height="18"></a>
+<input type="checkbox" id="kopf-stand" class="menuestand"><label for="kopf-stand" class="kopf-knopf" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></label>
 <nav class="nav" aria-label="Pages">
 <a href="/en/">Home</a>
 <a href="/en/analysis/" aria-current="page">Analysis</a>
@@ -54,8 +55,17 @@
 <a href="/en/about/">About</a>
 <a href="/en/whats-new/">What's new</a>
 </nav>
-<a class="sprache" href="/auswertung/" lang="de" hreflang="de">Deutsch</a>
 </div></header>
+<nav class="lokal" aria-label="Analysis"><div class="rand lokal-innen">
+<p class="lokal-titel"><a href="/en/analysis/">Analysis</a></p>
+<input type="checkbox" id="lokal-stand" class="menuestand"><label for="lokal-stand" class="lokal-knopf" aria-label="Sections"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6 6 L10.5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
+<ul class="lokal-ziele">
+<li><a href="#training" data-nr="1">Training</a></li>
+<li><a href="#auswertung" data-nr="2">Analysis</a></li>
+<li><a href="#koerper" data-nr="3">Body</a></li>
+<li><a href="#ernaehrung" data-nr="4">Nutrition</a></li>
+</ul>
+</div></nav>
 <main id="inhalt">
 <div class="rand">
 <div class="oben"><h1>How Satzwerk calculates</h1>
@@ -133,7 +143,7 @@
 </ul>
 </div></article>
 </section>
-<section class="abschnitt" id="training">
+<section class="abschnitt" id="training" data-ziel="1">
 <span id="plaene-und-vorlagen"></span><h2>Plans and templates</h2>
 <article class="karte methode" id="eigene-plaene"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:18px;font-size:18px">S</span><span>Training</span></div>
 <h3>Your own plans</h3>
@@ -245,7 +255,7 @@
 </ul>
 </div></article>
 </section>
-<section class="abschnitt" id="auswertung">
+<section class="abschnitt" id="auswertung" data-ziel="2">
 <h2>Analysis</h2>
 <article class="karte breit methode" id="progression"><div class="paar"><div class="text"><div class="bereich-kopf blau"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Analysis</span></div>
 <h3>Progression</h3>
@@ -331,7 +341,7 @@
 </ul>
 </div></article>
 </section>
-<section class="abschnitt" id="koerper">
+<section class="abschnitt" id="koerper" data-ziel="3">
 <h2>Body</h2>
 <article class="karte breit methode" id="gewicht"><div class="paar"><div class="text"><span id="weight"></span><div class="bereich-kopf lila"><svg width="18" height="18" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Body</span></div>
 <h3>Weight</h3>
@@ -422,7 +432,7 @@
 </div>
 <figure class="app"><img src="/img/app/ziel.jpg" alt="Goal page with phase and calories (screenshot in German)" width="540" height="1174" loading="lazy" decoding="async"></figure></div></article>
 </section>
-<section class="abschnitt" id="ernaehrung">
+<section class="abschnitt" id="ernaehrung" data-ziel="4">
 <h2>Nutrition</h2>
 <div class="karte methode"><div class="text"><p>New in 4.0. This area records what was eaten and sets it next to the goal from Body. It can be switched off in the profile; the data stays.</p>
 </div></div>
@@ -640,7 +650,7 @@
 </div>
 </main>
 <footer class="fuss"><div class="rand fuss-innen">
-<p class="claim">Craft on your own body.</p>
+<nav class="krumen" aria-label="Breadcrumbs"><a href="/en/">Satzwerk</a><svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span aria-current="page">Analysis</span></nav>
 <nav class="fuss-spalten" aria-label="Footer">
 <div><p class="fuss-kopf">Product</p>
 <a href="/en/analysis/">Analysis and methods</a>
@@ -658,7 +668,8 @@
 <a href="/quellen/#en">Sources and licenses</a>
 </div>
 </nav>
-<p class="fuss-rechte"><a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<div class="fuss-unten"><p class="fuss-rechte"><span class="claim">Craft on your own body.</span> <a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+<a class="sprache" href="/auswertung/" lang="de" hreflang="de">Deutsch</a></div>
 </div></footer>
 </body>
 </html>

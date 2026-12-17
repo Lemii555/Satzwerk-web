@@ -51,7 +51,8 @@
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
 <header class="kopf"><div class="rand kopf-innen">
-<a class="marke" href="/" aria-label="Satzwerk, zur Startseite"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="130" height="22"></a>
+<a class="marke" href="/" aria-label="Satzwerk, zur Startseite"><img src="/img/logo-weiss.svg" alt="Satzwerk" width="104" height="18"></a>
+<input type="checkbox" id="kopf-stand" class="menuestand"><label for="kopf-stand" class="kopf-knopf" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></label>
 <nav class="nav" aria-label="Seiten">
 <a href="/" aria-current="page">Start</a>
 <a href="/auswertung/">Auswertung</a>
@@ -59,8 +60,18 @@
 <a href="/ueber/">Über</a>
 <a href="/neu/">Was ist neu</a>
 </nav>
-<a class="sprache" href="/en/" lang="en" hreflang="en">English</a>
 </div></header>
+<nav class="lokal" aria-label="Start"><div class="rand lokal-innen">
+<p class="lokal-titel"><a href="/">Start</a></p>
+<input type="checkbox" id="lokal-stand" class="menuestand"><label for="lokal-stand" class="lokal-knopf" aria-label="Abschnitte"><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6 6 L10.5 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></label>
+<ul class="lokal-ziele">
+<li><a href="#blick" data-nr="1">Auf einen Blick</a></li>
+<li><a href="#bereiche" data-nr="2">Was Satzwerk kann</a></li>
+<li><a href="#iphone" data-nr="3">Auf dem iPhone</a></li>
+<li><a href="#daten" data-nr="4">Deine Daten</a></li>
+<li><a href="#fragen" data-nr="5">Fragen</a></li>
+</ul>
+</div></nav>
 <main id="inhalt">
 <div class="rand">
 <div class="held">
@@ -68,7 +79,7 @@
 <p class="einleitung">Eine iPhone-App, die festhält, was du trainierst und isst, und zeigt, was die Zahlen bedeuten: ob du stärker wirst, wie viele Sätze jeder Muskel bekommt, wie sich Gewicht, Körperfett und Umfänge verändern und wie dein Essen zu deinem Ziel steht.</p></div>
 <figure class="app held-bild"><img src="/img/app/uebersicht.jpg" alt="Reiter Übersicht mit angepinnten Kacheln: Mahlzeiten, Intensität, Sätze je Muskel, Progression, Gewicht" width="540" height="1174" decoding="async"></figure>
 </div>
-<section class="abschnitt" id="blick">
+<section class="abschnitt" id="blick" data-ziel="1">
 <h2>Auf einen Blick</h2>
 <dl class="blick">
 <div><dt>Gerät</dt><dd>iPhone ab iOS 17. Keine App für Android, iPad oder Apple Watch.</dd></div>
@@ -92,12 +103,22 @@
 </ul></div>
 <figure class="app"><img src="/img/app/entdecken.jpg" alt="Reiter Entdecken: Auswertung, Körper, Ernährung, Frag deine KI, Wissenswertes" width="540" height="1172" loading="lazy" decoding="async"></figure></div>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="bereiche" data-ziel="2">
 <h2>Was Satzwerk kann</h2>
+<ul class="reihe">
+<li><a class="blau" href="#b-training"><span class="s" aria-hidden="true" style="width:40px;font-size:40px">S</span><span>Training</span></a></li>
+<li><a class="blau" href="#b-auswertung"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Auswertung</span></a></li>
+<li><a class="lila" href="#b-koerper"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Körper</span></a></li>
+<li><a class="gruen" href="#b-ernaehrung"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Ernährung</span></a></li>
+<li><a class="rot" href="#b-ki"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg><span>Frag deine KI</span></a></li>
+<li><a class="rot" href="#b-wissen"><svg width="40" height="40" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Wissenswertes</span></a></li>
+</ul>
 <article class="karte breit bereich" id="b-training">
-<div class="paar"><div class="text"><div class="bereich-kopf blau"><span class="s" aria-hidden="true" style="width:20px;font-size:20px">S</span><span>Training</span></div>
-<h3>Dein Plan, Satz für Satz. <span>Gewicht und Wiederholungen vom letzten Mal stehen schon da, im selben Studio.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen blau"><span class="s" aria-hidden="true" style="width:48px;font-size:48px">S</span></div>
+<h3>Training</h3>
+<p class="bereich-satz">Dein Plan, Satz für Satz. <span>Gewicht und Wiederholungen vom letzten Mal stehen schon da, im selben Studio.</span></p>
+<a class="wortlink blau" href="/auswertung/#training">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>12 Vorlagen in drei Stufen: Einstieg, Fortgeschritten, Calisthenics. Eigene Pläne, die Woche von Montag bis Sonntag.</li>
 <li>Pläne als Text einfügen, von deinem Trainer oder von deiner KI.</li>
 <li>Der Fokus jedes Trainings, aus den Übungen gerechnet, zum Beispiel „Beine · Brust“.</li>
@@ -111,42 +132,45 @@
 <li>Eigene Fotos für jeden Plan und jedes Training.</li>
 <li>Ein neuer Bestwert bekommt beim Abhaken einen Stern. Nach dem Training eine Zusammenfassung mit Dauer, Sätzen und Bestwerten, zum Teilen als eigenes Foto mit einem Sticker aus Glas.</li>
 <li>Von Hevy umziehen: deine Trainings aus der CSV-Datei.</li>
-</ul>
-<a class="wortlink blau" href="/auswertung/#training">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/training.jpg" alt="Reiter Training: Karte Heute mit Unterkörper A, Foto an einer Maschine, und Training starten" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-auswertung">
-<div class="paar"><div class="text"><div class="bereich-kopf blau"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Auswertung</span></div>
-<h3>Dein Fortschritt, Woche für Woche. <span>Je Übung, die besten zwei Trainingswochen gegen die zwei davor. Ein Urteil ab der vierten Woche, vorher die Zahlen.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen blau"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M4 20V13 M10 20V6 M16 20V10 M22 20V3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+<h3>Auswertung</h3>
+<p class="bereich-satz">Dein Fortschritt, Woche für Woche. <span>Je Übung, die besten zwei Trainingswochen gegen die zwei davor. Ein Urteil ab der vierten Woche, vorher die Zahlen.</span></p>
+<a class="wortlink blau" href="/auswertung/#auswertung">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Wiederholungsziel: zu leicht, am oberen Rand, im Ziel oder zu schwer, gemessen an deinem Plan.</li>
 <li>Sätze je Muskel für neun Gruppen, Montag bis Sonntag, mit der Vorwoche daneben. Mitarbeitende Muskeln zählen halb.</li>
 <li>Intensität: der Anteil harter Sätze, mit 0 bis 2 Wiederholungen in Reserve, im Verlauf über acht Wochen.</li>
 <li>Bestwerte je Studio. Alle Trainings als Archiv, nachträglich ganz bearbeitbar, dazu ein Wochenraster über 25 Wochen.</li>
 <li>Ein Tipp auf eine Säule zeigt ihre Werte. „Mehr dazu“ führt zum passenden Artikel in Wissenswertes.</li>
 <li>Die Tonnage zeigt Satzwerk nicht groß. Sie wächst mit Körpergewicht, Satzzahl und Übungsauswahl und sagt über keins davon etwas.</li>
-</ul>
-<a class="wortlink blau" href="/auswertung/#auswertung">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/auswertung.jpg" alt="Seite Auswertung: Progression, Sätze je Muskel, Intensität, Bestwerte" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-koerper">
-<div class="paar"><div class="text"><div class="bereich-kopf lila"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span>Körper</span></div>
-<h3>Gewicht, Schritte, Körperfett, Umfänge und Fotos. <span>Als Wochenschnitt, Montag bis Sonntag.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen lila"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><path d="M5 9.5 L21 9.5 M13 9.5 V15 M13 15 L9 23 M13 15 L17 23" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+<h3>Körper</h3>
+<p class="bereich-satz">Gewicht, Schritte, Körperfett, Umfänge und Fotos. <span>Als Wochenschnitt, Montag bis Sonntag.</span></p>
+<a class="wortlink lila" href="/auswertung/#koerper">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Gewicht mit dem Tempo aus den Wiegungen der letzten 28 Tage. Auf Wunsch aus Apple Health.</li>
 <li>Schritte aus Apple Health: der Schnitt am Tag, diese Woche gegen die letzte. Nie in Kalorien umgerechnet, kein Schrittziel.</li>
 <li>Körperfett mit drei Messarten: 3 Falten, 4 Falten oder Waage. Dazu, ob sich Fett oder fettfreie Masse verändert hat.</li>
 <li>Umfänge: Taille, Arm, Oberschenkel, Brust, Hüfte.</li>
 <li>Fotos von vorne, seitlich und hinten. Zwei Tage nebeneinander, mit den Werten dieser Tage. Mit Face ID gesperrt, nie in der Fotos-App.</li>
 <li>Ziel und Phase: Aufbau, Erhalt oder Cut, mit Zielgewicht und Tempo.</li>
-</ul>
-<a class="wortlink lila" href="/auswertung/#koerper">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/koerper.jpg" alt="Seite Körper: Phase, Gewicht, Körperfett, Umfänge, Fotos" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-ernaehrung">
-<div class="paar"><div class="text"><div class="bereich-kopf gruen"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg><span>Ernährung</span></div>
-<h3>Kalorien und Makros je Tag. <span>Gegen das Ziel aus deinem Körper.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen gruen"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 1.5 C14 7 20 9 20 15.5 A7 7 0 0 1 6 15.5 C6 12 8.5 10 9.5 8 C10 11 11.5 12 13 12 C13 8 12 4.5 13 1.5 Z" fill="currentColor"/></svg></div>
+<h3>Ernährung</h3>
+<p class="bereich-satz">Kalorien und Makros je Tag. <span>Gegen das Ziel aus deinem Körper.</span></p>
+<a class="wortlink gruen" href="/auswertung/#ernaehrung">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Vier Mahlzeiten, Menge in Gramm oder in Portionen. Je Mahlzeit ihr Anteil am Tag, die Verteilung legst du fest.</li>
 <li>7.140 Lebensmittel aus dem Bundeslebensmittelschlüssel, auch ohne Internet. Barcode und Suche bei Open Food Facts. Eigene Lebensmittel und Portionen.</li>
 <li>Schnell hinzufügen nur mit Kalorien, Favoriten mit einem Stern, Portionen wie Stück oder Scheibe.</li>
@@ -154,38 +178,39 @@
 <li>Das Kalorienziel kommt zuerst aus einer Formel. Nach vier vollen Wochen mit Einträgen richtet es sich nach dem, was du isst und wiegst, neu gerechnet jeden Montag. Oder du setzt eine eigene Zahl je Phase.</li>
 <li>Alles greift ineinander: Was du isst und wiegst, ergibt deine Erhaltung. Dein Körperfett und deine Phase rechnen mit, deine Schritte stehen neben deinen Kalorien.</li>
 <li>Ganz abschaltbar im Profil.</li>
-</ul>
-<a class="wortlink gruen" href="/auswertung/#ernaehrung">Wie es rechnet<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/kalorien.jpg" alt="Seite Kalorien mit Wochenschnitt und Befunden" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-ki">
-<div class="paar"><div class="text"><div class="bereich-kopf weiss"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg><span>Frag deine KI</span></div>
-<h3>Deine Zahlen für deine eigene KI. <span>Satzwerk schreibt sie fertig gerechnet in einen Text. Du teilst ihn selbst.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen rot"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 2 L15.4 10.6 L24 13 L15.4 15.4 L13 24 L10.6 15.4 L2 13 L10.6 10.6 Z" fill="currentColor"/></svg></div>
+<h3>Frag deine KI</h3>
+<p class="bereich-satz">Deine Zahlen für deine eigene KI. <span>Satzwerk schreibt sie fertig gerechnet in einen Text. Du teilst ihn selbst.</span></p>
+<a class="wortlink rot" href="/auswertung/#ki">So funktioniert es<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Satzwerk ruft keine KI auf und schickt nichts selbst. Was du teilst und mit wem, entscheidest du.</li>
 <li>Fragen zur Phase, zum Fortschritt, zum Essen und zum Plan, oder eine eigene. Du wählst, was mitgeht und ab wann. Eine Notiz für deine KI geht mit jedem Text mit.</li>
 <li>Den Plan zurück: Antwort einfügen, die Änderungen sehen, mit einem Haken übernehmen. Rückgängig geht.</li>
 <li>Die Bewertung kommt von deiner KI, nicht von Satzwerk. Prüf sie kritisch.</li>
-</ul>
-<a class="wortlink weiss" href="/auswertung/#ki">So funktioniert es<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/ki.jpg" alt="Reiter Frag deine KI: Frage, Das geht mit, Teilen" width="540" height="1174" loading="lazy" decoding="async"></figure></div>
 </article>
 <article class="karte breit bereich" id="b-wissen">
-<div class="paar"><div class="text"><div class="bereich-kopf weiss"><svg width="20" height="20" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg><span>Wissenswertes</span></div>
-<h3>Was Studien zeigen, und was nicht. <span>28 kurze Artikel zu Training, Ernährung und Supplements.</span></h3>
-<ul class="punkte">
+<div class="bereich-oben"><div class="bereich-zeichen rot"><svg width="48" height="48" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><path d="M13 6 C10 4 6 4 3 5 V21 C6 20 10 20 13 22 C16 20 20 20 23 21 V5 C20 4 16 4 13 6 Z" fill="currentColor"/><path d="M13 6 V22" stroke="#1C1C1E" stroke-width="1.6"/></svg></div>
+<h3>Wissenswertes</h3>
+<p class="bereich-satz">Was Studien zeigen, und was nicht. <span>28 kurze Artikel zu Training, Ernährung und Supplements.</span></p>
+<a class="wortlink rot" href="/wissen/">Alle 28 Artikel<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="paar"><div class="text"><ul class="punkte">
 <li>Training (5), Ernährung (4), Supplements (19): von Sätzen je Muskel und Eiweiß am Tag bis Kreatin, Vitamin D und Eisen.</li>
 <li>Jeder Artikel sagt, wie gut die Studienlage ist: solide, gemischt oder dünn. Was belegt ist, was nicht, und wo die Grenzen der Studien liegen.</li>
 <li>Bei Supplements getrennt nach „Mit Sport“ und „Ohne Sport“, mit Risiken und amtlichen Obergrenzen. In acht Artikeln: woran man einen Mangel erkennt.</li>
 <li>Die Quellen stehen am Ende jedes Artikels.</li>
 <li>Keine Empfehlung zur Menge, keine Marken, keine Produkte, kein Verkauf.</li>
 <li>Alles liegt in der App, ohne Netz. Und hier auf der Website, jeder Artikel mit eigener Adresse.</li>
-</ul>
-<a class="wortlink weiss" href="/wissen/">Alle 28 Artikel<svg width="8" height="13" viewBox="0 0 8 13" aria-hidden="true" focusable="false"><path d="M1.5 1.5 L6.5 6.5 L1.5 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</ul></div>
 <figure class="app"><img src="/img/app/wissen-app.jpg" alt="Seite Wissenswertes in der App: Gruppen Training, Ernährung, Supplements mit Karten" width="540" height="1172" loading="lazy" decoding="async"></figure></div>
 </article>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="iphone" data-ziel="3">
 <h2>Auf dem iPhone</h2>
 <div class="karte"><p class="kern"><b>Auf dem iPhone.</b> Wo Satzwerk mit dem System zusammenarbeitet.</p>
 <ul class="punkte gross">
@@ -201,12 +226,12 @@
 <h2>Befunde, keine Anweisungen.</h2>
 <div class="karte"><p>Satzwerk zeigt, wo du stehst. Es sagt dir nicht, was du tun sollst: keine Gewichtsvorgabe, kein „Deload empfohlen“. „Zu leicht“ steht da, „mehr Gewicht“ nie. Ein Onboarding kennt deinen Bandscheibenvorfall nicht, deinen Blutdruck nicht und dein Sprunggelenk nicht. Ein persönlicher Plan kommt von Menschen, die dich kennen. Die Zahlen kommen von hier.</p></div>
 </section>
-<section class="abschnitt">
+<section class="abschnitt" id="daten" data-ziel="4">
 <h2>Deine Daten</h2>
 <div class="karte"><p>Was du einträgst, liegt auf deinem iPhone. Satzwerk hat kein Konto und keinen Server und zählt in der App nichts mit. Das iPhone verlässt nur, was du auslöst: die Sicherung in deine iCloud, die Freigabe an Apple Health, eine Suche oder ein Scan bei Open Food Facts, ein Text, den du mit deiner KI teilst.</p>
 <p class="leise"><b>Ab 4.0 (Februar 2027) frei nutzbar.</b> Kein Abo, keine In-App-Käufe.</p></div>
 </section>
-<section class="abschnitt" id="fragen">
+<section class="abschnitt" id="fragen" data-ziel="5">
 <h2>Fragen und Antworten</h2>
 <div class="karte">
 <h3 class="gruppe-kopf">Die App</h3>
@@ -238,7 +263,7 @@
 </div>
 </main>
 <footer class="fuss"><div class="rand fuss-innen">
-<p class="claim">Handwerk am eigenen Körper.</p>
+<nav class="krumen" aria-label="Pfad"><a href="/">Satzwerk</a></nav>
 <nav class="fuss-spalten" aria-label="Fuß">
 <div><p class="fuss-kopf">Produkt</p>
 <a href="/auswertung/">Auswertung und Methoden</a>
@@ -256,7 +281,8 @@
 <a href="/quellen/">Quellen und Lizenzen</a>
 </div>
 </nav>
-<p class="fuss-rechte"><a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone und Face ID sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
+<div class="fuss-unten"><p class="fuss-rechte"><span class="claim">Handwerk am eigenen Körper.</span> <a href="mailto:info@satzwerk.app">info@satzwerk.app</a> · © 2026 Satzwerk<br>Apple, App Store, Apple Health, iCloud, iPhone und Face ID sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
+<a class="sprache" href="/en/" lang="en" hreflang="en">English</a></div>
 </div></footer>
 </body>
 </html>
