@@ -244,40 +244,26 @@ details p{margin-top:8px;color:var(--l2k)}
 .raster{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .wkarte{display:block;background:var(--karte);border-radius:26px;overflow:hidden;text-decoration:none;min-width:0}
 .wkarte:hover h3{text-decoration:underline}
-.wkarte img,.wkarte .ohne-foto{display:block;width:100%;height:170px;object-fit:cover;background:var(--feld)}
+.wkarte img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover;background:var(--feld)}
 .wkarte .innen{padding:16px 18px 18px 18px;display:flex;flex-direction:column;gap:8px}
 .wkarte h3{font:600 20px/1.25 var(--sys)}
 .wkarte p{font-size:15px;line-height:1.4;color:var(--l2k)}
 .pille{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--feld);font-weight:600;font-size:13px;color:var(--l1)}
-.kopfbild{position:relative;height:300px;overflow:hidden;background:var(--feld)}
+.teil{display:flex;flex-direction:column;gap:10px}   /* Datenschutz, h2.teil */
+/* Artikel wie das Blatt der App (Board R2-2, WissenMass in WissenSeiten.swift): Illustration 5 : 3 ohne Schrift darauf, Titel 19 darunter,
+   Text 5 unter einer Ueberschrift, 22 zwischen zwei Absaetzen, jede Ueberschrift 35 darueber und 22 fett, Punkt 16 in der Farbe der Gruppe
+   mit 8 bis zum Wort. Schrift, Breite und Grund bleiben die der Website (Auftrag 1912, Punkt 2). */
+.kopfbild{overflow:hidden;background:var(--feld);aspect-ratio:5/3}
 .kopfbild img{display:block;width:100%;height:100%;object-fit:cover}
-.kopfbild .schrift{position:absolute;left:0;right:0;bottom:0;padding:88px 16px 12px 16px;display:flex;flex-direction:column;gap:6px;background:linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0.9) 80px,#000000 100%)}
-.kopfbild.leer .schrift{background:none}
-.kopfbild.leer .gruppe{color:var(--l1)}
-.kopfbild .gruppe{font-weight:600;font-size:13px;letter-spacing:0.08em;text-transform:uppercase}
-.artikel{max-width:692px;margin:0 auto;display:flex;flex-direction:column;gap:28px;padding-bottom:48px}
-.pfad{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
-.pfad a{color:var(--l2)}
-.angaben{display:flex;gap:8px;padding:14px 0;border-top:0.5px solid var(--linie);border-bottom:0.5px solid var(--linie)}
-.angaben div{flex:1;display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;min-width:0}
-.angaben dt{font-weight:600;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--l2)}
-.angaben dd{font-size:13px;color:var(--l2)}
-.angaben dd.wert{font-weight:700;font-size:20px;color:var(--l1)}
-.teil{display:flex;flex-direction:column;gap:10px}
-.teil-kopf{display:flex;align-items:center;gap:8px}
-.teil-kopf h2{font:600 20px/1.3 var(--sys);letter-spacing:0}
-.teil .karte{padding:18px}
-.teil .karte p{line-height:1.55}
-.teil .liste{background:var(--karte);border-radius:26px;padding:4px 18px}
-.teil .liste p{padding:12px 0;border-bottom:0.5px solid var(--linie);line-height:1.55;color:var(--l2k)}
-.teil .liste p:last-child{border-bottom:0}
-.teil .liste b{color:var(--l1);font-weight:600}
-.zwischen img{display:block;width:100%;height:200px;object-fit:cover;border-radius:20px}
+.artikel{max-width:692px;margin:0 auto;display:flex;flex-direction:column;padding:19px 0 48px 0}
+.wteil{display:flex;flex-direction:column}
+.artikel>p,.wteil>p{margin-top:22px}
+.artikel>h1+p,.wteil>h2+p,.wteil>h3+p,.wteil>h2+.quellen-liste{margin-top:5px}
+.wteil>h2,.wteil>h3{margin-top:35px;font:600 22px/1.3 var(--sys);letter-spacing:0}
+.punkt{display:flex;align-items:flex-start;gap:8px}
+.kreis{flex:none;width:16px;height:16px;border-radius:50%;background:currentColor;margin-top:calc((1.3em - 16px) / 2)}
 .quellen-liste{padding-left:22px;display:flex;flex-direction:column;gap:8px}
 .quellen-liste li{font-size:15px;line-height:1.5;color:var(--l2k)}
-.mehr{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.mehr a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:0 18px;background:var(--karte);border-radius:16px;font-weight:600;text-decoration:none}
-.mehr a:hover{text-decoration:underline}
 
 /* Seiten aus der Seite von heute (Über, Impressum) */
 .karte.mit-rand{padding-left:38px}
@@ -335,10 +321,7 @@ details p{margin-top:8px;color:var(--l2k)}
   .reihe{grid-template-columns:repeat(6,minmax(0,1fr))}
   .held .einleitung{max-width:860px}
   .raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-  .mehr{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .kopfbild{height:420px;border-radius:26px}
-  .kopfbild .schrift{padding:88px 16px 28px 36px}
-  .zwischen img{height:320px}
+  .kopfbild{border-radius:26px}
 }
 @media (min-width:1068px){
   .oben{padding-top:68px}

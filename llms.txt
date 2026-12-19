@@ -2,7 +2,7 @@
 
 > Satzwerk ist eine iPhone-App für Krafttraining, Körper und Ernährung. Sie hält fest, was du trainierst und isst, und zeigt, was die Zahlen bedeuten: ob du stärker wirst, wie viele Sätze jeder Muskel bekommt, wie sich Gewicht, Körperfett und Umfänge verändern und wie dein Essen zu deinem Ziel steht. Sie zeigt Befunde und gibt keine Anweisungen.
 
-Stand: Version 4.0, 17. Dezember 2026. Store: https://apps.apple.com/app/id6786720640
+Stand: Version 4.0, 19. Dezember 2026. Store: https://apps.apple.com/app/id6786720640
 
 ## Auf einen Blick
 
@@ -41,40 +41,40 @@ Stand: Version 4.0, 17. Dezember 2026. Store: https://apps.apple.com/app/id67867
 
 ### Training
 
-- [Wie viele Sätze je Muskel?](https://satzwerk.app/wissen/wie-viele-saetze-je-muskel/): Mehr bringt mehr, aber immer weniger. Studienlage: solide.
-- [Wie nah ans Muskelversagen?](https://satzwerk.app/wissen/wie-nah-ans-muskelversagen/): Näher dran, mehr Wachstum. Studienlage: gemischt.
-- [Leichte oder schwere Gewichte?](https://satzwerk.app/wissen/leichte-oder-schwere-gewichte/): Für Muskeln geht beides. Studienlage: solide.
-- [Wie lange Pause zwischen Sätzen?](https://satzwerk.app/wissen/wie-lange-pause-zwischen-saetzen/): Ab 90 Sekunden kaum Unterschied. Studienlage: dünn.
-- [Muskelkater und Fortschritt](https://satzwerk.app/wissen/muskelkater-und-fortschritt/): Kein Maß für Fortschritt. Studienlage: dünn.
+- [Wie viele Sätze je Muskel?](https://satzwerk.app/wissen/wie-viele-saetze-je-muskel/): Mehr bringt mehr, aber immer weniger.
+- [Wie nah ans Muskelversagen?](https://satzwerk.app/wissen/wie-nah-ans-muskelversagen/): Näher dran, mehr Wachstum.
+- [Leichte oder schwere Gewichte?](https://satzwerk.app/wissen/leichte-oder-schwere-gewichte/): Für Muskeln geht beides.
+- [Wie lange Pause zwischen Sätzen?](https://satzwerk.app/wissen/wie-lange-pause-zwischen-saetzen/): Ab 90 Sekunden kaum Unterschied.
+- [Muskelkater und Fortschritt](https://satzwerk.app/wissen/muskelkater-und-fortschritt/): Kein Maß für Fortschritt.
 
 ### Ernährung
 
-- [Wie viel Eiweiß am Tag?](https://satzwerk.app/wissen/wie-viel-eiweiss-am-tag/): Mehr Eiweiß, etwas mehr Muskeln. Studienlage: solide.
-- [Wie schnell im Aufbau zunehmen?](https://satzwerk.app/wissen/wie-schnell-im-aufbau-zunehmen/): Schneller zunehmen brachte vor allem Fett. Studienlage: dünn.
-- [Das Fenster nach dem Training](https://satzwerk.app/wissen/das-fenster-nach-dem-training/): Der ganze Tag zählt. Studienlage: gemischt.
-- [Wie genau Kalorienzählen ist](https://satzwerk.app/wissen/wie-genau-kalorienzaehlen-ist/): Meist wird zu wenig aufgeschrieben. Studienlage: solide.
+- [Wie viel Eiweiß am Tag?](https://satzwerk.app/wissen/wie-viel-eiweiss-am-tag/): Etwas mehr Muskeln, bis etwa 1,6 g je Kilogramm.
+- [Wie schnell im Aufbau zunehmen?](https://satzwerk.app/wissen/wie-schnell-im-aufbau-zunehmen/): Schneller zunehmen brachte vor allem Fett.
+- [Das Fenster nach dem Training](https://satzwerk.app/wissen/das-fenster-nach-dem-training/): Der ganze Tag zählt.
+- [Wie genau Kalorienzählen ist](https://satzwerk.app/wissen/wie-genau-kalorienzaehlen-ist/): Meist wird zu wenig aufgeschrieben.
 
 ### Supplements
 
-- [Kreatin](https://satzwerk.app/wissen/kreatin/): Mehr Kraft im Training. Studienlage: solide.
-- [Koffein](https://satzwerk.app/wissen/koffein/): Mehr Leistung, am klarsten bei Ausdauer. Studienlage: solide.
-- [Proteinpulver](https://satzwerk.app/wissen/proteinpulver/): Die Menge am Tag zählt. Studienlage: solide.
-- [Ohne belegten Nutzen](https://satzwerk.app/wissen/ohne-belegten-nutzen/): BCAA, Fatburner, Testo-Booster. Studienlage: dünn.
-- [Was in Produkten steckt](https://satzwerk.app/wissen/was-in-produkten-steckt/): Nicht alles steht auf dem Etikett. Studienlage: gemischt.
-- [Vitamin D](https://satzwerk.app/wissen/vitamin-d/): Kein Vorteil in großen Studien. Studienlage: solide.
-- [Eisen](https://satzwerk.app/wissen/eisen/): Weniger müde bei leeren Speichern. Studienlage: gemischt.
-- [Magnesium](https://satzwerk.app/wissen/magnesium/): Gegen Krämpfe nicht belegt. Studienlage: gemischt.
-- [Zink](https://satzwerk.app/wissen/zink/): Erkältung vielleicht etwas kürzer. Studienlage: gemischt.
-- [Omega-3](https://satzwerk.app/wissen/omega-3/): Kapseln schützten das Herz nicht. Studienlage: solide.
-- [Ashwagandha](https://satzwerk.app/wissen/ashwagandha/): Kleine Studien, Warnung der Behörden. Studienlage: dünn.
-- [Multivitamine](https://satzwerk.app/wissen/multivitamine/): Kein Schutz fürs Herz, bei Krebs uneinig. Studienlage: gemischt.
-- [Vitamin B12](https://satzwerk.app/wissen/vitamin-b12/): Vegan: laut DGE nur mit B12. Studienlage: solide.
-- [Vitamin C](https://satzwerk.app/wissen/vitamin-c/): Verhindert keine Erkältung. Studienlage: solide.
-- [Folsäure und Jod](https://satzwerk.app/wissen/folsaeure-und-jod/): Belegt rund um die Schwangerschaft. Studienlage: solide.
-- [Melatonin](https://satzwerk.app/wissen/melatonin/): Etwa 7 Minuten schneller eingeschlafen. Studienlage: gemischt.
-- [Kollagen](https://satzwerk.app/wissen/kollagen/): Haut: in guten Studien kein Effekt. Studienlage: dünn.
-- [Probiotika](https://satzwerk.app/wissen/probiotika/): Hinweise, aber wenig Sicheres. Studienlage: dünn.
-- [Elektrolyte](https://satzwerk.app/wissen/elektrolyte/): Für lange Einheiten mit viel Schweiß. Studienlage: dünn.
+- [Kreatin](https://satzwerk.app/wissen/kreatin/): Mehr Kraft im Training.
+- [Koffein](https://satzwerk.app/wissen/koffein/): Mehr Leistung, am klarsten bei Ausdauer.
+- [Proteinpulver](https://satzwerk.app/wissen/proteinpulver/): Die Menge am Tag zählt.
+- [Ohne belegten Nutzen](https://satzwerk.app/wissen/ohne-belegten-nutzen/): BCAA, Fatburner, Testo-Booster.
+- [Was in Produkten steckt](https://satzwerk.app/wissen/was-in-produkten-steckt/): Nicht alles steht auf dem Etikett.
+- [Vitamin D](https://satzwerk.app/wissen/vitamin-d/): Wichtig für die Knochen. Als Zusatz in großen Studien ohne Vorteil.
+- [Eisen](https://satzwerk.app/wissen/eisen/): Weniger müde bei leeren Speichern.
+- [Magnesium](https://satzwerk.app/wissen/magnesium/): Gegen Krämpfe nicht belegt.
+- [Zink](https://satzwerk.app/wissen/zink/): Erkältung vielleicht etwas kürzer.
+- [Omega-3](https://satzwerk.app/wissen/omega-3/): Kapseln schützten das Herz kaum.
+- [Ashwagandha](https://satzwerk.app/wissen/ashwagandha/): Kleine Studien, Warnung der Behörden.
+- [Multivitamine](https://satzwerk.app/wissen/multivitamine/): Kein Schutz fürs Herz, bei Krebs uneinig.
+- [Vitamin B12](https://satzwerk.app/wissen/vitamin-b12/): Vegan: laut DGE nur mit B12.
+- [Vitamin C](https://satzwerk.app/wissen/vitamin-c/): Verhindert keine Erkältung.
+- [Folsäure und Jod](https://satzwerk.app/wissen/folsaeure-und-jod/): Belegt rund um die Schwangerschaft.
+- [Melatonin](https://satzwerk.app/wissen/melatonin/): Etwa 7 Minuten schneller eingeschlafen.
+- [Kollagen](https://satzwerk.app/wissen/kollagen/): Haut: in guten Studien kein Effekt.
+- [Probiotika](https://satzwerk.app/wissen/probiotika/): Hinweise, aber wenig Sicheres.
+- [Elektrolyte](https://satzwerk.app/wissen/elektrolyte/): Für lange Einheiten mit viel Schweiß.
 
 ---
 
@@ -82,7 +82,7 @@ Stand: Version 4.0, 17. Dezember 2026. Store: https://apps.apple.com/app/id67867
 
 > Satzwerk is an iPhone app for strength training, body and nutrition. It records what you train and eat and shows what the numbers mean: whether you are getting stronger, how many sets each muscle gets, how weight, body fat and measurements change and how your food compares to your goal. It shows findings and gives no instructions.
 
-As of: version 4.0, 17 December 2026. Store: https://apps.apple.com/app/id6786720640
+As of: version 4.0, 19 December 2026. Store: https://apps.apple.com/app/id6786720640
 
 ## At a glance
 
@@ -112,7 +112,46 @@ As of: version 4.0, 17 December 2026. Store: https://apps.apple.com/app/id678672
 - [How Satzwerk calculates](https://satzwerk.app/en/analysis/): every rule, every threshold, every source
 - [About Satzwerk](https://satzwerk.app/en/about/): how it started, from gymLog to Satzwerk
 - [What's new](https://satzwerk.app/en/whats-new/): version 4.0 and earlier versions
-- [Good to know](https://satzwerk.app/wissen/): 28 articles on training, nutrition and supplements, in German
+- [Good to know](https://satzwerk.app/en/good-to-know/): 28 articles on training, nutrition and supplements
 - [Sources and licenses](https://satzwerk.app/quellen/#en)
 - [Privacy](https://satzwerk.app/datenschutz/#en)
 - [Legal notice](https://satzwerk.app/impressum/#en)
+
+## Good to know: the articles
+
+### Training
+
+- [How many sets per muscle?](https://satzwerk.app/en/good-to-know/how-many-sets-per-muscle/): More brings more, but less and less.
+- [How close to muscle failure?](https://satzwerk.app/en/good-to-know/how-close-to-muscle-failure/): Closer to it, more growth.
+- [Light or heavy weights?](https://satzwerk.app/en/good-to-know/light-or-heavy-weights/): For muscle, both work.
+- [How long to rest between sets?](https://satzwerk.app/en/good-to-know/how-long-to-rest-between-sets/): From 90 seconds, hardly any difference.
+- [Muscle soreness and progress](https://satzwerk.app/en/good-to-know/muscle-soreness-and-progress/): Not a measure of progress.
+
+### Nutrition
+
+- [How much protein per day?](https://satzwerk.app/en/good-to-know/how-much-protein-per-day/): Somewhat more muscle, up to about 1.6 g per kilogram.
+- [How fast to gain weight when building muscle?](https://satzwerk.app/en/good-to-know/how-fast-to-gain-weight-when-building-muscle/): Gaining faster brought mainly fat.
+- [The window after training](https://satzwerk.app/en/good-to-know/the-window-after-training/): The whole day counts.
+- [How accurate calorie counting is](https://satzwerk.app/en/good-to-know/how-accurate-calorie-counting-is/): Usually too little is written down.
+
+### Supplements
+
+- [Creatine](https://satzwerk.app/en/good-to-know/creatine/): More strength in training.
+- [Caffeine](https://satzwerk.app/en/good-to-know/caffeine/): More performance, clearest in endurance.
+- [Protein powder](https://satzwerk.app/en/good-to-know/protein-powder/): The amount per day counts.
+- [Without proven benefit](https://satzwerk.app/en/good-to-know/without-proven-benefit/): BCAA, fat burners, testo boosters.
+- [What is in products](https://satzwerk.app/en/good-to-know/what-is-in-products/): Not everything is on the label.
+- [Vitamin D](https://satzwerk.app/en/good-to-know/vitamin-d/): Important for the bones. As an extra, no advantage in large studies.
+- [Iron](https://satzwerk.app/en/good-to-know/iron/): Less tired with empty stores.
+- [Magnesium](https://satzwerk.app/en/good-to-know/magnesium/): Against cramps not proven.
+- [Zinc](https://satzwerk.app/en/good-to-know/zinc/): A cold perhaps a little shorter.
+- [Omega-3](https://satzwerk.app/en/good-to-know/omega-3/): Capsules hardly protected the heart.
+- [Ashwagandha](https://satzwerk.app/en/good-to-know/ashwagandha/): Small studies, warning from the authorities.
+- [Multivitamins](https://satzwerk.app/en/good-to-know/multivitamins/): No protection for the heart, mixed on cancer.
+- [Vitamin B12](https://satzwerk.app/en/good-to-know/vitamin-b12/): Vegan: according to the DGE only with B12.
+- [Vitamin C](https://satzwerk.app/en/good-to-know/vitamin-c/): Does not prevent colds.
+- [Folic acid and iodine](https://satzwerk.app/en/good-to-know/folic-acid-and-iodine/): Proven around pregnancy.
+- [Melatonin](https://satzwerk.app/en/good-to-know/melatonin/): About 7 minutes faster to fall asleep.
+- [Collagen](https://satzwerk.app/en/good-to-know/collagen/): Skin: no effect in good studies.
+- [Probiotics](https://satzwerk.app/en/good-to-know/probiotics/): Hints, but little that is certain.
+- [Electrolytes](https://satzwerk.app/en/good-to-know/electrolytes/): For long sessions with a lot of sweat.
